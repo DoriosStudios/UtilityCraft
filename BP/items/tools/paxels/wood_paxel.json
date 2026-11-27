@@ -22,6 +22,9 @@
 				"value": 16,
 				"slot": "axe"
 			},
+			"minecraft:fuel": {
+				"duration": 20
+			},
 			"minecraft:repairable": {
 				"repair_items": [
 					{

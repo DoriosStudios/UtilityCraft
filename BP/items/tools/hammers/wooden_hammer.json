@@ -39,6 +39,9 @@
 					}
 				]
 			},
+			"minecraft:fuel": {
+				"duration": 12.5
+			},
 			"minecraft:digger": {
 				"use_efficiency": true,
 				"destroy_speeds": [
