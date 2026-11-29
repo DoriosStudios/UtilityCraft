@@ -2,28 +2,59 @@
   "pools": [
     {
       "rolls": 1,
-      "conditions": [{ "condition": "match_tool", "minecraft:match_tool_filter_any": ["minecraft:is_pickaxe"], "enchantments": [{ "enchantment": "silk_touch", "levels": { "range_min": 1 } }] }],
-      "entries": [{ "type": "item", "name": "utilitycraft:lead_ore" }]
+      "conditions": [
+        { "condition": "match_tool", "minecraft:match_tool_filter_any": ["minecraft:is_pickaxe"] },
+        { "condition": "match_tool", "enchantments": [{ "enchantment": "silk_touch", "levels": { "range_min": 1 } }] }
+      ],
+      "entries": [
+        { "type": "item", "name": "utilitycraft:lead_ore" }
+      ]
     },
     {
       "rolls": 1,
-      "conditions": [{ "condition": "match_tool", "minecraft:match_tool_filter_any": ["minecraft:is_pickaxe"], "enchantments": [{ "enchantment": "silk_touch", "levels": { "range_max": 0 } }] }],
-      "entries": [{ "type": "item", "name": "utilitycraft:raw_lead" }]
+      "conditions": [
+        { "condition": "match_tool", "minecraft:match_tool_filter_any": ["minecraft:is_pickaxe"] },
+        { "condition": "match_tool", "operator": "not", "enchantments": [{ "enchantment": "silk_touch", "levels": { "range_min": 1 } }] }
+      ],
+      "entries": [
+        { "type": "item", "name": "utilitycraft:raw_lead" }
+      ]
     },
     {
       "rolls": 1,
-      "conditions": [{ "condition": "match_tool", "minecraft:match_tool_filter_any": ["minecraft:is_pickaxe"], "enchantments": [{ "enchantment": "silk_touch", "levels": { "range_max": 0 } }, { "enchantment": "fortune", "levels": { "range_min": 1 } }] }],
-      "entries": [{ "type": "item", "name": "utilitycraft:raw_lead" }, { "type": "empty" }]
+      "conditions": [
+        { "condition": "match_tool", "minecraft:match_tool_filter_any": ["minecraft:is_pickaxe"] },
+        { "condition": "match_tool", "operator": "not", "enchantments": [{ "enchantment": "silk_touch", "levels": { "range_min": 1 } }] },
+        { "condition": "match_tool", "enchantments": [{ "enchantment": "fortune", "levels": { "range_min": 1, "range_max": 1 } }] }
+      ],
+      "entries": [
+        { "type": "empty", "weight": 2 },
+        { "type": "item", "name": "utilitycraft:raw_lead", "weight": 1, "functions": [{ "function": "set_count", "count": 1 }] }
+      ]
     },
     {
       "rolls": 1,
-      "conditions": [{ "condition": "match_tool", "minecraft:match_tool_filter_any": ["minecraft:is_pickaxe"], "enchantments": [{ "enchantment": "silk_touch", "levels": { "range_max": 0 } }, { "enchantment": "fortune", "levels": { "range_min": 2 } }] }],
-      "entries": [{ "type": "item", "name": "utilitycraft:raw_lead" }, { "type": "empty" }]
+      "conditions": [
+        { "condition": "match_tool", "minecraft:match_tool_filter_any": ["minecraft:is_pickaxe"] },
+        { "condition": "match_tool", "operator": "not", "enchantments": [{ "enchantment": "silk_touch", "levels": { "range_min": 1 } }] },
+        { "condition": "match_tool", "enchantments": [{ "enchantment": "fortune", "levels": { "range_min": 2, "range_max": 2 } }] }
+      ],
+      "entries": [
+        { "type": "empty", "weight": 2 },
+        { "type": "item", "name": "utilitycraft:raw_lead", "weight": 2, "functions": [{ "function": "set_count", "count": { "min": 1, "max": 2 } }] }
+      ]
     },
     {
       "rolls": 1,
-      "conditions": [{ "condition": "match_tool", "minecraft:match_tool_filter_any": ["minecraft:is_pickaxe"], "enchantments": [{ "enchantment": "silk_touch", "levels": { "range_max": 0 } }, { "enchantment": "fortune", "levels": { "range_min": 3 } }] }],
-      "entries": [{ "type": "item", "name": "utilitycraft:raw_lead" }, { "type": "empty" }]
+      "conditions": [
+        { "condition": "match_tool", "minecraft:match_tool_filter_any": ["minecraft:is_pickaxe"] },
+        { "condition": "match_tool", "operator": "not", "enchantments": [{ "enchantment": "silk_touch", "levels": { "range_min": 1 } }] },
+        { "condition": "match_tool", "enchantments": [{ "enchantment": "fortune", "levels": { "range_min": 3 } }] }
+      ],
+      "entries": [
+        { "type": "empty", "weight": 2 },
+        { "type": "item", "name": "utilitycraft:raw_lead", "weight": 3, "functions": [{ "function": "set_count", "count": { "min": 1, "max": 3 } }] }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "Dash Watch",
+      "label": "UC Comp",
       "type": "shell",
       "command": "regolith watch",
       "isBackground": true,
