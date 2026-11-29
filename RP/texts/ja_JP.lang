@@ -2672,8 +2672,8 @@ ui.utilitycraft:machine_view.machine=マシン
 
 ui.utilitycraft:recipes_panel.name=レシピ
 
-item.utilitycraft:settings=設定
-tile.utilitycraft:settings.tooltip=§r §7 対話して UtilityCraft 設定を開きます\n§o§9@UtilityCraft
+item.utilitycraft:settings=§eUtilityCraftの設定
+tile.utilitycraft:settings.tooltip=§r§7使用すると設定メニューが開きます。\n§r§o§9@UtilityCraft
 
 ui.utilitycraft:upgrades_panel.name=アップグレード
 

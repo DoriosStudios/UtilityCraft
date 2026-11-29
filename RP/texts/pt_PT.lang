@@ -2672,8 +2672,8 @@ ui.utilitycraft:machine_view.machine=Máquina
 
 ui.utilitycraft:recipes_panel.name=Receitas
 
-item.utilitycraft:settings=Definições
-tile.utilitycraft:settings.tooltip=§r §7 Interage para abrir as definições do UtilityCraft\n§o§9@UtilityCraft
+item.utilitycraft:settings=§eDefinições do UtilityCraft
+tile.utilitycraft:settings.tooltip=§r§7Interage para abrir o menu de definições.\n§r§o§9@UtilityCraft
 
 ui.utilitycraft:upgrades_panel.name=Melhorias
 

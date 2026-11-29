@@ -2672,8 +2672,8 @@ ui.utilitycraft:machine_view.machine=Maschine
 
 ui.utilitycraft:recipes_panel.name=Rezepte
 
-item.utilitycraft:settings=Einstellungen
-tile.utilitycraft:settings.tooltip=§r §7 Interagieren Sie, um die UtilityCraft-Einstellungen zu öffnen\n§o§9@UtilityCraft
+item.utilitycraft:settings=§eUtilityCraft – Einstellungen
+tile.utilitycraft:settings.tooltip=§r§7Interagiere, um das Einstellungsmenü zu öffnen.\n§r§o§9@UtilityCraft
 
 ui.utilitycraft:upgrades_panel.name=Verbesserungen
 

@@ -2672,8 +2672,8 @@ ui.utilitycraft:machine_view.machine=机器
 
 ui.utilitycraft:recipes_panel.name=配方
 
-item.utilitycraft:settings=设置
-tile.utilitycraft:settings.tooltip=§r §7交互以打开UtilityCraft设置\n§o§9@UtilityCraft
+item.utilitycraft:settings=§eUtilityCraft 设置
+tile.utilitycraft:settings.tooltip=§r§7使用以打开设置菜单。\n§r§o§9@UtilityCraft
 
 ui.utilitycraft:upgrades_panel.name=升级
 
