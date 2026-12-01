@@ -1,4 +1,5 @@
 {
+  "capabilities": ["pbr"],
   "format_version": 2,
   "metadata": {
     "product_type": "addon",
@@ -8,7 +9,7 @@
   "header": {
     "name": "§aUtilityCraft§r",
     "description": "v3.6.3 §6Dorios Studios",
-    "min_engine_version": [1, 20, 0],
+    "min_engine_version": [1, 21, 120],
     "uuid": "b8bff6b0-417e-43fb-9451-d1d9d80c309f",
     "version": [3, 6, 3]
   },
