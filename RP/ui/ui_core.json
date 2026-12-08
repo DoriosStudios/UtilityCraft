@@ -2831,6 +2831,11 @@
             }
         ]
     },
+    "toggle_button_icon": {
+        "type": "image",
+        "texture": "$toggle_icon_state_texture",
+        "uv_size": "$toggle_icon_uv_size"
+    },
     "toggle_button": {
         "type": "panel",
         "$toggle_layer|default": 0,
@@ -2866,6 +2871,7 @@
         ],
         "$toggle_bg_layer|default": -6,
         "$has_toggle_icon|default": false,
+        "$toggle_icon_control|default": "uc.toggle_button_icon",
         "$toggle_icon_size|default": [
             16,
             16
@@ -2955,6 +2961,7 @@
                             "unchecked": {
                                 "type": "panel",
                                 "layer": 0,
+                                "$toggle_icon_state_texture": "$toggle_icon_unchecked",
                                 "controls": [
                                     {
                                         "bg_image": {
@@ -2963,11 +2970,8 @@
                                         }
                                     },
                                     {
-                                        "icon": {
-                                            "type": "image",
-                                            "texture": "$toggle_icon_unchecked",
+                                        "icon@$toggle_icon_control": {
                                             "size": "$toggle_icon_size",
-                                            "uv_size": "$toggle_icon_uv_size",
                                             "layer": 1,
                                             "visible": "$has_toggle_icon"
                                         }
@@ -2979,6 +2983,7 @@
                             "checked": {
                                 "type": "panel",
                                 "layer": 0,
+                                "$toggle_icon_state_texture": "$toggle_icon_checked",
                                 "controls": [
                                     {
                                         "bg_image": {
@@ -2987,11 +2992,8 @@
                                         }
                                     },
                                     {
-                                        "icon": {
-                                            "type": "image",
-                                            "texture": "$toggle_icon_checked",
+                                        "icon@$toggle_icon_control": {
                                             "size": "$toggle_icon_size",
-                                            "uv_size": "$toggle_icon_uv_size",
                                             "layer": 1,
                                             "visible": "$has_toggle_icon"
                                         }
@@ -3003,6 +3005,7 @@
                             "unchecked_hover": {
                                 "type": "panel",
                                 "layer": 0,
+                                "$toggle_icon_state_texture": "$toggle_icon_unchecked_hover",
                                 "controls": [
                                     {
                                         "bg_image": {
@@ -3011,11 +3014,8 @@
                                         }
                                     },
                                     {
-                                        "icon": {
-                                            "type": "image",
-                                            "texture": "$toggle_icon_unchecked_hover",
+                                        "icon@$toggle_icon_control": {
                                             "size": "$toggle_icon_size",
-                                            "uv_size": "$toggle_icon_uv_size",
                                             "layer": 1,
                                             "visible": "$has_toggle_icon"
                                         }
@@ -3042,6 +3042,7 @@
                             "checked_hover": {
                                 "type": "panel",
                                 "layer": 0,
+                                "$toggle_icon_state_texture": "$toggle_icon_checked_hover",
                                 "controls": [
                                     {
                                         "bg_image": {
@@ -3050,11 +3051,8 @@
                                         }
                                     },
                                     {
-                                        "icon": {
-                                            "type": "image",
-                                            "texture": "$toggle_icon_checked_hover",
+                                        "icon@$toggle_icon_control": {
                                             "size": "$toggle_icon_size",
-                                            "uv_size": "$toggle_icon_uv_size",
                                             "layer": 1,
                                             "visible": "$has_toggle_icon"
                                         }
@@ -3097,6 +3095,7 @@
                                 "type": "panel",
                                 "alpha": 0.7,
                                 "layer": 0,
+                                "$toggle_icon_state_texture": "$toggle_icon_unchecked",
                                 "controls": [
                                     {
                                         "bg_image": {
@@ -3105,11 +3104,8 @@
                                         }
                                     },
                                     {
-                                        "icon": {
-                                            "type": "image",
-                                            "texture": "$toggle_icon_unchecked",
+                                        "icon@$toggle_icon_control": {
                                             "size": "$toggle_icon_size",
-                                            "uv_size": "$toggle_icon_uv_size",
                                             "layer": 1,
                                             "visible": "$has_toggle_icon"
                                         }
@@ -3122,6 +3118,7 @@
                                 "type": "panel",
                                 "alpha": 0.7,
                                 "layer": 0,
+                                "$toggle_icon_state_texture": "$toggle_icon_checked",
                                 "controls": [
                                     {
                                         "bg_image": {
@@ -3130,11 +3127,8 @@
                                         }
                                     },
                                     {
-                                        "icon": {
-                                            "type": "image",
-                                            "texture": "$toggle_icon_checked",
+                                        "icon@$toggle_icon_control": {
                                             "size": "$toggle_icon_size",
-                                            "uv_size": "$toggle_icon_uv_size",
                                             "layer": 1,
                                             "visible": "$has_toggle_icon"
                                         }
@@ -3147,6 +3141,7 @@
                                 "type": "panel",
                                 "alpha": 0.7,
                                 "layer": 0,
+                                "$toggle_icon_state_texture": "$toggle_icon_unchecked_hover",
                                 "controls": [
                                     {
                                         "bg_image": {
@@ -3155,11 +3150,8 @@
                                         }
                                     },
                                     {
-                                        "icon": {
-                                            "type": "image",
-                                            "texture": "$toggle_icon_unchecked_hover",
+                                        "icon@$toggle_icon_control": {
                                             "size": "$toggle_icon_size",
-                                            "uv_size": "$toggle_icon_uv_size",
                                             "layer": 1,
                                             "visible": "$has_toggle_icon"
                                         }
@@ -3172,6 +3164,7 @@
                                 "type": "panel",
                                 "alpha": 0.7,
                                 "layer": 0,
+                                "$toggle_icon_state_texture": "$toggle_icon_checked_hover",
                                 "controls": [
                                     {
                                         "bg_image": {
@@ -3180,11 +3173,8 @@
                                         }
                                     },
                                     {
-                                        "icon": {
-                                            "type": "image",
-                                            "texture": "$toggle_icon_checked_hover",
+                                        "icon@$toggle_icon_control": {
                                             "size": "$toggle_icon_size",
-                                            "uv_size": "$toggle_icon_uv_size",
                                             "layer": 1,
                                             "visible": "$has_toggle_icon"
                                         }

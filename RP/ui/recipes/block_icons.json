@@ -1,0 +1,681 @@
+{
+  "namespace": "uc",
+  "recipe_block_compressed_blackstone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_blackstone", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_blackstone_2@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_blackstone_2", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_blackstone_3@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_blackstone_3", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_blackstone_4@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_blackstone_4", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_coal_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_coal_block", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_cobbled_deepslate@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_cobbled_deepslate", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_cobbled_deepslate_2@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_cobbled_deepslate_2", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_cobbled_deepslate_3@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_cobbled_deepslate_3", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_cobbled_deepslate_4@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_cobbled_deepslate_4", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_cobblestone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_cobblestone", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_blackstone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_blackstone", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_blackstone_2@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_blackstone_2", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_blackstone_3@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_blackstone_3", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_blackstone_4@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_blackstone_4", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_cobbled_deepslate@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_cobbled_deepslate", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_cobbled_deepslate_2@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_cobbled_deepslate_2", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_cobbled_deepslate_3@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_cobbled_deepslate_3", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_cobbled_deepslate_4@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_cobbled_deepslate_4", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_endstone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_endstone", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_endstone_2@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_endstone_2", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_endstone_3@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_endstone_3", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_endstone_4@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_endstone_4", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_netherrack@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_netherrack", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_netherrack_2@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_netherrack_2", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_netherrack_3@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_netherrack_3", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_crushed_netherrack_4@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_crushed_netherrack_4", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_deepslate@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_deepslate", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_deepslate_2@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_deepslate_2", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_deepslate_3@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_deepslate_3", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_deepslate_4@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_deepslate_4", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_diamond_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_diamond_block", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_dirt@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_dirt", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_dirt_2@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_dirt_2", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_dirt_3@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_dirt_3", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_dirt_4@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_dirt_4", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_endstone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_endstone", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_endstone_2@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_endstone_2", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_endstone_3@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_endstone_3", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_endstone_4@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_endstone_4", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_gravel@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_gravel", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_gravel_2@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_gravel_2", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_gravel_3@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_gravel_3", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_gravel_4@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_gravel_4", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_iron_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_iron_block", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_netherrack@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_netherrack", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_netherrack_2@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_netherrack_2", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_netherrack_3@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_netherrack_3", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_netherrack_4@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_netherrack_4", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_sand@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_sand", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_sand_2@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_sand_2", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_sand_3@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_sand_3", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_sand_4@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_sand_4", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_stone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_stone", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_stone_2@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_stone_2", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_stone_3@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_stone_3", "#item_id_aux": 0 }
+  },
+  "recipe_block_compressed_stone_4@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:compressed_stone_4", "#item_id_aux": 0 }
+  },
+  "recipe_block_crushed_blackstone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:crushed_blackstone", "#item_id_aux": 0 }
+  },
+  "recipe_block_crushed_cobbled_deepslate@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:crushed_cobbled_deepslate", "#item_id_aux": 0 }
+  },
+  "recipe_block_crushed_endstone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:crushed_endstone", "#item_id_aux": 0 }
+  },
+  "recipe_block_crushed_netherrack@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:crushed_netherrack", "#item_id_aux": 0 }
+  },
+  "recipe_block_deepslate_lead_ore@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:deepslate_lead_ore", "#item_id_aux": 0 }
+  },
+  "recipe_block_deepslate_uranium_ore@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:deepslate_uranium_ore", "#item_id_aux": 0 }
+  },
+  "recipe_block_double_compressed_cobblestone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:double_compressed_cobblestone", "#item_id_aux": 0 }
+  },
+  "recipe_block_energized_iron_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:energized_iron_block", "#item_id_aux": 0 }
+  },
+  "recipe_block_lead_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:lead_block", "#item_id_aux": 0 }
+  },
+  "recipe_block_lead_ore@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:lead_ore", "#item_id_aux": 0 }
+  },
+  "recipe_block_nonuple_compressed_cobblestone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:nonuple_compressed_cobblestone", "#item_id_aux": 0 }
+  },
+  "recipe_block_octuple_compressed_cobblestone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:octuple_compressed_cobblestone", "#item_id_aux": 0 }
+  },
+  "recipe_block_quadruple_compressed_cobblestone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:quadruple_compressed_cobblestone", "#item_id_aux": 0 }
+  },
+  "recipe_block_quintuple_compressed_cobblestone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:quintuple_compressed_cobblestone", "#item_id_aux": 0 }
+  },
+  "recipe_block_raw_energized_iron_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:raw_energized_iron_block", "#item_id_aux": 0 }
+  },
+  "recipe_block_raw_lead_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:raw_lead_block", "#item_id_aux": 0 }
+  },
+  "recipe_block_raw_steel_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:raw_steel_block", "#item_id_aux": 0 }
+  },
+  "recipe_block_raw_uranium_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:raw_uranium_block", "#item_id_aux": 0 }
+  },
+  "recipe_block_septuple_compressed_cobblestone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:septuple_compressed_cobblestone", "#item_id_aux": 0 }
+  },
+  "recipe_block_sextuple_compressed_cobblestone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:sextuple_compressed_cobblestone", "#item_id_aux": 0 }
+  },
+  "recipe_block_silicon_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:silicon_block", "#item_id_aux": 0 }
+  },
+  "recipe_block_steel_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:steel_block", "#item_id_aux": 0 }
+  },
+  "recipe_block_triple_compressed_cobblestone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:triple_compressed_cobblestone", "#item_id_aux": 0 }
+  },
+  "recipe_block_uranium_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:uranium_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_acacia_leaves@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:acacia_leaves", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_acacia_log@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:acacia_log", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_acacia_sapling@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:acacia_sapling", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_allium@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:allium", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_amethyst_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:amethyst_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_ancient_debris@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:ancient_debris", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_andesite@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:andesite", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_azalea@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:azalea", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_azalea_leaves@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:azalea_leaves", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_azalea_leaves_flowered@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:azalea_leaves_flowered", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_azure_bluet@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:azure_bluet", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_basalt@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:basalt", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_birch_leaves@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:birch_leaves", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_birch_log@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:birch_log", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_birch_sapling@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:birch_sapling", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_blackstone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:blackstone", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_blue_ice@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:blue_ice", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_blue_orchid@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:blue_orchid", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_bone_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:bone_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_brick_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:brick_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_brown_mushroom@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:brown_mushroom", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_cactus@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:cactus", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_cactus_flower@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:cactus_flower", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_calcite@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:calcite", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_cherry_leaves@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:cherry_leaves", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_cherry_log@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:cherry_log", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_cherry_sapling@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:cherry_sapling", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_chorus_flower@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:chorus_flower", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_cinnabar@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:cinnabar", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_clay@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:clay", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_coal_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:coal_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_coal_ore@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:coal_ore", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_cobbled_deepslate@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:cobbled_deepslate", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_cobblestone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:cobblestone", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_conduit@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:conduit", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_copper_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:copper_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_copper_ore@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:copper_ore", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_cornflower@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:cornflower", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_crimson_fungus@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:crimson_fungus", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_crimson_nylium@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:crimson_nylium", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_crimson_stem@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:crimson_stem", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_crying_obsidian@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:crying_obsidian", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_dandelion@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:dandelion", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_dark_oak_leaves@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:dark_oak_leaves", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_dark_oak_log@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:dark_oak_log", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_dark_oak_sapling@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:dark_oak_sapling", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_deepslate@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:deepslate", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_deepslate_coal_ore@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:deepslate_coal_ore", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_deepslate_gold_ore@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:deepslate_gold_ore", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_deepslate_iron_ore@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:deepslate_iron_ore", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_diamond_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:diamond_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_diorite@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:diorite", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_dirt@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:dirt", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_dirt_with_roots@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:dirt_with_roots", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_dried_kelp_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:dried_kelp_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_dripstone_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:dripstone_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_emerald_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:emerald_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_end_stone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:end_stone", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_flowering_azalea@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:flowering_azalea", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_gilded_blackstone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:gilded_blackstone", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_glass@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:glass", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_glowstone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:glowstone", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_gold_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:gold_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_gold_ore@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:gold_ore", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_granite@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:granite", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_grass_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:grass_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_gravel@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:gravel", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_hay_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:hay_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_ice@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:ice", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_iron_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:iron_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_iron_ore@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:iron_ore", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_jungle_leaves@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:jungle_leaves", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_jungle_log@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:jungle_log", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_jungle_sapling@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:jungle_sapling", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_lilac@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:lilac", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_lily_of_the_valley@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:lily_of_the_valley", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_mangrove_leaves@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:mangrove_leaves", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_mangrove_log@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:mangrove_log", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_mangrove_propagule@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:mangrove_propagule", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_mangrove_roots@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:mangrove_roots", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_melon_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:melon_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_moss_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:moss_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_mossy_cobblestone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:mossy_cobblestone", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_mossy_stone_bricks@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:mossy_stone_bricks", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_mud@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:mud", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_mycelium@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:mycelium", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_nether_brick@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:nether_brick", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_nether_gold_ore@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:nether_gold_ore", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_nether_wart_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:nether_wart_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_netherite_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:netherite_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_netherrack@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:netherrack", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_oak_leaves@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:oak_leaves", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_oak_log@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:oak_log", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_oak_sapling@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:oak_sapling", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_obsidian@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:obsidian", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_orange_tulip@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:orange_tulip", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_oxeye_daisy@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:oxeye_daisy", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_packed_ice@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:packed_ice", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_pale_oak_leaves@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:pale_oak_leaves", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_pale_oak_log@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:pale_oak_log", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_pale_oak_sapling@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:pale_oak_sapling", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_peony@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:peony", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_pink_tulip@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:pink_tulip", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_pitcher_plant@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:pitcher_plant", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_podzol@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:podzol", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_poppy@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:poppy", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_pumpkin@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:pumpkin", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_quartz_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:quartz_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_quartz_ore@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:quartz_ore", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_raw_copper_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:raw_copper_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_raw_gold_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:raw_gold_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_raw_iron_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:raw_iron_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_red_mushroom@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:red_mushroom", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_red_sand@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:red_sand", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_red_sandstone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:red_sandstone", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_red_tulip@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:red_tulip", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_redstone_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:redstone_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_rose_bush@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:rose_bush", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_sand@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:sand", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_sandstone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:sandstone", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_sculk@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:sculk", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_sculk_catalyst@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:sculk_catalyst", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_shroomlight@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:shroomlight", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_slime@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:slime", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_snow@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:snow", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_soul_sand@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:soul_sand", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_soul_soil@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:soul_soil", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_spore_blossom@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:spore_blossom", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_spruce_leaves@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:spruce_leaves", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_spruce_log@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:spruce_log", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_spruce_sapling@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:spruce_sapling", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_stone@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:stone", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_stone_bricks@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:stone_bricks", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_sulfur@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:sulfur", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_sulfur_spike@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:sulfur_spike", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_sunflower@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:sunflower", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_torchflower@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:torchflower", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_tuff@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:tuff", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_vine@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:vine", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_warped_fungus@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:warped_fungus", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_warped_nylium@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:warped_nylium", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_warped_stem@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:warped_stem", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_warped_wart_block@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:warped_wart_block", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_waterlily@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:waterlily", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_white_tulip@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:white_tulip", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_white_wool@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:white_wool", "#item_id_aux": 0 }
+  }
+}

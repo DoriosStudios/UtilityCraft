@@ -1,4 +1,4 @@
-import { world } from '@minecraft/server'
+import { ItemLockMode, world } from '@minecraft/server'
 
 const STACK_REFILL_PROPERTY = "utilitycraft:stackRefillEnabled"
 
@@ -7,12 +7,18 @@ function isStackRefillEnabled(player) {
     return typeof value === "boolean" ? value : true
 }
 
+function isInsightPreview(item) {
+    if (item?.lockMode !== ItemLockMode.slot) return false
+    const [marker, token] = item.getLore()
+    return marker === "dorios_insight:slot_preview" && Boolean(token)
+}
+
 function findMatchingStack(container, typeId, selectedSlot) {
     for (let slot = 0; slot < container.size; slot++) {
         if (slot === selectedSlot) continue
 
         const item = container.getItem(slot)
-        if (item?.typeId === typeId) return slot
+        if (item?.typeId === typeId && !isInsightPreview(item)) return slot
     }
 
     return -1
@@ -42,9 +48,9 @@ world.afterEvents.playerPlaceBlock.subscribe(({ block, player }) => {
 })
 
 world.afterEvents.itemUse.subscribe(({ itemStack, source }) => {
-    refillStack(source, itemStack.typeId)
+    if (!isInsightPreview(itemStack)) refillStack(source, itemStack.typeId)
 })
 
 world.afterEvents.itemCompleteUse.subscribe(({ itemStack, source }) => {
-    refillStack(source, itemStack.typeId)
+    if (!isInsightPreview(itemStack)) refillStack(source, itemStack.typeId)
 })

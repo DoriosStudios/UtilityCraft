@@ -922,6 +922,8 @@
                 "$toggle_index": 61,
                 "$toggle_hover_text": "tile.gravel.name",
                 "$toggle_control_name": "gravel_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_gravel",
                 "$recipe_icon": "textures/blocks/gravel",
                 "offset": [108, 0]
               }
@@ -941,6 +943,8 @@
                 "$toggle_index": 62,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_gravel.name",
                 "$toggle_control_name": "compressed_gravel_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_gravel",
                 "$recipe_icon": "textures/blocks/compressed/gravel",
                 "offset": [0, 0]
               }
@@ -952,6 +956,8 @@
                 "$toggle_index": 63,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_gravel_2.name",
                 "$toggle_control_name": "compressed_gravel_2_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_gravel_2",
                 "$recipe_icon": "textures/blocks/compressed/gravel_2",
                 "offset": [18, 0]
               }
@@ -963,6 +969,8 @@
                 "$toggle_index": 64,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_gravel_3.name",
                 "$toggle_control_name": "compressed_gravel_3_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_gravel_3",
                 "$recipe_icon": "textures/blocks/compressed/gravel_3",
                 "offset": [36, 0]
               }
@@ -974,6 +982,8 @@
                 "$toggle_index": 65,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_gravel_4.name",
                 "$toggle_control_name": "compressed_gravel_4_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_gravel_4",
                 "$recipe_icon": "textures/blocks/compressed/gravel_4",
                 "offset": [54, 0]
               }
@@ -985,6 +995,8 @@
                 "$toggle_index": 66,
                 "$toggle_hover_text": "tile.dirt.name",
                 "$toggle_control_name": "dirt_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_dirt",
                 "$recipe_icon": "textures/blocks/dirt",
                 "offset": [72, 0]
               }
@@ -996,6 +1008,8 @@
                 "$toggle_index": 67,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_dirt.name",
                 "$toggle_control_name": "compressed_dirt_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_dirt",
                 "$recipe_icon": "textures/blocks/compressed/dirt",
                 "offset": [90, 0]
               }
@@ -1007,6 +1021,8 @@
                 "$toggle_index": 68,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_dirt_2.name",
                 "$toggle_control_name": "compressed_dirt_2_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_dirt_2",
                 "$recipe_icon": "textures/blocks/compressed/dirt_2",
                 "offset": [108, 0]
               }
@@ -1026,6 +1042,8 @@
                 "$toggle_index": 69,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_dirt_3.name",
                 "$toggle_control_name": "compressed_dirt_3_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_dirt_3",
                 "$recipe_icon": "textures/blocks/compressed/dirt_3",
                 "offset": [0, 0]
               }
@@ -1037,6 +1055,8 @@
                 "$toggle_index": 70,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_dirt_4.name",
                 "$toggle_control_name": "compressed_dirt_4_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_dirt_4",
                 "$recipe_icon": "textures/blocks/compressed/dirt_4",
                 "offset": [18, 0]
               }
@@ -1048,6 +1068,8 @@
                 "$toggle_index": 71,
                 "$toggle_hover_text": "tile.sand.name",
                 "$toggle_control_name": "sand_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_sand",
                 "$recipe_icon": "textures/blocks/sand",
                 "offset": [36, 0]
               }
@@ -1059,6 +1081,8 @@
                 "$toggle_index": 72,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_sand.name",
                 "$toggle_control_name": "compressed_sand_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_sand",
                 "$recipe_icon": "textures/blocks/compressed/sand",
                 "offset": [54, 0]
               }
@@ -1070,6 +1094,8 @@
                 "$toggle_index": 73,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_sand_2.name",
                 "$toggle_control_name": "compressed_sand_2_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_sand_2",
                 "$recipe_icon": "textures/blocks/compressed/sand_2",
                 "offset": [72, 0]
               }
@@ -1081,6 +1107,8 @@
                 "$toggle_index": 74,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_sand_3.name",
                 "$toggle_control_name": "compressed_sand_3_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_sand_3",
                 "$recipe_icon": "textures/blocks/compressed/sand_3",
                 "offset": [90, 0]
               }
@@ -1092,6 +1120,8 @@
                 "$toggle_index": 75,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_sand_4.name",
                 "$toggle_control_name": "compressed_sand_4_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_sand_4",
                 "$recipe_icon": "textures/blocks/compressed/sand_4",
                 "offset": [108, 0]
               }
@@ -1111,6 +1141,8 @@
                 "$toggle_index": 76,
                 "$toggle_hover_text": "tile.sand.name",
                 "$toggle_control_name": "sand_4_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_sand",
                 "$recipe_icon": "textures/blocks/sand",
                 "offset": [0, 0]
               }
@@ -1122,6 +1154,8 @@
                 "$toggle_index": 77,
                 "$toggle_hover_text": "tile.sand.red.name",
                 "$toggle_control_name": "red_sand_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_red_sand",
                 "$recipe_icon": "textures/blocks/red_sand",
                 "offset": [18, 0]
               }
@@ -1133,6 +1167,8 @@
                 "$toggle_index": 78,
                 "$toggle_hover_text": "tile.packed_ice.name",
                 "$toggle_control_name": "packed_ice_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_packed_ice",
                 "$recipe_icon": "textures/blocks/ice_packed",
                 "offset": [36, 0]
               }
@@ -1144,6 +1180,8 @@
                 "$toggle_index": 79,
                 "$toggle_hover_text": "tile.ice.name",
                 "$toggle_control_name": "ice_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_ice",
                 "$recipe_icon": "textures/blocks/ice",
                 "offset": [54, 0]
               }
@@ -1155,6 +1193,8 @@
                 "$toggle_index": 80,
                 "$toggle_hover_text": "tile.utilitycraft:crushed_netherrack.name",
                 "$toggle_control_name": "crushed_netherrack_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_crushed_netherrack",
                 "$recipe_icon": "textures/blocks/materials/crushed_netherrack",
                 "offset": [72, 0]
               }
@@ -1166,6 +1206,8 @@
                 "$toggle_index": 81,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_netherrack.name",
                 "$toggle_control_name": "compressed_crushed_netherrack_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_netherrack",
                 "$recipe_icon": "textures/blocks/compressed/crushed_netherrack",
                 "offset": [90, 0]
               }
@@ -1177,6 +1219,8 @@
                 "$toggle_index": 82,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_netherrack_2.name",
                 "$toggle_control_name": "compressed_crushed_netherrack_2_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_netherrack_2",
                 "$recipe_icon": "textures/blocks/compressed/crushed_netherrack_2",
                 "offset": [108, 0]
               }
@@ -1196,6 +1240,8 @@
                 "$toggle_index": 83,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_netherrack_3.name",
                 "$toggle_control_name": "compressed_crushed_netherrack_3_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_netherrack_3",
                 "$recipe_icon": "textures/blocks/compressed/crushed_netherrack_3",
                 "offset": [0, 0]
               }
@@ -1207,6 +1253,8 @@
                 "$toggle_index": 84,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_netherrack_4.name",
                 "$toggle_control_name": "compressed_crushed_netherrack_4_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_netherrack_4",
                 "$recipe_icon": "textures/blocks/compressed/crushed_netherrack_4",
                 "offset": [18, 0]
               }
@@ -1218,6 +1266,8 @@
                 "$toggle_index": 85,
                 "$toggle_hover_text": "tile.utilitycraft:crushed_blackstone.name",
                 "$toggle_control_name": "crushed_blackstone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_crushed_blackstone",
                 "$recipe_icon": "textures/blocks/materials/crushed_blackstone",
                 "offset": [36, 0]
               }
@@ -1229,6 +1279,8 @@
                 "$toggle_index": 86,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_blackstone.name",
                 "$toggle_control_name": "compressed_crushed_blackstone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_blackstone",
                 "$recipe_icon": "textures/blocks/compressed/crushed_blackstone",
                 "offset": [54, 0]
               }
@@ -1240,6 +1292,8 @@
                 "$toggle_index": 87,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_blackstone_2.name",
                 "$toggle_control_name": "compressed_crushed_blackstone_2_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_blackstone_2",
                 "$recipe_icon": "textures/blocks/compressed/crushed_blackstone_2",
                 "offset": [72, 0]
               }
@@ -1251,6 +1305,8 @@
                 "$toggle_index": 88,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_blackstone_3.name",
                 "$toggle_control_name": "compressed_crushed_blackstone_3_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_blackstone_3",
                 "$recipe_icon": "textures/blocks/compressed/crushed_blackstone_3",
                 "offset": [90, 0]
               }
@@ -1262,6 +1318,8 @@
                 "$toggle_index": 89,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_blackstone_4.name",
                 "$toggle_control_name": "compressed_crushed_blackstone_4_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_blackstone_4",
                 "$recipe_icon": "textures/blocks/compressed/crushed_blackstone_4",
                 "offset": [108, 0]
               }
@@ -1281,6 +1339,8 @@
                 "$toggle_index": 90,
                 "$toggle_hover_text": "tile.utilitycraft:crushed_endstone.name",
                 "$toggle_control_name": "crushed_endstone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_crushed_endstone",
                 "$recipe_icon": "textures/blocks/materials/crushed_endstone",
                 "offset": [0, 0]
               }
@@ -1292,6 +1352,8 @@
                 "$toggle_index": 91,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_endstone.name",
                 "$toggle_control_name": "compressed_crushed_endstone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_endstone",
                 "$recipe_icon": "textures/blocks/compressed/crushed_endstone",
                 "offset": [18, 0]
               }
@@ -1303,6 +1365,8 @@
                 "$toggle_index": 92,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_endstone_2.name",
                 "$toggle_control_name": "compressed_crushed_endstone_2_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_endstone_2",
                 "$recipe_icon": "textures/blocks/compressed/crushed_endstone_2",
                 "offset": [36, 0]
               }
@@ -1314,6 +1378,8 @@
                 "$toggle_index": 93,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_endstone_3.name",
                 "$toggle_control_name": "compressed_crushed_endstone_3_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_endstone_3",
                 "$recipe_icon": "textures/blocks/compressed/crushed_endstone_3",
                 "offset": [54, 0]
               }
@@ -1325,6 +1391,8 @@
                 "$toggle_index": 94,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_endstone_4.name",
                 "$toggle_control_name": "compressed_crushed_endstone_4_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_endstone_4",
                 "$recipe_icon": "textures/blocks/compressed/crushed_endstone_4",
                 "offset": [72, 0]
               }
@@ -1336,6 +1404,8 @@
                 "$toggle_index": 95,
                 "$toggle_hover_text": "tile.cobbled_deepslate.name",
                 "$toggle_control_name": "cobbled_deepslate_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_cobbled_deepslate",
                 "$recipe_icon": "textures/blocks/deepslate/cobbled_deepslate",
                 "offset": [90, 0]
               }
@@ -1347,6 +1417,8 @@
                 "$toggle_index": 96,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_cobbled_deepslate.name",
                 "$toggle_control_name": "compressed_cobbled_deepslate_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_cobbled_deepslate",
                 "$recipe_icon": "textures/blocks/compressed/cobbled_deepslate",
                 "offset": [108, 0]
               }
@@ -1366,6 +1438,8 @@
                 "$toggle_index": 97,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_cobbled_deepslate_2.name",
                 "$toggle_control_name": "compressed_cobbled_deepslate_2_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_cobbled_deepslate_2",
                 "$recipe_icon": "textures/blocks/compressed/cobbled_deepslate_2",
                 "offset": [0, 0]
               }
@@ -1377,6 +1451,8 @@
                 "$toggle_index": 98,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_cobbled_deepslate_3.name",
                 "$toggle_control_name": "compressed_cobbled_deepslate_3_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_cobbled_deepslate_3",
                 "$recipe_icon": "textures/blocks/compressed/cobbled_deepslate_3",
                 "offset": [18, 0]
               }
@@ -1388,6 +1464,8 @@
                 "$toggle_index": 99,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_cobbled_deepslate_4.name",
                 "$toggle_control_name": "compressed_cobbled_deepslate_4_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_cobbled_deepslate_4",
                 "$recipe_icon": "textures/blocks/compressed/cobbled_deepslate_4",
                 "offset": [36, 0]
               }
@@ -1399,6 +1477,8 @@
                 "$toggle_index": 100,
                 "$toggle_hover_text": "tile.utilitycraft:crushed_cobbled_deepslate.name",
                 "$toggle_control_name": "crushed_cobbled_deepslate_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_crushed_cobbled_deepslate",
                 "$recipe_icon": "textures/blocks/materials/crushed_cobbled_deepslate",
                 "offset": [54, 0]
               }
@@ -1410,6 +1490,8 @@
                 "$toggle_index": 101,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_cobbled_deepslate.name",
                 "$toggle_control_name": "compressed_crushed_cobbled_deepslate_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_cobbled_deepslate",
                 "$recipe_icon": "textures/blocks/compressed/crushed_cobbled_deepslate",
                 "offset": [72, 0]
               }
@@ -1421,6 +1503,8 @@
                 "$toggle_index": 102,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_cobbled_deepslate_2.name",
                 "$toggle_control_name": "compressed_crushed_cobbled_deepslate_2_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_cobbled_deepslate_2",
                 "$recipe_icon": "textures/blocks/compressed/crushed_cobbled_deepslate_2",
                 "offset": [90, 0]
               }
@@ -1432,6 +1516,8 @@
                 "$toggle_index": 103,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_cobbled_deepslate_3.name",
                 "$toggle_control_name": "compressed_crushed_cobbled_deepslate_3_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_cobbled_deepslate_3",
                 "$recipe_icon": "textures/blocks/compressed/crushed_cobbled_deepslate_3",
                 "offset": [108, 0]
               }
@@ -1451,6 +1537,8 @@
                 "$toggle_index": 104,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_crushed_cobbled_deepslate_4.name",
                 "$toggle_control_name": "compressed_crushed_cobbled_deepslate_4_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_crushed_cobbled_deepslate_4",
                 "$recipe_icon": "textures/blocks/compressed/crushed_cobbled_deepslate_4",
                 "offset": [0, 0]
               }
@@ -1852,6 +1940,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.coal_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_coal_block",
                       "$slot_item_texture": "textures/blocks/coal_block"
                     }
                   },
@@ -1925,6 +2015,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.copper_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_copper_block",
                       "$slot_item_texture": "textures/blocks/copper_block"
                     }
                   },
@@ -1948,6 +2040,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.raw_copper_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_raw_copper_block",
                       "$slot_item_texture": "textures/blocks/raw_copper_block"
                     }
                   },
@@ -1971,6 +2065,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.crying_obsidian.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_crying_obsidian",
                       "$slot_item_texture": "textures/blocks/crying_obsidian"
                     }
                   },
@@ -2017,6 +2113,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.diamond_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_diamond_block",
                       "$slot_item_texture": "textures/blocks/diamond_block"
                     }
                   },
@@ -2063,6 +2161,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.emerald_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_emerald_block",
                       "$slot_item_texture": "textures/blocks/emerald_block"
                     }
                   },
@@ -2156,6 +2256,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:energized_iron_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_energized_iron_block",
                       "$slot_item_texture": "textures/blocks/materials/block_of_energized_iron"
                     }
                   },
@@ -2179,6 +2281,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:raw_energized_iron_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_raw_energized_iron_block",
                       "$slot_item_texture": "textures/blocks/materials/block_of_brute_energized_iron"
                     }
                   },
@@ -2252,6 +2356,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.gold_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_gold_block",
                       "$slot_item_texture": "textures/blocks/gold_block"
                     }
                   },
@@ -2275,6 +2381,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.raw_gold_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_raw_gold_block",
                       "$slot_item_texture": "textures/blocks/raw_gold_block"
                     }
                   },
@@ -2348,6 +2456,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.iron_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_iron_block",
                       "$slot_item_texture": "textures/blocks/iron_block"
                     }
                   },
@@ -2371,6 +2481,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.raw_iron_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_raw_iron_block",
                       "$slot_item_texture": "textures/blocks/raw_iron_block"
                     }
                   },
@@ -2418,6 +2530,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.netherite_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_netherite_block",
                       "$slot_item_texture": "textures/blocks/netherite_block"
                     }
                   },
@@ -2462,6 +2576,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.ancient_debris.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_ancient_debris",
                       "$slot_item_texture": "textures/blocks/ancient_debris_side"
                     }
                   },
@@ -2485,6 +2601,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.obsidian.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_obsidian",
                       "$slot_item_texture": "textures/blocks/obsidian"
                     }
                   },
@@ -2578,6 +2696,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:steel_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_steel_block",
                       "$slot_item_texture": "textures/blocks/materials/steel_block"
                     }
                   },
@@ -2601,6 +2721,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:raw_steel_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_raw_steel_block",
                       "$slot_item_texture": "textures/blocks/materials/block_of_raw_steel"
                     }
                   },
@@ -2670,6 +2792,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.bone_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_bone_block",
                       "$slot_item_texture": "textures/blocks/bone_block_top"
                     }
                   },
@@ -2693,6 +2817,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.clay.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_clay",
                       "$slot_item_texture": "textures/blocks/clay"
                     }
                   },
@@ -2716,6 +2842,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.glowstone.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_glowstone",
                       "$slot_item_texture": "textures/blocks/glowstone"
                     }
                   },
@@ -2765,6 +2893,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.brick_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_brick_block",
                       "$slot_item_texture": "textures/blocks/brick"
                     }
                   },
@@ -2788,6 +2918,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.nether_brick.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_nether_brick",
                       "$slot_item_texture": "textures/blocks/nether_brick"
                     }
                   },
@@ -2811,6 +2943,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.hay_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_hay_block",
                       "$slot_item_texture": "textures/blocks/hay_block_side"
                     }
                   },
@@ -2834,6 +2968,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.melon_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_melon_block",
                       "$slot_item_texture": "textures/blocks/melon_side"
                     }
                   },
@@ -2857,6 +2993,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.snow.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_snow",
                       "$slot_item_texture": "textures/blocks/snow"
                     }
                   },
@@ -3007,6 +3145,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.nether_wart_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_nether_wart_block",
                       "$slot_item_texture": "textures/blocks/nether_wart_block"
                     }
                   },
@@ -3030,6 +3170,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.quartz_ore.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_quartz_ore",
                       "$slot_item_texture": "textures/blocks/quartz_ore"
                     }
                   },
@@ -3053,6 +3195,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.quartz_block.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_quartz_block",
                       "$slot_item_texture": "textures/blocks/quartz_block_side"
                     }
                   },
@@ -3102,6 +3246,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.slime.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_slime",
                       "$slot_item_texture": "textures/blocks/slime"
                     }
                   },
@@ -3151,6 +3297,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.leaves.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_dark_oak_leaves",
                       "$slot_item_texture": "textures/blocks/leaves_big_oak_carried"
                     }
                   },
@@ -3174,6 +3322,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "item.calcite.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_calcite",
                       "$slot_item_texture": "textures/blocks/calcite"
                     }
                   },
@@ -3218,11 +3368,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.cobblestone.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_cobblestone",
                       "$slot_item_texture": "textures/blocks/cobblestone"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_gravel",
                       "$slot_item_texture": "textures/blocks/gravel",
                       "$slot_hover_text": "tile.gravel.name",
                       "$has_slot_hover": true
@@ -3239,11 +3393,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_cobblestone.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_cobblestone",
                       "$slot_item_texture": "textures/blocks/compressed/cobblestone"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_gravel",
                       "$slot_item_texture": "textures/blocks/compressed/gravel",
                       "$slot_hover_text": "tile.utilitycraft:compressed_gravel.name",
                       "$has_slot_hover": true
@@ -3260,11 +3418,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:double_compressed_cobblestone.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_double_compressed_cobblestone",
                       "$slot_item_texture": "textures/blocks/compressed/cobblestone_2"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_gravel_2",
                       "$slot_item_texture": "textures/blocks/compressed/gravel_2",
                       "$slot_hover_text": "tile.utilitycraft:compressed_gravel_2.name",
                       "$has_slot_hover": true
@@ -3281,11 +3443,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:triple_compressed_cobblestone.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_triple_compressed_cobblestone",
                       "$slot_item_texture": "textures/blocks/compressed/cobblestone_3"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_gravel_3",
                       "$slot_item_texture": "textures/blocks/compressed/gravel_3",
                       "$slot_hover_text": "tile.utilitycraft:compressed_gravel_3.name",
                       "$has_slot_hover": true
@@ -3302,11 +3468,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:quadruple_compressed_cobblestone.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_quadruple_compressed_cobblestone",
                       "$slot_item_texture": "textures/blocks/compressed/cobblestone_4"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_gravel_4",
                       "$slot_item_texture": "textures/blocks/compressed/gravel_4",
                       "$slot_hover_text": "tile.utilitycraft:compressed_gravel_4.name",
                       "$has_slot_hover": true
@@ -3323,11 +3493,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.gravel.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_gravel",
                       "$slot_item_texture": "textures/blocks/gravel"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_dirt",
                       "$slot_item_texture": "textures/blocks/dirt",
                       "$slot_hover_text": "tile.dirt.name",
                       "$has_slot_hover": true
@@ -3344,11 +3518,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_gravel.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_gravel",
                       "$slot_item_texture": "textures/blocks/compressed/gravel"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_dirt",
                       "$slot_item_texture": "textures/blocks/compressed/dirt",
                       "$slot_hover_text": "tile.utilitycraft:compressed_dirt.name",
                       "$has_slot_hover": true
@@ -3365,11 +3543,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_gravel_2.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_gravel_2",
                       "$slot_item_texture": "textures/blocks/compressed/gravel_2"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_dirt_2",
                       "$slot_item_texture": "textures/blocks/compressed/dirt_2",
                       "$slot_hover_text": "tile.utilitycraft:compressed_dirt_2.name",
                       "$has_slot_hover": true
@@ -3386,11 +3568,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_gravel_3.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_gravel_3",
                       "$slot_item_texture": "textures/blocks/compressed/gravel_3"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_dirt_3",
                       "$slot_item_texture": "textures/blocks/compressed/dirt_3",
                       "$slot_hover_text": "tile.utilitycraft:compressed_dirt_3.name",
                       "$has_slot_hover": true
@@ -3407,11 +3593,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_gravel_4.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_gravel_4",
                       "$slot_item_texture": "textures/blocks/compressed/gravel_4"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_dirt_4",
                       "$slot_item_texture": "textures/blocks/compressed/dirt_4",
                       "$slot_hover_text": "tile.utilitycraft:compressed_dirt_4.name",
                       "$has_slot_hover": true
@@ -3428,11 +3618,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.dirt.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_dirt",
                       "$slot_item_texture": "textures/blocks/dirt"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_sand",
                       "$slot_item_texture": "textures/blocks/sand",
                       "$slot_hover_text": "tile.sand.name",
                       "$has_slot_hover": true
@@ -3449,11 +3643,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_dirt.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_dirt",
                       "$slot_item_texture": "textures/blocks/compressed/dirt"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_sand",
                       "$slot_item_texture": "textures/blocks/compressed/sand",
                       "$slot_hover_text": "tile.utilitycraft:compressed_sand.name",
                       "$has_slot_hover": true
@@ -3470,11 +3668,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_dirt_2.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_dirt_2",
                       "$slot_item_texture": "textures/blocks/compressed/dirt_2"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_sand_2",
                       "$slot_item_texture": "textures/blocks/compressed/sand_2",
                       "$slot_hover_text": "tile.utilitycraft:compressed_sand_2.name",
                       "$has_slot_hover": true
@@ -3491,11 +3693,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_dirt_3.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_dirt_3",
                       "$slot_item_texture": "textures/blocks/compressed/dirt_3"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_sand_3",
                       "$slot_item_texture": "textures/blocks/compressed/sand_3",
                       "$slot_hover_text": "tile.utilitycraft:compressed_sand_3.name",
                       "$has_slot_hover": true
@@ -3512,11 +3718,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_dirt_4.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_dirt_4",
                       "$slot_item_texture": "textures/blocks/compressed/dirt_4"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_sand_4",
                       "$slot_item_texture": "textures/blocks/compressed/sand_4",
                       "$slot_hover_text": "tile.utilitycraft:compressed_sand_4.name",
                       "$has_slot_hover": true
@@ -3533,6 +3743,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.sandstone.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_sandstone",
                       "$slot_item_texture": "textures/blocks/sandstone_bottom"
                     }
                   },
@@ -3542,6 +3754,8 @@
                       "$has_slot_hover": true,
                       "$slot_count_text": "4",
                       "$has_slot_count": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_sand",
                       "$slot_item_texture": "textures/blocks/sand"
                     }
                   }
@@ -3556,6 +3770,8 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.red_sandstone.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_red_sandstone",
                       "$slot_item_texture": "textures/blocks/red_sandstone_bottom"
                     }
                   },
@@ -3565,6 +3781,8 @@
                       "$has_slot_hover": true,
                       "$slot_count_text": "4",
                       "$has_slot_count": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_red_sand",
                       "$slot_item_texture": "textures/blocks/red_sand"
                     }
                   }
@@ -3579,11 +3797,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.blue_ice.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_blue_ice",
                       "$slot_item_texture": "textures/blocks/blue_ice"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_packed_ice",
                       "$slot_item_texture": "textures/blocks/ice_packed",
                       "$slot_hover_text": "tile.packed_ice.name",
                       "$has_slot_hover": true,
@@ -3602,11 +3824,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.packed_ice.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_packed_ice",
                       "$slot_item_texture": "textures/blocks/ice_packed"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_ice",
                       "$slot_item_texture": "textures/blocks/ice",
                       "$slot_hover_text": "tile.ice.name",
                       "$has_slot_hover": true,
@@ -3625,11 +3851,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.netherrack.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_netherrack",
                       "$slot_item_texture": "textures/blocks/netherrack"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_crushed_netherrack",
                       "$slot_item_texture": "textures/blocks/materials/crushed_netherrack",
                       "$slot_hover_text": "tile.utilitycraft:crushed_netherrack.name",
                       "$has_slot_hover": true
@@ -3646,11 +3876,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_netherrack.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_netherrack",
                       "$slot_item_texture": "textures/blocks/compressed/netherrack"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_netherrack",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_netherrack",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_netherrack.name",
                       "$has_slot_hover": true
@@ -3667,11 +3901,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_netherrack_2.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_netherrack_2",
                       "$slot_item_texture": "textures/blocks/compressed/netherrack_2"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_netherrack_2",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_netherrack_2",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_netherrack_2.name",
                       "$has_slot_hover": true
@@ -3688,11 +3926,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_netherrack_3.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_netherrack_3",
                       "$slot_item_texture": "textures/blocks/compressed/netherrack_3"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_netherrack_3",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_netherrack_3",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_netherrack_3.name",
                       "$has_slot_hover": true
@@ -3709,11 +3951,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_netherrack_4.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_netherrack_4",
                       "$slot_item_texture": "textures/blocks/compressed/netherrack_4"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_netherrack_4",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_netherrack_4",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_netherrack_4.name",
                       "$has_slot_hover": true
@@ -3730,11 +3976,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.blackstone.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_blackstone",
                       "$slot_item_texture": "textures/blocks/blackstone"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_crushed_blackstone",
                       "$slot_item_texture": "textures/blocks/materials/crushed_blackstone",
                       "$slot_hover_text": "tile.utilitycraft:crushed_blackstone.name",
                       "$has_slot_hover": true
@@ -3751,11 +4001,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_blackstone.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_blackstone",
                       "$slot_item_texture": "textures/blocks/compressed/blackstone"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_blackstone",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_blackstone",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_blackstone.name",
                       "$has_slot_hover": true
@@ -3772,11 +4026,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_blackstone_2.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_blackstone_2",
                       "$slot_item_texture": "textures/blocks/compressed/blackstone_2"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_blackstone_2",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_blackstone_2",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_blackstone_2.name",
                       "$has_slot_hover": true
@@ -3793,11 +4051,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_blackstone_3.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_blackstone_3",
                       "$slot_item_texture": "textures/blocks/compressed/blackstone_3"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_blackstone_3",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_blackstone_3",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_blackstone_3.name",
                       "$has_slot_hover": true
@@ -3814,11 +4076,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_blackstone_4.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_blackstone_4",
                       "$slot_item_texture": "textures/blocks/compressed/blackstone_4"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_blackstone_4",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_blackstone_4",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_blackstone_4.name",
                       "$has_slot_hover": true
@@ -3835,11 +4101,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.end_stone.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_end_stone",
                       "$slot_item_texture": "textures/blocks/end_stone"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_crushed_endstone",
                       "$slot_item_texture": "textures/blocks/materials/crushed_endstone",
                       "$slot_hover_text": "tile.utilitycraft:crushed_endstone.name",
                       "$has_slot_hover": true
@@ -3856,11 +4126,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_endstone.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_endstone",
                       "$slot_item_texture": "textures/blocks/compressed/endstone"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_endstone",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_endstone",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_endstone.name",
                       "$has_slot_hover": true
@@ -3877,11 +4151,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_endstone_2.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_endstone_2",
                       "$slot_item_texture": "textures/blocks/compressed/endstone_2"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_endstone_2",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_endstone_2",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_endstone_2.name",
                       "$has_slot_hover": true
@@ -3898,11 +4176,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_endstone_3.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_endstone_3",
                       "$slot_item_texture": "textures/blocks/compressed/endstone_3"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_endstone_3",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_endstone_3",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_endstone_3.name",
                       "$has_slot_hover": true
@@ -3919,11 +4201,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_endstone_4.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_endstone_4",
                       "$slot_item_texture": "textures/blocks/compressed/endstone_4"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_endstone_4",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_endstone_4",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_endstone_4.name",
                       "$has_slot_hover": true
@@ -3940,11 +4226,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.deepslate.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_deepslate",
                       "$slot_item_texture": "textures/blocks/deepslate/deepslate"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_cobbled_deepslate",
                       "$slot_item_texture": "textures/blocks/deepslate/cobbled_deepslate",
                       "$slot_hover_text": "tile.cobbled_deepslate.name",
                       "$has_slot_hover": true
@@ -3961,11 +4251,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_deepslate.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_deepslate",
                       "$slot_item_texture": "textures/blocks/compressed/deepslate"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_cobbled_deepslate",
                       "$slot_item_texture": "textures/blocks/compressed/cobbled_deepslate",
                       "$slot_hover_text": "tile.utilitycraft:compressed_cobbled_deepslate.name",
                       "$has_slot_hover": true
@@ -3982,11 +4276,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_deepslate_2.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_deepslate_2",
                       "$slot_item_texture": "textures/blocks/compressed/deepslate_2"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_cobbled_deepslate_2",
                       "$slot_item_texture": "textures/blocks/compressed/cobbled_deepslate_2",
                       "$slot_hover_text": "tile.utilitycraft:compressed_cobbled_deepslate_2.name",
                       "$has_slot_hover": true
@@ -4003,11 +4301,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_deepslate_3.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_deepslate_3",
                       "$slot_item_texture": "textures/blocks/compressed/deepslate_3"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_cobbled_deepslate_3",
                       "$slot_item_texture": "textures/blocks/compressed/cobbled_deepslate_3",
                       "$slot_hover_text": "tile.utilitycraft:compressed_cobbled_deepslate_3.name",
                       "$has_slot_hover": true
@@ -4024,11 +4326,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_deepslate_4.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_deepslate_4",
                       "$slot_item_texture": "textures/blocks/compressed/deepslate_4"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_cobbled_deepslate_4",
                       "$slot_item_texture": "textures/blocks/compressed/cobbled_deepslate_4",
                       "$slot_hover_text": "tile.utilitycraft:compressed_cobbled_deepslate_4.name",
                       "$has_slot_hover": true
@@ -4045,11 +4351,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.cobbled_deepslate.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_cobbled_deepslate",
                       "$slot_item_texture": "textures/blocks/deepslate/cobbled_deepslate"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_crushed_cobbled_deepslate",
                       "$slot_item_texture": "textures/blocks/materials/crushed_cobbled_deepslate",
                       "$slot_hover_text": "tile.utilitycraft:crushed_cobbled_deepslate.name",
                       "$has_slot_hover": true
@@ -4066,11 +4376,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_cobbled_deepslate.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_cobbled_deepslate",
                       "$slot_item_texture": "textures/blocks/compressed/cobbled_deepslate"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_cobbled_deepslate",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_cobbled_deepslate",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_cobbled_deepslate.name",
                       "$has_slot_hover": true
@@ -4087,11 +4401,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_cobbled_deepslate_2.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_cobbled_deepslate_2",
                       "$slot_item_texture": "textures/blocks/compressed/cobbled_deepslate_2"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_cobbled_deepslate_2",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_cobbled_deepslate_2",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_cobbled_deepslate_2.name",
                       "$has_slot_hover": true
@@ -4108,11 +4426,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_cobbled_deepslate_3.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_cobbled_deepslate_3",
                       "$slot_item_texture": "textures/blocks/compressed/cobbled_deepslate_3"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_cobbled_deepslate_3",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_cobbled_deepslate_3",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_cobbled_deepslate_3.name",
                       "$has_slot_hover": true
@@ -4129,11 +4451,15 @@
                     "input@uc.crusher_recipe_input": {
                       "$slot_hover_text": "tile.utilitycraft:compressed_cobbled_deepslate_4.name",
                       "$has_slot_hover": true,
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_cobbled_deepslate_4",
                       "$slot_item_texture": "textures/blocks/compressed/cobbled_deepslate_4"
                     }
                   },
                   {
                     "output@uc.crusher_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_crushed_cobbled_deepslate_4",
                       "$slot_item_texture": "textures/blocks/compressed/crushed_cobbled_deepslate_4",
                       "$slot_hover_text": "tile.utilitycraft:compressed_crushed_cobbled_deepslate_4.name",
                       "$has_slot_hover": true
@@ -4148,6 +4474,8 @@
                 "controls": [
                   {
                     "input@uc.crusher_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_silicon_block",
                       "$slot_item_texture": "textures/blocks/materials/silicon_block",
                       "$slot_hover_text": "tile.utilitycraft:silicon_block.name",
                       "$has_slot_hover": true
@@ -4171,6 +4499,8 @@
                 "controls": [
                   {
                     "input@uc.crusher_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_deepslate_uranium_ore",
                       "$slot_item_texture": "textures/blocks/ores/deepslate_uranium_ore"
                     }
                   },
@@ -4226,6 +4556,8 @@
                 "controls": [
                   {
                     "input@uc.crusher_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_raw_uranium_block",
                       "$slot_item_texture": "textures/blocks/block_of_raw_uranium"
                     }
                   },
@@ -4245,6 +4577,8 @@
                 "controls": [
                   {
                     "input@uc.crusher_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_uranium_block",
                       "$slot_item_texture": "textures/blocks/block_of_uranium"
                     }
                   },
@@ -4264,6 +4598,8 @@
                 "controls": [
                   {
                     "input@uc.crusher_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_lead_ore",
                       "$slot_item_texture": "textures/blocks/ores/lead_ore"
                     }
                   },
@@ -4283,6 +4619,8 @@
                 "controls": [
                   {
                     "input@uc.crusher_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_deepslate_lead_ore",
                       "$slot_item_texture": "textures/blocks/ores/deepslate_lead_ore"
                     }
                   },
@@ -4355,6 +4693,8 @@
                 "controls": [
                   {
                     "input@uc.crusher_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_raw_lead_block",
                       "$slot_item_texture": "textures/blocks/block_of_raw_lead"
                     }
                   },
@@ -4374,6 +4714,8 @@
                 "controls": [
                   {
                     "input@uc.crusher_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_lead_block",
                       "$slot_item_texture": "textures/blocks/block_of_lead"
                     }
                   },

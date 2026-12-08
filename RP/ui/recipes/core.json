@@ -21,6 +21,71 @@
             }
         ]
     },
+    "recipe_slot_item_texture": {
+        "type": "image",
+        "visible": "$has_slot_item",
+        "texture": "$slot_item_texture",
+        "size": [16, 16],
+        "offset": "$slot_item_offset",
+        "anchor_from": "top_middle",
+        "anchor_to": "top_middle",
+        "layer": 6
+    },
+    "recipe_slot_native_item": {
+        "type": "custom",
+        "renderer": "inventory_item_renderer",
+        "size": "$recipe_native_icon_size",
+        "anchor_from": "top_middle",
+        "anchor_to": "top_middle",
+        "layer": 6
+    },
+    "recipe_slot_item_with_native": {
+        "type": "panel",
+        "visible": "$has_slot_item",
+        "$recipe_native_icon_size|default": [16, 16],
+        "size": "$recipe_native_icon_size",
+        "offset": "$slot_item_offset",
+        "anchor_from": "top_middle",
+        "anchor_to": "top_middle",
+        "controls": [
+            {
+                "native_item@$slot_native_item": {}
+            },
+            {
+                "fallback@uc.recipe_slot_item_texture": {
+                    "size": "$recipe_native_icon_size",
+                    "offset": [0, 0],
+                    "bindings": [
+                        {
+                            "binding_type": "view",
+                            "source_control_name": "native_item",
+                            "source_property_name": "(#item_id_aux = 0)",
+                            "target_property_name": "#visible",
+                            "resolve_sibling_scope": true
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "recipe_toggle_native_icon@uc.recipe_slot_item_with_native": {
+        "$recipe_native_icon_size": "$toggle_icon_size",
+        "$slot_item_offset": [0, 0],
+        "$slot_item_texture": "$toggle_icon_state_texture",
+        "$has_slot_item": "$has_toggle_icon",
+        "anchor_from": "center",
+        "anchor_to": "center"
+    },
+    "recipe_result_item_texture": {
+        "type": "image",
+        "texture": "$result_item_texture"
+    },
+    "recipe_result_native_icon@uc.recipe_slot_item_with_native": {
+        "$recipe_native_icon_size": [14, 14],
+        "$has_slot_item": true,
+        "$slot_item_offset": [0, 0],
+        "$slot_item_texture": "$result_item_texture"
+    },
     "recipe_slot_overlay@uc.function_panel": {
         "type": "panel",
         "anchor_from": "center",
@@ -40,6 +105,7 @@
         "$has_slot_count|default": false,
         "$slot_hover_text|default": "",
         "$slot_count_text|default": "",
+        "$slot_item_control|default": "uc.recipe_slot_item_texture",
         "$slot_item_texture|default": "",
         "$slot_item_flipbook_texture|default": "",
         "$slot_item_flipbook_uv|default": "",
@@ -57,19 +123,7 @@
         ],
         "controls": [
             {
-                "recipe_item": {
-                    "type": "image",
-                    "visible": "$has_slot_item",
-                    "texture": "$slot_item_texture",
-                    "size": [
-                        16,
-                        16
-                    ],
-                    "offset": "$slot_item_offset",
-                    "anchor_from": "top_middle",
-                    "anchor_to": "top_middle",
-                    "layer": 6
-                }
+                "recipe_item@$slot_item_control": {}
             },
             {
                 "recipe_item_flipbook": {
@@ -420,6 +474,7 @@
             18
         ],
         "$result_item_texture|default": "",
+        "$result_item_control|default": "uc.recipe_result_item_texture",
         "$result_item_name|default": "",
         "$result_chance_text|default": "0%%",
         "$result_amount_text|default": "x1",
@@ -442,9 +497,7 @@
                 }
             },
             {
-                "item_icon": {
-                    "type": "image",
-                    "texture": "$result_item_texture",
+                "item_icon@$result_item_control": {
                     "anchor_from": "top_left",
                     "anchor_to": "top_left",
                     "size": [

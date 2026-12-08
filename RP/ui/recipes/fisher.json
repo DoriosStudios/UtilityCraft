@@ -456,6 +456,8 @@
       },
       {
         "lily_pad_4_strip@uc.drop_table_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_waterlily",
           "$result_item_texture": "textures/blocks/waterlily",
           "$result_item_name": "Lily Pad",
           "$result_chance_text": "8%%",
@@ -558,6 +560,8 @@
       },
       {
         "lily_pad_6_strip@uc.drop_table_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_waterlily",
           "$result_item_texture": "textures/blocks/waterlily",
           "$result_item_name": "Lily Pad",
           "$result_chance_text": "10%%",
@@ -668,6 +672,8 @@
       },
       {
         "lily_pad_6_strip@uc.drop_table_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_waterlily",
           "$result_item_texture": "textures/blocks/waterlily",
           "$result_item_name": "Lily Pad",
           "$result_chance_text": "12%%",
@@ -826,6 +832,8 @@
       },
       {
         "lily_pad_6_strip@uc.drop_table_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_waterlily",
           "$result_item_texture": "textures/blocks/waterlily",
           "$result_item_name": "Lily Pad",
           "$result_chance_text": "16%%",
@@ -1000,6 +1008,8 @@
       },
       {
         "lily_pad_6_strip@uc.drop_table_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_waterlily",
           "$result_item_texture": "textures/blocks/waterlily",
           "$result_item_name": "Lily Pad",
           "$result_chance_text": "20%%",
@@ -1206,6 +1216,8 @@
       },
       {
         "lily_pad_6_strip@uc.drop_table_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_waterlily",
           "$result_item_texture": "textures/blocks/waterlily",
           "$result_item_name": "Lily Pad",
           "$result_chance_text": "24%%",
@@ -1428,6 +1440,8 @@
       },
       {
         "lily_pad_6_strip@uc.drop_table_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_waterlily",
           "$result_item_texture": "textures/blocks/waterlily",
           "$result_item_name": "Lily Pad",
           "$result_chance_text": "32%%",

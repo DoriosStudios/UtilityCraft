@@ -92,6 +92,7 @@
       18
     ],
     "$result_item_texture|default": "",
+    "$result_item_control|default": "uc.recipe_result_item_texture",
     "$result_item_name|default": "",
     "$result_chance_text|default": "0%%",
     "$result_amount_text|default": "x1",
@@ -114,9 +115,7 @@
         }
       },
       {
-        "item_icon": {
-          "type": "image",
-          "texture": "$result_item_texture",
+        "item_icon@$result_item_control": {
           "anchor_from": "top_left",
           "anchor_to": "top_left",
           "size": [
@@ -302,6 +301,10 @@
       }
     ]
   },
+  "seed_soil_texture": {
+    "type": "image",
+    "texture": "$soil_texture"
+  },
   "seed_soil_strip": {
     "type": "panel",
     "size": [
@@ -309,6 +312,11 @@
       18
     ],
     "$soil_texture|default": "",
+    "$soil_icon_control|default": "uc.seed_soil_texture",
+    "$slot_item_texture": "$soil_texture",
+    "$slot_item_offset": [0, 0],
+    "$has_slot_item": true,
+    "$recipe_native_icon_size": [14, 14],
     "$soil_name|default": "",
     "$soil_speed_text|default": "x1",
     "$soil_efficiency_text|default": "x1",
@@ -331,9 +339,7 @@
         }
       },
       {
-        "soil_icon": {
-          "type": "image",
-          "texture": "$soil_texture",
+        "soil_icon@$soil_icon_control": {
           "anchor_from": "top_left",
           "anchor_to": "top_left",
           "size": [
@@ -560,6 +566,8 @@
                 "$toggle_default_state": true,
                 "$toggle_hover_text": "Acacia Sapling",
                 "$toggle_control_name": "seed_acacia_sapling_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_acacia_sapling",
                 "$recipe_icon": "textures/blocks/sapling_acacia",
                 "offset": [
                   0,
@@ -576,6 +584,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Azalea",
                 "$toggle_control_name": "seed_azalea_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_azalea",
                 "$recipe_icon": "textures/blocks/azalea_plant",
                 "offset": [
                   18,
@@ -592,6 +602,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Flowering Azalea",
                 "$toggle_control_name": "seed_flowering_azalea_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_flowering_azalea",
                 "$recipe_icon": "textures/blocks/flowering_azalea_side",
                 "offset": [
                   36,
@@ -624,6 +636,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Birch Sapling",
                 "$toggle_control_name": "seed_birch_sapling_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_birch_sapling",
                 "$recipe_icon": "textures/blocks/sapling_birch",
                 "offset": [
                   72,
@@ -640,6 +654,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Cherry Sapling",
                 "$toggle_control_name": "seed_cherry_sapling_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_cherry_sapling",
                 "$recipe_icon": "textures/blocks/cherry_sapling",
                 "offset": [
                   90,
@@ -656,6 +672,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Dark Oak Sapling",
                 "$toggle_control_name": "seed_dark_oak_sapling_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_dark_oak_sapling",
                 "$recipe_icon": "textures/blocks/sapling_roofed_oak",
                 "offset": [
                   108,
@@ -683,6 +701,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Jungle Sapling",
                 "$toggle_control_name": "seed_jungle_sapling_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_jungle_sapling",
                 "$recipe_icon": "textures/blocks/sapling_jungle",
                 "offset": [
                   0,
@@ -699,6 +719,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Mangrove Propagule",
                 "$toggle_control_name": "seed_mangrove_propagule_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_mangrove_propagule",
                 "$recipe_icon": "textures/blocks/mangrove_propagule",
                 "offset": [
                   18,
@@ -715,6 +737,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Oak Sapling",
                 "$toggle_control_name": "seed_oak_sapling_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_oak_sapling",
                 "$recipe_icon": "textures/blocks/sapling_oak",
                 "offset": [
                   36,
@@ -731,6 +755,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Pale Oak Sapling",
                 "$toggle_control_name": "seed_pale_oak_sapling_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_pale_oak_sapling",
                 "$recipe_icon": "textures/blocks/pale_oak_sapling",
                 "offset": [
                   54,
@@ -747,6 +773,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Spruce Sapling",
                 "$toggle_control_name": "seed_spruce_sapling_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_spruce_sapling",
                 "$recipe_icon": "textures/blocks/sapling_spruce",
                 "offset": [
                   72,
@@ -763,6 +791,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Crimson Fungus",
                 "$toggle_control_name": "seed_crimson_fungus_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_crimson_fungus",
                 "$recipe_icon": "textures/blocks/crimson_fungus",
                 "offset": [
                   90,
@@ -779,6 +809,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Warped Fungus",
                 "$toggle_control_name": "seed_warped_fungus_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_warped_fungus",
                 "$recipe_icon": "textures/blocks/warped_fungus",
                 "offset": [
                   108,
@@ -929,6 +961,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Cactus",
                 "$toggle_control_name": "seed_cactus_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_cactus",
                 "$recipe_icon": "textures/blocks/cactus_side",
                 "offset": [
                   36,
@@ -977,6 +1011,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Chorus Flower",
                 "$toggle_control_name": "seed_chorus_flower_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_chorus_flower",
                 "$recipe_icon": "textures/blocks/chorus_flower",
                 "offset": [
                   90,
@@ -1036,6 +1072,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Red Mushroom",
                 "$toggle_control_name": "seed_red_mushroom_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_red_mushroom",
                 "$recipe_icon": "textures/blocks/mushroom_red",
                 "offset": [
                   18,
@@ -1052,6 +1090,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Brown Mushroom",
                 "$toggle_control_name": "seed_brown_mushroom_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_brown_mushroom",
                 "$recipe_icon": "textures/blocks/mushroom_brown",
                 "offset": [
                   36,
@@ -1175,6 +1215,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Poppy",
                 "$toggle_control_name": "seed_poppy_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_poppy",
                 "$recipe_icon": "textures/blocks/flower_rose",
                 "offset": [
                   36,
@@ -2378,6 +2420,8 @@
     "controls": [
       {
         "acacia_log_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_acacia_log",
           "$result_item_texture": "textures/blocks/log_acacia",
           "$result_item_name": "Acacia Log",
           "$result_chance_text": "100%%",
@@ -2386,6 +2430,8 @@
       },
       {
         "acacia_leaves_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_acacia_leaves",
           "$result_item_texture": "textures/blocks/leaves_acacia",
           "$result_item_name": "Acacia Leaves",
           "$result_chance_text": "100%%",
@@ -2402,6 +2448,8 @@
       },
       {
         "acacia_sapling_3_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_acacia_sapling",
           "$result_item_texture": "textures/blocks/sapling_acacia",
           "$result_item_name": "Acacia Sapling",
           "$result_chance_text": "5%%",
@@ -2440,6 +2488,8 @@
     "controls": [
       {
         "oak_log_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_oak_log",
           "$result_item_texture": "textures/blocks/log_oak",
           "$result_item_name": "Oak Log",
           "$result_chance_text": "100%%",
@@ -2448,6 +2498,8 @@
       },
       {
         "azalea_leaves_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_azalea_leaves",
           "$result_item_texture": "textures/blocks/azalea_leaves",
           "$result_item_name": "Azalea Leaves",
           "$result_chance_text": "100%%",
@@ -2464,6 +2516,8 @@
       },
       {
         "azalea_3_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_azalea",
           "$result_item_texture": "textures/blocks/azalea_plant",
           "$result_item_name": "Azalea",
           "$result_chance_text": "10%%",
@@ -2472,6 +2526,8 @@
       },
       {
         "flowering_azalea_4_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_flowering_azalea",
           "$result_item_texture": "textures/blocks/flowering_azalea_side",
           "$result_item_name": "Flowering Azalea",
           "$result_chance_text": "2%%",
@@ -2510,6 +2566,8 @@
     "controls": [
       {
         "oak_log_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_oak_log",
           "$result_item_texture": "textures/blocks/log_oak",
           "$result_item_name": "Oak Log",
           "$result_chance_text": "100%%",
@@ -2518,6 +2576,8 @@
       },
       {
         "flowering_azalea_leaves_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_azalea_leaves_flowered",
           "$result_item_texture": "textures/blocks/azalea_leaves_flowers",
           "$result_item_name": "Flowering Azalea Leaves",
           "$result_chance_text": "100%%",
@@ -2534,6 +2594,8 @@
       },
       {
         "flowering_azalea_3_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_flowering_azalea",
           "$result_item_texture": "textures/blocks/flowering_azalea_side",
           "$result_item_name": "Flowering Azalea",
           "$result_chance_text": "20%%",
@@ -2542,6 +2604,8 @@
       },
       {
         "spore_flower_4_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_spore_blossom",
           "$result_item_texture": "textures/blocks/spore_blossom",
           "$result_item_name": "Spore Blossom",
           "$result_chance_text": "5%%",
@@ -2580,6 +2644,8 @@
     "controls": [
       {
         "log_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_oak_log",
           "$result_item_texture": "textures/blocks/log_oak",
           "$result_item_name": "Oak Log",
           "$result_chance_text": "100%%",
@@ -2588,6 +2654,8 @@
       },
       {
         "leaves_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_oak_leaves",
           "$result_item_texture": "textures/blocks/leaves_oak",
           "$result_item_name": "Oak Leaves",
           "$result_chance_text": "100%%",
@@ -2666,6 +2734,8 @@
     "controls": [
       {
         "birch_log_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_birch_log",
           "$result_item_texture": "textures/blocks/log_birch",
           "$result_item_name": "Birch Log",
           "$result_chance_text": "100%%",
@@ -2674,6 +2744,8 @@
       },
       {
         "birch_leaves_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_birch_leaves",
           "$result_item_texture": "textures/blocks/leaves_birch",
           "$result_item_name": "Birch Leaves",
           "$result_chance_text": "100%%",
@@ -2690,6 +2762,8 @@
       },
       {
         "birch_sapling_3_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_birch_sapling",
           "$result_item_texture": "textures/blocks/sapling_birch",
           "$result_item_name": "Birch Sapling",
           "$result_chance_text": "5%%",
@@ -2728,6 +2802,8 @@
     "controls": [
       {
         "cherry_log_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_cherry_log",
           "$result_item_texture": "textures/blocks/cherry_log_side",
           "$result_item_name": "Cherry Log",
           "$result_chance_text": "100%%",
@@ -2736,6 +2812,8 @@
       },
       {
         "cherry_leaves_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_cherry_leaves",
           "$result_item_texture": "textures/blocks/cherry_leaves",
           "$result_item_name": "Cherry Leaves",
           "$result_chance_text": "100%%",
@@ -2752,6 +2830,8 @@
       },
       {
         "cherry_sapling_3_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_cherry_sapling",
           "$result_item_texture": "textures/blocks/cherry_sapling",
           "$result_item_name": "Cherry Sapling",
           "$result_chance_text": "5%%",
@@ -2790,6 +2870,8 @@
     "controls": [
       {
         "dark_oak_log_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_dark_oak_log",
           "$result_item_texture": "textures/blocks/log_big_oak",
           "$result_item_name": "Dark Oak Log",
           "$result_chance_text": "100%%",
@@ -2798,6 +2880,8 @@
       },
       {
         "dark_oak_leaves_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_dark_oak_leaves",
           "$result_item_texture": "textures/blocks/leaves_big_oak",
           "$result_item_name": "Dark Oak Leaves",
           "$result_chance_text": "100%%",
@@ -2814,6 +2898,8 @@
       },
       {
         "dark_oak_sapling_3_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_dark_oak_sapling",
           "$result_item_texture": "textures/blocks/sapling_roofed_oak",
           "$result_item_name": "Dark Oak Sapling",
           "$result_chance_text": "5%%",
@@ -2852,6 +2938,8 @@
     "controls": [
       {
         "jungle_log_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_jungle_log",
           "$result_item_texture": "textures/blocks/log_jungle",
           "$result_item_name": "Jungle Log",
           "$result_chance_text": "100%%",
@@ -2860,6 +2948,8 @@
       },
       {
         "jungle_leaves_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_jungle_leaves",
           "$result_item_texture": "textures/blocks/leaves_jungle",
           "$result_item_name": "Jungle Leaves",
           "$result_chance_text": "100%%",
@@ -2884,6 +2974,8 @@
       },
       {
         "jungle_sapling_4_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_jungle_sapling",
           "$result_item_texture": "textures/blocks/sapling_jungle",
           "$result_item_name": "Jungle Sapling",
           "$result_chance_text": "5%%",
@@ -2922,6 +3014,8 @@
     "controls": [
       {
         "mangrove_log_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_mangrove_log",
           "$result_item_texture": "textures/blocks/mangrove_log_side",
           "$result_item_name": "Mangrove Log",
           "$result_chance_text": "100%%",
@@ -2930,6 +3024,8 @@
       },
       {
         "mangrove_leaves_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_mangrove_leaves",
           "$result_item_texture": "textures/blocks/mangrove_leaves",
           "$result_item_name": "Mangrove Leaves",
           "$result_chance_text": "100%%",
@@ -2946,6 +3042,8 @@
       },
       {
         "mangrove_propagule_3_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_mangrove_propagule",
           "$result_item_texture": "textures/blocks/mangrove_propagule",
           "$result_item_name": "Mangrove Propagule",
           "$result_chance_text": "5%%",
@@ -2984,6 +3082,8 @@
     "controls": [
       {
         "log_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_oak_log",
           "$result_item_texture": "textures/blocks/log_oak",
           "$result_item_name": "Oak Log",
           "$result_chance_text": "100%%",
@@ -2992,6 +3092,8 @@
       },
       {
         "leaves_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_oak_leaves",
           "$result_item_texture": "textures/blocks/leaves_oak",
           "$result_item_name": "Oak Leaves",
           "$result_chance_text": "100%%",
@@ -3008,6 +3110,8 @@
       },
       {
         "oak_sapling_3_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_oak_sapling",
           "$result_item_texture": "textures/blocks/sapling_oak",
           "$result_item_name": "Oak Sapling",
           "$result_chance_text": "5%%",
@@ -3046,6 +3150,8 @@
     "controls": [
       {
         "pale_oak_log_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_pale_oak_log",
           "$result_item_texture": "textures/blocks/pale_oak_log_side",
           "$result_item_name": "Pale Oak Log",
           "$result_chance_text": "100%%",
@@ -3054,6 +3160,8 @@
       },
       {
         "pale_oak_leaves_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_pale_oak_leaves",
           "$result_item_texture": "textures/blocks/pale_oak_leaves",
           "$result_item_name": "Pale Oak Leaves",
           "$result_chance_text": "100%%",
@@ -3078,6 +3186,8 @@
       },
       {
         "pale_oak_sapling_4_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_pale_oak_sapling",
           "$result_item_texture": "textures/blocks/pale_oak_sapling",
           "$result_item_name": "Pale Oak Sapling",
           "$result_chance_text": "5%%",
@@ -3116,6 +3226,8 @@
     "controls": [
       {
         "spruce_log_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_spruce_log",
           "$result_item_texture": "textures/blocks/log_spruce",
           "$result_item_name": "Spruce Log",
           "$result_chance_text": "100%%",
@@ -3124,6 +3236,8 @@
       },
       {
         "spruce_leaves_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_spruce_leaves",
           "$result_item_texture": "textures/blocks/leaves_spruce",
           "$result_item_name": "Spruce Leaves",
           "$result_chance_text": "100%%",
@@ -3140,6 +3254,8 @@
       },
       {
         "spruce_sapling_3_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_spruce_sapling",
           "$result_item_texture": "textures/blocks/sapling_spruce",
           "$result_item_name": "Spruce Sapling",
           "$result_chance_text": "5%%",
@@ -3262,6 +3378,8 @@
     "controls": [
       {
         "cactus_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_cactus",
           "$result_item_texture": "textures/blocks/cactus_side",
           "$result_item_name": "Cactus",
           "$result_chance_text": "100%%",
@@ -3354,6 +3472,8 @@
       },
       {
         "chorus_flower_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_chorus_flower",
           "$result_item_texture": "textures/blocks/chorus_flower",
           "$result_item_name": "Chorus Flower",
           "$result_chance_text": "5%%",
@@ -3400,6 +3520,8 @@
       },
       {
         "chorus_flower_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_chorus_flower",
           "$result_item_texture": "textures/blocks/chorus_flower",
           "$result_item_name": "Chorus Flower",
           "$result_chance_text": "5%%",
@@ -3438,6 +3560,8 @@
     "controls": [
       {
         "crimson_stem_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_crimson_stem",
           "$result_item_texture": "textures/blocks/huge_fungus/crimson_log_side",
           "$result_item_name": "Crimson Stem",
           "$result_chance_text": "100%%",
@@ -3446,6 +3570,8 @@
       },
       {
         "nether_wart_block_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_nether_wart_block",
           "$result_item_texture": "textures/blocks/nether_wart_block",
           "$result_item_name": "Nether Wart Block",
           "$result_chance_text": "100%%",
@@ -3454,6 +3580,8 @@
       },
       {
         "shroomlight_2_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_shroomlight",
           "$result_item_texture": "textures/blocks/shroomlight",
           "$result_item_name": "Shroomlight",
           "$result_chance_text": "100%%",
@@ -3470,6 +3598,8 @@
       },
       {
         "crimson_fungus_4_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_crimson_fungus",
           "$result_item_texture": "textures/blocks/crimson_fungus",
           "$result_item_name": "Crimson Fungus",
           "$result_chance_text": "5%%",
@@ -3554,6 +3684,8 @@
       },
       {
         "melon_block_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_melon_block",
           "$result_item_texture": "textures/blocks/melon_side",
           "$result_item_name": "Melon",
           "$result_chance_text": "5%%",
@@ -3592,6 +3724,8 @@
     "controls": [
       {
         "red_mushroom_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_red_mushroom",
           "$result_item_texture": "textures/blocks/mushroom_red",
           "$result_item_name": "Red Mushroom",
           "$result_chance_text": "100%%",
@@ -3630,6 +3764,8 @@
     "controls": [
       {
         "brown_mushroom_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_brown_mushroom",
           "$result_item_texture": "textures/blocks/mushroom_brown",
           "$result_item_name": "Brown Mushroom",
           "$result_chance_text": "100%%",
@@ -3752,6 +3888,8 @@
     "controls": [
       {
         "pumpkin_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_pumpkin",
           "$result_item_texture": "textures/blocks/pumpkin_side",
           "$result_item_name": "Pumpkin",
           "$result_chance_text": "100%%",
@@ -3874,6 +4012,8 @@
     "controls": [
       {
         "warped_stem_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_warped_stem",
           "$result_item_texture": "textures/blocks/huge_fungus/warped_stem_side",
           "$result_item_name": "Warped Stem",
           "$result_chance_text": "100%%",
@@ -3882,6 +4022,8 @@
       },
       {
         "warped_wart_block_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_warped_wart_block",
           "$result_item_texture": "textures/blocks/warped_wart_block",
           "$result_item_name": "Warped Wart Block",
           "$result_chance_text": "100%%",
@@ -3890,6 +4032,8 @@
       },
       {
         "shroomlight_2_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_shroomlight",
           "$result_item_texture": "textures/blocks/shroomlight",
           "$result_item_name": "Shroomlight",
           "$result_chance_text": "100%%",
@@ -3906,6 +4050,8 @@
       },
       {
         "warped_fungus_4_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_warped_fungus",
           "$result_item_texture": "textures/blocks/warped_fungus",
           "$result_item_name": "Warped Fungus",
           "$result_chance_text": "5%%",
@@ -3998,6 +4144,8 @@
     "controls": [
       {
         "dandelion_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_dandelion",
           "$result_item_texture": "textures/blocks/flower_dandelion",
           "$result_item_name": "Dandelion",
           "$result_chance_text": "5%%",
@@ -4006,6 +4154,8 @@
       },
       {
         "poppy_1_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_poppy",
           "$result_item_texture": "textures/blocks/flower_rose",
           "$result_item_name": "Poppy",
           "$result_chance_text": "5%%",
@@ -4014,6 +4164,8 @@
       },
       {
         "blue_orchid_2_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_blue_orchid",
           "$result_item_texture": "textures/blocks/flower_blue_orchid",
           "$result_item_name": "Blue Orchid",
           "$result_chance_text": "5%%",
@@ -4022,6 +4174,8 @@
       },
       {
         "allium_3_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_allium",
           "$result_item_texture": "textures/blocks/flower_allium",
           "$result_item_name": "Allium",
           "$result_chance_text": "5%%",
@@ -4030,6 +4184,8 @@
       },
       {
         "azure_bluet_4_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_azure_bluet",
           "$result_item_texture": "textures/blocks/flower_houstonia",
           "$result_item_name": "Azure Bluet",
           "$result_chance_text": "5%%",
@@ -4038,6 +4194,8 @@
       },
       {
         "red_tulip_5_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_red_tulip",
           "$result_item_texture": "textures/blocks/flower_tulip_red",
           "$result_item_name": "Red Tulip",
           "$result_chance_text": "5%%",
@@ -4046,6 +4204,8 @@
       },
       {
         "orange_tulip_6_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_orange_tulip",
           "$result_item_texture": "textures/blocks/flower_tulip_orange",
           "$result_item_name": "Orange Tulip",
           "$result_chance_text": "5%%",
@@ -4054,6 +4214,8 @@
       },
       {
         "white_tulip_7_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_white_tulip",
           "$result_item_texture": "textures/blocks/flower_tulip_white",
           "$result_item_name": "White Tulip",
           "$result_chance_text": "5%%",
@@ -4062,6 +4224,8 @@
       },
       {
         "pink_tulip_8_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_pink_tulip",
           "$result_item_texture": "textures/blocks/flower_tulip_pink",
           "$result_item_name": "Pink Tulip",
           "$result_chance_text": "5%%",
@@ -4070,6 +4234,8 @@
       },
       {
         "oxeye_daisy_9_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_oxeye_daisy",
           "$result_item_texture": "textures/blocks/flower_oxeye_daisy",
           "$result_item_name": "Oxeye Daisy",
           "$result_chance_text": "5%%",
@@ -4078,6 +4244,8 @@
       },
       {
         "cornflower_10_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_cornflower",
           "$result_item_texture": "textures/blocks/flower_cornflower",
           "$result_item_name": "Cornflower",
           "$result_chance_text": "5%%",
@@ -4086,6 +4254,8 @@
       },
       {
         "lily_of_the_valley_11_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_lily_of_the_valley",
           "$result_item_texture": "textures/blocks/flower_lily_of_the_valley",
           "$result_item_name": "Lily Of The Valley",
           "$result_chance_text": "5%%",
@@ -4094,6 +4264,8 @@
       },
       {
         "sunflower_12_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_sunflower",
           "$result_item_texture": "textures/blocks/double_plant_sunflower_front",
           "$result_item_name": "Sunflower",
           "$result_chance_text": "5%%",
@@ -4102,6 +4274,8 @@
       },
       {
         "lilac_13_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_lilac",
           "$result_item_texture": "textures/blocks/double_plant_syringa_top",
           "$result_item_name": "Lilac",
           "$result_chance_text": "5%%",
@@ -4110,6 +4284,8 @@
       },
       {
         "rose_bush_14_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_rose_bush",
           "$result_item_texture": "textures/blocks/double_plant_rose_top",
           "$result_item_name": "Rose Bush",
           "$result_chance_text": "5%%",
@@ -4118,6 +4294,8 @@
       },
       {
         "peony_15_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_peony",
           "$result_item_texture": "textures/blocks/double_plant_paeonia_top",
           "$result_item_name": "Peony",
           "$result_chance_text": "5%%",
@@ -4126,6 +4304,8 @@
       },
       {
         "pitcher_plant_16_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_pitcher_plant",
           "$result_item_texture": "textures/blocks/pitcher_crop_top_stage_4",
           "$result_item_name": "Pitcher Plant",
           "$result_chance_text": "5%%",
@@ -4134,6 +4314,8 @@
       },
       {
         "torchflower_17_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_torchflower",
           "$result_item_texture": "textures/blocks/torchflower",
           "$result_item_name": "Torchflower",
           "$result_chance_text": "5%%",
@@ -4142,6 +4324,8 @@
       },
       {
         "cactus_flower_18_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_cactus_flower",
           "$result_item_texture": "textures/blocks/cactus_flower",
           "$result_item_name": "Cactus Flower",
           "$result_chance_text": "5%%",
@@ -4476,6 +4660,8 @@
     "controls": [
       {
         "glass_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_glass",
           "$result_item_texture": "textures/blocks/glass",
           "$result_item_name": "Glass",
           "$result_chance_text": "100%%",
@@ -4798,6 +4984,8 @@
     "controls": [
       {
         "wool_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_white_wool",
           "$result_item_texture": "textures/blocks/wool_colored_white",
           "$result_item_name": "Wool",
           "$result_chance_text": "100%%",
@@ -5534,6 +5722,8 @@
     "controls": [
       {
         "obsidian_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_obsidian",
           "$result_item_texture": "textures/blocks/obsidian",
           "$result_item_name": "Obsidian",
           "$result_chance_text": "100%%",

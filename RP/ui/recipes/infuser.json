@@ -209,6 +209,8 @@
                 "$toggle_index": 8,
                 "$toggle_hover_text": "tile.utilitycraft:steel_block.name",
                 "$toggle_control_name": "steel_block_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_steel_block",
                 "$recipe_icon": "textures/blocks/materials/steel_block",
                 "offset": [18, 0]
               }
@@ -253,6 +255,8 @@
                 "$toggle_index": 12,
                 "$toggle_hover_text": "tile.utilitycraft:energized_iron_block.name",
                 "$toggle_control_name": "energized_iron_block_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_energized_iron_block",
                 "$recipe_icon": "textures/blocks/materials/block_of_energized_iron",
                 "offset": [90, 0]
               }
@@ -368,6 +372,8 @@
                 "$toggle_index": 21,
                 "$toggle_hover_text": "tile.stone.andesite.name",
                 "$toggle_control_name": "andesite_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_andesite",
                 "$recipe_icon": "textures/blocks/stone_andesite",
                 "offset": [0, 0]
               }
@@ -379,6 +385,8 @@
                 "$toggle_index": 22,
                 "$toggle_hover_text": "tile.calcite.name",
                 "$toggle_control_name": "calcite_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_calcite",
                 "$recipe_icon": "textures/blocks/calcite",
                 "offset": [18, 0]
               }
@@ -390,6 +398,8 @@
                 "$toggle_index": 23,
                 "$toggle_hover_text": "tile.stone.diorite.name",
                 "$toggle_control_name": "diorite_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_diorite",
                 "$recipe_icon": "textures/blocks/stone_diorite",
                 "offset": [36, 0]
               }
@@ -401,6 +411,8 @@
                 "$toggle_index": 24,
                 "$toggle_hover_text": "tile.stone.granite.name",
                 "$toggle_control_name": "granite_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_granite",
                 "$recipe_icon": "textures/blocks/stone_granite",
                 "offset": [54, 0]
               }
@@ -412,6 +424,8 @@
                 "$toggle_index": 25,
                 "$toggle_hover_text": "tile.cinnabar.name",
                 "$toggle_control_name": "cinnabar_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_cinnabar",
                 "$recipe_icon": "textures/blocks/cinnabar",
                 "offset": [72, 0]
               }
@@ -423,6 +437,8 @@
                 "$toggle_index": 26,
                 "$toggle_hover_text": "tile.blackstone.name",
                 "$toggle_control_name": "blackstone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_blackstone",
                 "$recipe_icon": "textures/blocks/blackstone",
                 "offset": [90, 0]
               }
@@ -434,6 +450,8 @@
                 "$toggle_index": 27,
                 "$toggle_hover_text": "tile.gilded_blackstone.name",
                 "$toggle_control_name": "gilded_blackstone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_gilded_blackstone",
                 "$recipe_icon": "textures/blocks/gilded_blackstone",
                 "offset": [108, 0]
               }
@@ -453,6 +471,8 @@
                 "$toggle_index": 28,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_blackstone.name",
                 "$toggle_control_name": "compressed_blackstone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_blackstone",
                 "$recipe_icon": "textures/blocks/compressed/blackstone",
                 "offset": [0, 0]
               }
@@ -464,6 +484,8 @@
                 "$toggle_index": 29,
                 "$toggle_hover_text": "tile.netherrack.name",
                 "$toggle_control_name": "netherrack_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_netherrack",
                 "$recipe_icon": "textures/blocks/netherrack",
                 "offset": [18, 0]
               }
@@ -475,6 +497,8 @@
                 "$toggle_index": 30,
                 "$toggle_hover_text": "tile.utilitycraft:compressed_netherrack.name",
                 "$toggle_control_name": "compressed_netherrack_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_netherrack",
                 "$recipe_icon": "textures/blocks/compressed/netherrack",
                 "offset": [36, 0]
               }
@@ -486,6 +510,8 @@
                 "$toggle_index": 31,
                 "$toggle_hover_text": "tile.end_stone.name",
                 "$toggle_control_name": "end_stone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_end_stone",
                 "$recipe_icon": "textures/blocks/end_stone",
                 "offset": [54, 0]
               }
@@ -497,6 +523,8 @@
                 "$toggle_index": 32,
                 "$toggle_hover_text": "tile.crimson_nylium.name",
                 "$toggle_control_name": "crimson_nylium_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_crimson_nylium",
                 "$recipe_icon": "textures/blocks/crimson_nylium_top",
                 "offset": [72, 0]
               }
@@ -508,6 +536,8 @@
                 "$toggle_index": 33,
                 "$toggle_hover_text": "tile.warped_nylium.name",
                 "$toggle_control_name": "warped_nylium_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_warped_nylium",
                 "$recipe_icon": "textures/blocks/warped_nylium_top",
                 "offset": [90, 0]
               }
@@ -519,6 +549,8 @@
                 "$toggle_index": 34,
                 "$toggle_hover_text": "tile.grass.name",
                 "$toggle_control_name": "grass_block_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_grass_block",
                 "$recipe_icon": "textures/blocks/grass_carried",
                 "offset": [108, 0]
               }
@@ -538,6 +570,8 @@
                 "$toggle_index": 35,
                 "$toggle_hover_text": "tile.podzol.name",
                 "$toggle_control_name": "podzol_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_podzol",
                 "$recipe_icon": "textures/blocks/dirt_podzol_top",
                 "offset": [0, 0]
               }
@@ -549,6 +583,8 @@
                 "$toggle_index": 36,
                 "$toggle_hover_text": "tile.mycelium.name",
                 "$toggle_control_name": "mycelium_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_mycelium",
                 "$recipe_icon": "textures/blocks/mycelium_top",
                 "offset": [18, 0]
               }
@@ -560,6 +596,8 @@
                 "$toggle_index": 37,
                 "$toggle_hover_text": "tile.moss_block.name",
                 "$toggle_control_name": "moss_block_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_moss_block",
                 "$recipe_icon": "textures/blocks/moss_block",
                 "offset": [36, 0]
               }
@@ -571,6 +609,8 @@
                 "$toggle_index": 38,
                 "$toggle_hover_text": "tile.mossy_cobblestone.name",
                 "$toggle_control_name": "mossy_cobblestone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_mossy_cobblestone",
                 "$recipe_icon": "textures/blocks/cobblestone_mossy",
                 "offset": [54, 0]
               }
@@ -582,6 +622,8 @@
                 "$toggle_index": 39,
                 "$toggle_hover_text": "tile.stonebrick.mossy.name",
                 "$toggle_control_name": "mossy_stone_bricks_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_mossy_stone_bricks",
                 "$recipe_icon": "textures/blocks/stonebrick_mossy",
                 "offset": [72, 0]
               }
@@ -593,6 +635,8 @@
                 "$toggle_index": 40,
                 "$toggle_hover_text": "tile.dirt_with_roots.name",
                 "$toggle_control_name": "rooted_dirt_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_dirt_with_roots",
                 "$recipe_icon": "textures/blocks/dirt_with_roots",
                 "offset": [90, 0]
               }
@@ -604,6 +648,8 @@
                 "$toggle_index": 41,
                 "$toggle_hover_text": "tile.sculk.name",
                 "$toggle_control_name": "sculk_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_sculk",
                 "$recipe_icon": "textures/blocks/sculk",
                 "offset": [108, 0]
               }
@@ -623,6 +669,8 @@
                 "$toggle_index": 42,
                 "$toggle_hover_text": "tile.sand.red.name",
                 "$toggle_control_name": "red_sand_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_red_sand",
                 "$recipe_icon": "textures/blocks/red_sand",
                 "offset": [0, 0]
               }
@@ -634,6 +682,8 @@
                 "$toggle_index": 43,
                 "$toggle_hover_text": "tile.soul_sand.name",
                 "$toggle_control_name": "soul_sand_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_soul_sand",
                 "$recipe_icon": "textures/blocks/soul_sand",
                 "offset": [18, 0]
               }
@@ -645,6 +695,8 @@
                 "$toggle_index": 44,
                 "$toggle_hover_text": "tile.soul_soil.name",
                 "$toggle_control_name": "soul_soil_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_soul_soil",
                 "$recipe_icon": "textures/blocks/soul_soil",
                 "offset": [36, 0]
               }
@@ -656,6 +708,8 @@
                 "$toggle_index": 45,
                 "$toggle_hover_text": "tile.crying_obsidian.name",
                 "$toggle_control_name": "crying_obsidian_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_crying_obsidian",
                 "$recipe_icon": "textures/blocks/crying_obsidian",
                 "offset": [54, 0]
               }
@@ -898,6 +952,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_cobblestone",
                       "$slot_item_texture": "textures/blocks/cobblestone",
                       "$slot_hover_text": "tile.cobblestone.name",
                       "$has_slot_hover": true
@@ -905,6 +961,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_andesite",
                       "$slot_item_texture": "textures/blocks/stone_andesite",
                       "$slot_hover_text": "tile.stone.andesite.name",
                       "$has_slot_hover": true
@@ -958,6 +1016,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_cobblestone",
                       "$slot_item_texture": "textures/blocks/cobblestone",
                       "$slot_hover_text": "tile.cobblestone.name",
                       "$has_slot_hover": true
@@ -965,6 +1025,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_blackstone",
                       "$slot_item_texture": "textures/blocks/blackstone",
                       "$slot_hover_text": "tile.blackstone.name",
                       "$has_slot_hover": true
@@ -988,6 +1050,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_cobblestone",
                       "$slot_item_texture": "textures/blocks/cobblestone",
                       "$slot_hover_text": "tile.cobblestone.name",
                       "$has_slot_hover": true
@@ -995,6 +1059,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_calcite",
                       "$slot_item_texture": "textures/blocks/calcite",
                       "$slot_hover_text": "tile.calcite.name",
                       "$has_slot_hover": true
@@ -1039,6 +1105,8 @@
                 "controls": [
                   {
                     "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_coal_block",
                       "$slot_item_texture": "textures/blocks/coal_block",
                       "$slot_hover_text": "tile.coal_block.name",
                       "$has_slot_hover": true
@@ -1046,6 +1114,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_cobblestone",
                       "$slot_item_texture": "textures/blocks/compressed/cobblestone",
                       "$slot_hover_text": "tile.utilitycraft:compressed_cobblestone.name",
                       "$has_slot_hover": true
@@ -1053,6 +1123,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_blackstone",
                       "$slot_item_texture": "textures/blocks/compressed/blackstone",
                       "$slot_hover_text": "tile.utilitycraft:compressed_blackstone.name",
                       "$has_slot_hover": true
@@ -1074,6 +1146,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_cobblestone",
                       "$slot_item_texture": "textures/blocks/compressed/cobblestone",
                       "$slot_hover_text": "tile.utilitycraft:compressed_cobblestone.name",
                       "$has_slot_hover": true
@@ -1081,6 +1155,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_compressed_netherrack",
                       "$slot_item_texture": "textures/blocks/compressed/netherrack",
                       "$slot_hover_text": "tile.utilitycraft:compressed_netherrack.name",
                       "$has_slot_hover": true
@@ -1102,6 +1178,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_cobblestone",
                       "$slot_item_texture": "textures/blocks/cobblestone",
                       "$slot_hover_text": "tile.cobblestone.name",
                       "$has_slot_hover": true
@@ -1109,6 +1187,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_diorite",
                       "$slot_item_texture": "textures/blocks/stone_diorite",
                       "$slot_hover_text": "tile.stone.diorite.name",
                       "$has_slot_hover": true
@@ -1130,6 +1210,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_cobblestone",
                       "$slot_item_texture": "textures/blocks/cobblestone",
                       "$slot_hover_text": "tile.cobblestone.name",
                       "$has_slot_hover": true
@@ -1137,6 +1219,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_end_stone",
                       "$slot_item_texture": "textures/blocks/end_stone",
                       "$slot_hover_text": "tile.end_stone.name",
                       "$has_slot_hover": true
@@ -1151,6 +1235,8 @@
                 "controls": [
                   {
                     "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_redstone_block",
                       "$slot_item_texture": "textures/blocks/redstone_block",
                       "$slot_hover_text": "tile.redstone_block.name",
                       "$has_slot_hover": true,
@@ -1160,6 +1246,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_iron_block",
                       "$slot_item_texture": "textures/blocks/iron_block",
                       "$slot_hover_text": "tile.iron_block.name",
                       "$has_slot_hover": true
@@ -1167,6 +1255,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_energized_iron_block",
                       "$slot_item_texture": "textures/blocks/materials/block_of_energized_iron",
                       "$slot_hover_text": "tile.utilitycraft:energized_iron_block.name",
                       "$has_slot_hover": true
@@ -1278,6 +1368,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_cobblestone",
                       "$slot_item_texture": "textures/blocks/cobblestone",
                       "$slot_hover_text": "tile.cobblestone.name",
                       "$has_slot_hover": true
@@ -1285,6 +1377,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_granite",
                       "$slot_item_texture": "textures/blocks/stone_granite",
                       "$slot_hover_text": "tile.stone.granite.name",
                       "$has_slot_hover": true
@@ -1306,6 +1400,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_dirt",
                       "$slot_item_texture": "textures/blocks/dirt",
                       "$slot_hover_text": "tile.dirt.name",
                       "$has_slot_hover": true
@@ -1313,6 +1409,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_grass_block",
                       "$slot_item_texture": "textures/blocks/grass_carried",
                       "$slot_hover_text": "tile.grass.name",
                       "$has_slot_hover": true
@@ -1327,6 +1425,8 @@
                 "controls": [
                   {
                     "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_spruce_sapling",
                       "$slot_item_texture": "textures/blocks/sapling_spruce",
                       "$slot_hover_text": "tile.sapling.spruce.name",
                       "$has_slot_hover": true
@@ -1334,6 +1434,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_grass_block",
                       "$slot_item_texture": "textures/blocks/grass_carried",
                       "$slot_hover_text": "tile.grass.name",
                       "$has_slot_hover": true
@@ -1341,6 +1443,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_podzol",
                       "$slot_item_texture": "textures/blocks/dirt_podzol_top",
                       "$slot_hover_text": "tile.podzol.name",
                       "$has_slot_hover": true
@@ -1364,6 +1468,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_grass_block",
                       "$slot_item_texture": "textures/blocks/grass_carried",
                       "$slot_hover_text": "tile.grass.name",
                       "$has_slot_hover": true
@@ -1371,6 +1477,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_mycelium",
                       "$slot_item_texture": "textures/blocks/mycelium_top",
                       "$slot_hover_text": "tile.mycelium.name",
                       "$has_slot_hover": true
@@ -1385,6 +1493,8 @@
                 "controls": [
                   {
                     "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_vine",
                       "$slot_item_texture": "textures/blocks/vine_carried",
                       "$slot_hover_text": "tile.vine.name",
                       "$has_slot_hover": true,
@@ -1394,6 +1504,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_dirt_with_roots",
                       "$slot_item_texture": "textures/blocks/dirt_with_roots",
                       "$slot_hover_text": "tile.dirt_with_roots.name",
                       "$has_slot_hover": true
@@ -1401,6 +1513,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_moss_block",
                       "$slot_item_texture": "textures/blocks/moss_block",
                       "$slot_hover_text": "tile.moss_block.name",
                       "$has_slot_hover": true
@@ -1415,6 +1529,8 @@
                 "controls": [
                   {
                     "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_moss_block",
                       "$slot_item_texture": "textures/blocks/moss_block",
                       "$slot_hover_text": "tile.moss_block.name",
                       "$has_slot_hover": true
@@ -1422,6 +1538,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_cobblestone",
                       "$slot_item_texture": "textures/blocks/cobblestone",
                       "$slot_hover_text": "tile.cobblestone.name",
                       "$has_slot_hover": true
@@ -1429,6 +1547,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_mossy_cobblestone",
                       "$slot_item_texture": "textures/blocks/cobblestone_mossy",
                       "$slot_hover_text": "tile.mossy_cobblestone.name",
                       "$has_slot_hover": true
@@ -1443,6 +1563,8 @@
                 "controls": [
                   {
                     "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_moss_block",
                       "$slot_item_texture": "textures/blocks/moss_block",
                       "$slot_hover_text": "tile.moss_block.name",
                       "$has_slot_hover": true
@@ -1450,6 +1572,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_stone_bricks",
                       "$slot_item_texture": "textures/blocks/stonebrick",
                       "$slot_hover_text": "tile.stonebrick.name",
                       "$has_slot_hover": true
@@ -1457,6 +1581,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_mossy_stone_bricks",
                       "$slot_item_texture": "textures/blocks/stonebrick_mossy",
                       "$slot_hover_text": "tile.stonebrick.mossy.name",
                       "$has_slot_hover": true
@@ -1538,6 +1664,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_cobblestone",
                       "$slot_item_texture": "textures/blocks/cobblestone",
                       "$slot_hover_text": "tile.cobblestone.name",
                       "$has_slot_hover": true
@@ -1545,6 +1673,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_netherrack",
                       "$slot_item_texture": "textures/blocks/netherrack",
                       "$slot_hover_text": "tile.netherrack.name",
                       "$has_slot_hover": true
@@ -1589,6 +1719,8 @@
                 "controls": [
                   {
                     "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_mangrove_roots",
                       "$slot_item_texture": "textures/blocks/mangrove_roots_top",
                       "$slot_hover_text": "tile.mangrove_roots.name",
                       "$has_slot_hover": true
@@ -1596,6 +1728,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_dirt",
                       "$slot_item_texture": "textures/blocks/dirt",
                       "$slot_hover_text": "tile.dirt.name",
                       "$has_slot_hover": true
@@ -1603,6 +1737,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_dirt_with_roots",
                       "$slot_item_texture": "textures/blocks/dirt_with_roots",
                       "$slot_hover_text": "tile.dirt_with_roots.name",
                       "$has_slot_hover": true
@@ -1624,6 +1760,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_sand",
                       "$slot_item_texture": "textures/blocks/sand",
                       "$slot_hover_text": "tile.sand.name",
                       "$has_slot_hover": true
@@ -1631,6 +1769,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_soul_sand",
                       "$slot_item_texture": "textures/blocks/soul_sand",
                       "$slot_hover_text": "tile.soul_sand.name",
                       "$has_slot_hover": true
@@ -1652,6 +1792,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_dirt",
                       "$slot_item_texture": "textures/blocks/dirt",
                       "$slot_hover_text": "tile.dirt.name",
                       "$has_slot_hover": true
@@ -1659,6 +1801,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_soul_soil",
                       "$slot_item_texture": "textures/blocks/soul_soil",
                       "$slot_hover_text": "tile.soul_soil.name",
                       "$has_slot_hover": true
@@ -1701,6 +1845,8 @@
                 "controls": [
                   {
                     "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_coal_block",
                       "$slot_item_texture": "textures/blocks/coal_block",
                       "$slot_hover_text": "tile.coal_block.name",
                       "$has_slot_hover": true
@@ -1708,6 +1854,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_iron_block",
                       "$slot_item_texture": "textures/blocks/iron_block",
                       "$slot_hover_text": "tile.iron_block.name",
                       "$has_slot_hover": true
@@ -1715,6 +1863,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_steel_block",
                       "$slot_item_texture": "textures/blocks/materials/steel_block",
                       "$slot_hover_text": "tile.utilitycraft:steel_block.name",
                       "$has_slot_hover": true
@@ -1826,6 +1976,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_stone",
                       "$slot_item_texture": "textures/blocks/stone",
                       "$slot_hover_text": "tile.stone.name",
                       "$has_slot_hover": true
@@ -1833,6 +1985,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_cinnabar",
                       "$slot_item_texture": "textures/blocks/cinnabar",
                       "$slot_hover_text": "tile.cinnabar.name",
                       "$has_slot_hover": true
@@ -1847,6 +2001,8 @@
                 "controls": [
                   {
                     "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_nether_wart_block",
                       "$slot_item_texture": "textures/blocks/nether_wart_block",
                       "$slot_hover_text": "tile.nether_wart_block.name",
                       "$has_slot_hover": true
@@ -1854,6 +2010,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_netherrack",
                       "$slot_item_texture": "textures/blocks/netherrack",
                       "$slot_hover_text": "tile.netherrack.name",
                       "$has_slot_hover": true
@@ -1861,6 +2019,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_crimson_nylium",
                       "$slot_item_texture": "textures/blocks/crimson_nylium_top",
                       "$slot_hover_text": "tile.crimson_nylium.name",
                       "$has_slot_hover": true
@@ -1882,6 +2042,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_obsidian",
                       "$slot_item_texture": "textures/blocks/obsidian",
                       "$slot_hover_text": "tile.obsidian.name",
                       "$has_slot_hover": true,
@@ -1891,6 +2053,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_crying_obsidian",
                       "$slot_item_texture": "textures/blocks/crying_obsidian",
                       "$slot_hover_text": "tile.crying_obsidian.name",
                       "$has_slot_hover": true,
@@ -1942,6 +2106,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_blackstone",
                       "$slot_item_texture": "textures/blocks/blackstone",
                       "$slot_hover_text": "tile.blackstone.name",
                       "$has_slot_hover": true
@@ -1949,6 +2115,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_gilded_blackstone",
                       "$slot_item_texture": "textures/blocks/gilded_blackstone",
                       "$slot_hover_text": "tile.gilded_blackstone.name",
                       "$has_slot_hover": true
@@ -2084,6 +2252,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_sand",
                       "$slot_item_texture": "textures/blocks/sand",
                       "$slot_hover_text": "tile.sand.name",
                       "$has_slot_hover": true
@@ -2091,6 +2261,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_red_sand",
                       "$slot_item_texture": "textures/blocks/red_sand",
                       "$slot_hover_text": "tile.sand.red.name",
                       "$has_slot_hover": true
@@ -2112,6 +2284,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_dirt",
                       "$slot_item_texture": "textures/blocks/dirt",
                       "$slot_hover_text": "tile.dirt.name",
                       "$has_slot_hover": true
@@ -2135,6 +2309,8 @@
                 "controls": [
                   {
                     "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_warped_wart_block",
                       "$slot_item_texture": "textures/blocks/warped_wart_block",
                       "$slot_hover_text": "tile.warped_wart_block.name",
                       "$has_slot_hover": true
@@ -2142,6 +2318,8 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_netherrack",
                       "$slot_item_texture": "textures/blocks/netherrack",
                       "$slot_hover_text": "tile.netherrack.name",
                       "$has_slot_hover": true
@@ -2149,6 +2327,8 @@
                   },
                   {
                     "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_warped_nylium",
                       "$slot_item_texture": "textures/blocks/warped_nylium_top",
                       "$slot_hover_text": "tile.warped_nylium.name",
                       "$has_slot_hover": true
