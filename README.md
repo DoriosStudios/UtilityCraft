@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Assets/Renders/title.png" alt="UtilityCraft Ultimate" width="762">
+</p>
+
 # UtilityCraft
 UtilityCraft is a Minecraft Bedrock add-on, also categorized as an addonpack, that brings QoL changes, new utilities and a whole new progression involving machines and energy.
 
