@@ -342,6 +342,10 @@ const crafterRecipeBatches = [
       "output": "utilitycraft:energy_cable",
       "amount": 8
     },
+    "air,fluid_pipe,air,fluid_pipe,dispenser,fluid_pipe,air,fluid_pipe,air": {
+      "output": "utilitycraft:fluid_placer",
+      "amount": 1
+    },
     "air,fluid_pipe,air,fluid_pipe,hopper,fluid_pipe,air,fluid_pipe,air": {
       "output": "utilitycraft:fluid_extractor",
       "amount": 1

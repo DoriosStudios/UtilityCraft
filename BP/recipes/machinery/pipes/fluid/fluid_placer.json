@@ -1,0 +1,32 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "utilitycraft:fluid_placer"
+		},
+		"tags": [
+			"utilitycraft_workbench"
+		],
+		"key": {
+			"D": {
+				"item": "dispenser"
+			},
+			"S": {
+				"item": "utilitycraft:fluid_pipe"
+			}
+		},
+		"pattern": [
+			" S",
+			"SDS",
+			" S"
+		],
+		"result": {
+			"item": "utilitycraft:fluid_placer"
+		},
+		"unlock": [
+			{
+				"item": "utilitycraft:steel_ingot"
+			}
+		]
+	}
+}

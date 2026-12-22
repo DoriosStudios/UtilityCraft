@@ -809,6 +809,7 @@ export namespace registry {
     CRUSHER_RECIPE: "utilitycraft:register_crusher_recipe";
     FLUID_HOLDER: "utilitycraft:register_fluid_holder";
     FLUID_ITEM: "utilitycraft:register_fluid_item";
+    WORLD_FLUID: "utilitycraft:register_world_fluid";
     FUEL: "utilitycraft:register_fuel";
     FURNACE_RECIPE: "utilitycraft:register_furnace_recipe";
     GAS_HOLDER: "utilitycraft:register_gas_holder";
@@ -835,6 +836,7 @@ export namespace registry {
   function registerCrusherRecipe(payload: RegistrationPayload): void;
   function registerFluidHolder(payload: RegistrationPayload): void;
   function registerFluidItem(payload: RegistrationPayload): void;
+  function registerWorldFluid(payload: Record<string, { block: string; sound?: string }>): void;
   function registerFuel(payload: RegistrationPayload): void;
   function registerFurnaceRecipe(payload: RegistrationPayload): void;
   function registerGasHolder(payload: RegistrationPayload): void;

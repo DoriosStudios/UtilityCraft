@@ -13,6 +13,7 @@ import { isIOFaceDisabled } from "../../DoriosLib/containers/ioFaceState.js";
 import { getPersistentUpgradeLevel } from "../upgradeable.js";
 import {
   NETWORK_OFFSETS,
+  PLACER_ID,
   getAttachedContainerEndpoint,
   getContainerFace,
   getNetworkColor,
@@ -25,6 +26,7 @@ import {
   createNetworkRescanScheduler,
 } from "./scheduler.js";
 import { PIPE_DIRECTIONS, isNetworkConnectionOpen } from "./pipeFaces.js";
+import { BUCKET, placeWorldFluid, worldSourceType } from "./worldFluids.js";
 
 /** @typedef {import("@minecraft/server").Block} Block */
 /** @typedef {import("@minecraft/server").Dimension} Dimension */
@@ -32,6 +34,7 @@ import { PIPE_DIRECTIONS, isNetworkConnectionOpen } from "./pipeFaces.js";
 /** @typedef {import("@minecraft/server").Vector3} Vector3 */
 /** @typedef {import("../../DoriosCore/interfaces/fluidIO.js").FluidFace} FluidFace */
 /** @typedef {import("../../DoriosCore/machinery/fluidContainers.js").ResolvedFluidContainer} ResolvedFluidContainer */
+/** @typedef {{type:string, amount:number, unit:number, consume:(amount:number)=>number}} SpecialFluidSource */
 
 const NETWORK_VERSION = 1;
 const MAX_SOURCE_INDEX_ATTEMPTS = 3;
@@ -46,6 +49,7 @@ const EXPORTER_STORAGE_FORMAT = "utilitycraft:fluid_exporter:v1";
  * @property {Vector3} location
  * @property {FluidFace} face
  * @property {Vector3} [importerLocation]
+ * @property {FluidFace} [outlet] Physical nozzle direction, only for a Liquid Placer.
  */
 
 /**
@@ -175,7 +179,8 @@ function normalizeExporterDocument(value) {
     const location = normalizePersistedLocation(targetRaw.location);
     const face = normalizeFace(targetRaw.face);
     const importerLocation = normalizePersistedLocation(targetRaw.importerLocation);
-    if (location && face) targets.push({ location, face, ...(importerLocation ? { importerLocation } : {}) });
+    const outlet = normalizeFace(targetRaw.outlet);
+    if (location && face) targets.push({ location, face, ...(importerLocation ? { importerLocation } : {}), ...(outlet ? { outlet } : {}) });
   }
 
   return {
@@ -442,11 +447,15 @@ function getSourceAccess(runtime, dimension) {
     if (cached.revision === revision) return cached;
   }
 
+  // Natural sources have no entity and can disappear after each transfer.
+  // Keep cached machines on the fast path and avoid an entity query per bucket.
+  runtime.sourceAccess = undefined;
+  const special = readSpecialFluidSource(dimension, source.location);
+  if (special) return special;
   const resolved = DoriosFluid.resolveFluidContainerAt(dimension, source.location);
-  if (!resolved) {
-    runtime.sourceAccess = undefined;
-    return undefined;
-  }
+  // Empty tank blocks have no entity. A refill may create one with the same
+  // config revision, so cached empty output indices would never be refreshed.
+  if (!resolved?.entity) return undefined;
   const indices = DoriosFluid.getFluidOutputIndices(resolved, { face: source.face });
   const revision = DoriosFluid.getFluidContainerRevision(resolved);
   runtime.sourceAccess = { resolved, indices, revision };
@@ -776,36 +785,38 @@ networkRegistrar.block("fluid_extractor", fluidExporterComponent);
 function processFluidExporterTick(block, dimension) {
   if (!globalThis.worldLoaded) return;
   const runtime = getExporterRuntime(block);
-  if (!runtime.persistenceReady || !runtime.document.enabled || !runtime.document.source) return;
+  if (!runtime.persistenceReady || !runtime.document.enabled || !runtime.document.source || !runtime.document.targets.length) return;
 
-  const filterEnabled = hasFilterUpgrade(block);
-  const transferLimit = BASE_TRANSFER_AMOUNT
-    * (getPersistentUpgradeLevel(block, "utilitycraft:speed", 4) + 1);
   const sourceAccess = getSourceAccess(runtime, dimension);
-  if (sourceAccess) {
-    const sourceIndices = filterEnabled
-      && runtime.document.filter.mode === "whitelist"
-      && runtime.filterFluids.size > 0
-      ? getFilteredSourceIndices(sourceAccess.resolved, runtime.document.source.face)
-      : sourceAccess.indices;
-    let attempts = 0;
-    for (const sourceIndex of sourceIndices) {
-      if (attempts >= MAX_SOURCE_INDEX_ATTEMPTS) break;
-      const storage = DoriosFluid.getFluidStorage(sourceAccess.resolved, sourceIndex);
-      if (!storage || storage.get() <= 0) continue;
-      const type = storage.getType();
-      if (!type || type === "empty") continue;
-      if (filterEnabled && !passesFilter(runtime, type)) continue;
-      attempts++;
-      if (transferContainerSource(runtime, dimension, sourceAccess, sourceIndex, transferLimit) > 0) break;
+  if (!sourceAccess) return;
+  const filterEnabled = hasFilterUpgrade(block);
+  if ("unit" in sourceAccess) {
+    if (!filterEnabled || passesFilter(runtime, sourceAccess.type)) {
+      insertSpecialSource(runtime, dimension, sourceAccess);
     }
     return;
   }
 
-  const special = readSpecialFluidSource(dimension, runtime.document.source.location);
-  if (!special || (filterEnabled && !passesFilter(runtime, special.type))) return;
-  const moved = insertSpecialSource(runtime, dimension, special, transferLimit);
-  if (moved > 0) drainSpecialFluidSource(special.block, moved);
+  const transferLimit = BASE_TRANSFER_AMOUNT
+    * (getPersistentUpgradeLevel(block, "utilitycraft:speed", 4) + 1);
+  const sourceIndices = filterEnabled
+    && runtime.document.filter.mode === "whitelist"
+    && runtime.filterFluids.size > 0
+    ? getFilteredSourceIndices(sourceAccess.resolved, runtime.document.source.face)
+    : sourceAccess.indices;
+  let attempts = 0;
+  for (const sourceIndex of sourceIndices) {
+    if (attempts >= MAX_SOURCE_INDEX_ATTEMPTS) break;
+    const storage = DoriosFluid.getFluidStorage(sourceAccess.resolved, sourceIndex);
+    if (!storage) continue;
+    const available = storage.get();
+    if (available <= 0) continue;
+    const type = storage.type;
+    if (!type || type === "empty") continue;
+    if (filterEnabled && !passesFilter(runtime, type)) continue;
+    attempts++;
+    if (transferContainerSource(runtime, dimension, sourceAccess, storage, Math.min(available, transferLimit)) > 0) break;
+  }
 }
 
 /** @param {FluidExporterRuntime} runtime @param {string} type */
@@ -814,10 +825,10 @@ function passesFilter(runtime, type) {
   return runtime.document.filter.mode === "whitelist" ? listed : !listed;
 }
 
-/** @param {FluidExporterRuntime} runtime @param {Dimension} dimension @param {FluidContainerAccess} source @param {number} sourceIndex @param {number} limit */
-function transferContainerSource(runtime, dimension, source, sourceIndex, limit) {
-  return transferAcrossTargets(runtime, dimension, (target, remaining) => DoriosFluid.transferFluid(source.resolved, {
-    sourceIndex,
+/** @param {FluidExporterRuntime} runtime @param {Dimension} dimension @param {FluidContainerAccess} source @param {FluidStorage} storage @param {number} limit */
+function transferContainerSource(runtime, dimension, source, storage, limit) {
+  return transferAcrossTargets(runtime, dimension, storage, (target, remaining) => DoriosFluid.transferFluid(source.resolved, {
+    sourceIndex: storage.index,
     target: target.resolved,
     targetIndices: target.indices,
     maxAmount: remaining,
@@ -826,40 +837,31 @@ function transferContainerSource(runtime, dimension, source, sourceIndex, limit)
 
 /**
  * Inserts external world fluids without creating fractional source units.
- * Vanilla sources move as one bucket and crucibles as complete 250 mB levels.
+ * World sources move as one bucket and crucibles as complete 250 mB levels.
  *
  * @param {FluidExporterRuntime} runtime
  * @param {Dimension} dimension
- * @param {{type:string,amount:number,unit:number}} source
- * @param {number} maxAmount
+ * @param {SpecialFluidSource} source
  */
-function insertSpecialSource(runtime, dimension, source, maxAmount) {
-  const limit = Math.floor(Math.min(maxAmount, source.amount) / source.unit) * source.unit;
-  if (limit <= 0) return 0;
-
-  return transferAcrossTargets(runtime, dimension, (target, remaining) => {
-    let moved = 0;
-    while (remaining - moved >= source.unit) {
-      const added = DoriosFluid.insertFluid(target.resolved, {
-        type: source.type,
-        amount: source.unit,
-        indices: target.indices,
-        exact: true,
-      });
-      if (added !== source.unit) break;
-      moved += added;
-    }
-    return moved;
-  }, limit);
+function insertSpecialSource(runtime, dimension, source) {
+  return transferAcrossTargets(runtime, dimension, source, (target, remaining) =>
+    DoriosFluid.insertFluid(target.resolved, {
+      type: source.type,
+      amount: remaining,
+      indices: target.indices,
+      unit: source.unit,
+      consumeSource: source.consume,
+    }), source.amount);
 }
 
 /**
  * @param {FluidExporterRuntime} runtime
  * @param {Dimension} dimension
+ * @param {{type:string,consume:(amount:number)=>number}} source
  * @param {(target:FluidContainerAccess, remaining:number)=>number} transfer
- * @param {number} [limit]
+ * @param {number} limit
  */
-function transferAcrossTargets(runtime, dimension, transfer, limit = BASE_TRANSFER_AMOUNT) {
+function transferAcrossTargets(runtime, dimension, source, transfer, limit) {
   const targets = runtime.document.targets;
   const count = targets.length;
   if (count === 0 || limit <= 0) return 0;
@@ -871,9 +873,16 @@ function transferAcrossTargets(runtime, dimension, transfer, limit = BASE_TRANSF
     if (runtime.document.mode === "farthest") index = count - 1 - offset;
     else if (runtime.document.mode === "round") index = (runtime.roundIndex + offset) % count;
     else index = offset;
-    const access = getTargetAccess(runtime, dimension, targets[index]);
-    if (!access || access.indices.length === 0) continue;
-    const moved = transfer(access, remaining);
+    const endpoint = targets[index];
+    let moved;
+    if (endpoint.outlet) {
+      if (remaining < BUCKET) continue;
+      moved = placeWorldFluid(dimension, endpoint.location, endpoint.outlet, source);
+    } else {
+      const access = getTargetAccess(runtime, dimension, endpoint);
+      if (!access || access.indices.length === 0) continue;
+      moved = transfer(access, remaining);
+    }
     if (moved <= 0) continue;
     remaining -= moved;
     lastMovedIndex = index;
@@ -888,52 +897,48 @@ function transferAcrossTargets(runtime, dimension, transfer, limit = BASE_TRANSF
 /** @param {FluidExporterRuntime} runtime @param {Dimension} dimension */
 function getSourceFluidTypes(runtime, dimension) {
   const access = getSourceAccess(runtime, dimension);
-  if (access) {
-    const types = new Set();
-    const source = runtime.document.source;
-    const indices = source
-      ? getFilteredSourceIndices(access.resolved, source.face)
-      : access.indices;
-    for (const fluidIndex of indices) {
-      const storage = DoriosFluid.getFluidStorage(access.resolved, fluidIndex);
-      const type = storage?.getType();
-      if (storage && storage.get() > 0 && type && type !== "empty") types.add(type);
-    }
-    return [...types];
+  if (!access) return [];
+  if ("unit" in access) return [access.type];
+  const types = new Set();
+  const source = runtime.document.source;
+  const indices = source
+    ? getFilteredSourceIndices(access.resolved, source.face)
+    : access.indices;
+  for (const fluidIndex of indices) {
+    const storage = DoriosFluid.getFluidStorage(access.resolved, fluidIndex);
+    const type = storage?.type;
+    if (storage && storage.get() > 0 && type && type !== "empty") types.add(type);
   }
-  const source = runtime.document.source
-    ? readSpecialFluidSource(dimension, runtime.document.source.location)
-    : undefined;
-  return source ? [source.type] : [];
+  return [...types];
 }
 
-/** @param {Dimension} dimension @param {Vector3} location */
+/** @param {Dimension} dimension @param {Vector3} location @returns {SpecialFluidSource|undefined} */
 function readSpecialFluidSource(dimension, location) {
   const block = safeGetBlock(dimension, location);
   if (!block) return undefined;
-  if ((block.typeId === "minecraft:water" || block.typeId === "minecraft:lava")
-    && block.permutation.getState("liquid_depth") === 0) {
-    return { block, type: block.typeId.slice("minecraft:".length), amount: 1000, unit: 1000 };
+  const type = worldSourceType(block);
+  if (type) {
+    return {
+      type, amount: BUCKET, unit: BUCKET,
+      consume(amount) {
+        if (amount !== BUCKET || worldSourceType(block) !== type) return 0;
+        block.setType("minecraft:air");
+        return block.isAir ? BUCKET : 0;
+      },
+    };
   }
   if (block.typeId === "utilitycraft:crucible") {
     const level = Number(block.permutation.getState("utilitycraft:lava") ?? 0);
-    return level > 0 ? { block, type: "lava", amount: level * 250, unit: 250 } : undefined;
-  }
-  return undefined;
-}
-
-/** @param {Block} block @param {number} moved */
-function drainSpecialFluidSource(block, moved) {
-  if (block.typeId === "minecraft:water" || block.typeId === "minecraft:lava") {
-    if (moved >= 1000) block.setType("minecraft:air");
-    return;
-  }
-  if (block.typeId === "utilitycraft:crucible") {
-    const current = Number(block.permutation.getState("utilitycraft:lava") ?? 0);
-    const drained = Math.min(current, Math.floor(moved / 250));
-    if (drained > 0) {
-      block.setPermutation(block.permutation.withState("utilitycraft:lava", Math.max(0, current - drained)));
-    }
+    if (level > 0) return {
+      type: "lava", amount: level * 250, unit: 250,
+      consume(amount) {
+        const current = Number(block.permutation.getState("utilitycraft:lava") ?? 0);
+        const levels = amount / 250;
+        if (current < levels) return 0;
+        block.setPermutation(block.permutation.withState("utilitycraft:lava", current - levels));
+        return amount;
+      },
+    };
   }
 }
 
@@ -1035,10 +1040,13 @@ export async function rescanFluidNetwork(rootLocation, dimension) {
         if (neighbor.hasTag(networkColor)) queue.push(normalizeLocation(neighborLocation));
         continue;
       }
-      if (!DoriosFluid.resolveFluidContainerAt(dimension, neighborLocation)) continue;
+      const placer = neighbor.typeId === PLACER_ID;
+      if (placer) {
+        if (neighbor.permutation.getState("minecraft:block_face") !== direction) continue;
+      } else if (!DoriosFluid.resolveFluidContainerAt(dimension, neighborLocation)) continue;
       const face = getContainerFace(offset);
       if (!face) continue;
-      const route = { location: normalizeLocation(neighborLocation), face };
+      const route = { location: normalizeLocation(neighborLocation), face, ...(placer ? { outlet: direction } : {}) };
       routes.set(endpointKey(route), route);
     }
   }
@@ -1053,11 +1061,12 @@ export async function rescanFluidNetwork(rootLocation, dimension) {
     const block = safeGetBlock(dimension, exporter.location);
     if (!block?.hasTag("dorios:isExporter")) continue;
     const runtime = getExporterRuntime(block);
+    const external = block.hasTag("dorios:external_transport");
     runtime.document.source = exporter.source
       ? { location: normalizeLocation(exporter.source.location), face: exporter.source.face }
       : null;
     runtime.document.targets = [...routes.values()]
-      .filter((route) => !blockedSources.has(locationKey(dimension.id, route.location)))
+      .filter((route) => !(external && route.outlet) && !blockedSources.has(locationKey(dimension.id, route.location)))
       .map((route) => ({ route, distance: squaredDistance(exporter.location, route.location) }))
       .sort((left, right) => left.distance - right.distance)
       .map(({ route }) => route);

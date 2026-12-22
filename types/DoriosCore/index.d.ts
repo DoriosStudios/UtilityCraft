@@ -630,6 +630,9 @@ export interface FluidInsertOptions {
   face?: DirectionName;
   indices?: ReadonlyArray<number>;
   exact?: boolean;
+  unit?: number;
+  /** Synchronously consume the full amount or return zero without changing the source. */
+  consumeSource?: (amount: number) => number;
 }
 
 export function resolveFluidContainer(target: FluidContainerTarget): ResolvedFluidContainer | undefined;

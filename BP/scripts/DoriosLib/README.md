@@ -199,10 +199,27 @@ DoriosLib.registry.registerCoolant({
 The registry exposes matching helpers for every UtilityCraft registration
 event: `registerAutoFisherDrop`, `registerBonsai` (legacy),
 `registerCoolant`, `registerCrafterRecipe`, `registerCrusherRecipe`,
-`registerFluidHolder`, `registerFluidItem`, `registerFuel`, `registerFurnaceRecipe`,
+`registerFluidHolder`, `registerFluidItem`, `registerWorldFluid`, `registerFuel`, `registerFurnaceRecipe`,
 `registerGasHolder`, `registerGasItem`, `registerInfuserRecipe`,
 `registerMachineUpgrade`, `registerMelterRecipe`, `registerPlant`, `registerPressRecipe`,
 `registerSieveDrop`, and `registerSpecialContainerSlots`.
+
+To let UtilityCraft extract and place a custom fluid, add `"tag:dorios:world_fluid": {}`
+to the source block's components and register it during module evaluation.
+The helper queues `utilitycraft:register_world_fluid` for world load.
+
+```js
+DoriosLib.registry.registerWorldFluid({
+  dark_matter: { block: "utilitycraft:dark_matter_liquid", sound: "bucket.empty_water" },
+});
+```
+
+Use the existing storage key (lowercase letters, digits and underscores, excluding
+`empty`) and a fully qualified block ID. The placement sound is optional. Each
+custom block represents one full 1,000 mB source in every state. Placement uses
+its default state. Duplicate keys or block IDs and untagged blocks are rejected.
+Water and lava are built in. Registering a world block does not create tank
+entities, bucket items or capsules.
 
 Item Ducts compatibility uses the same world-load queue and its public runtime
 ScriptEvent protocol:

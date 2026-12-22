@@ -262,6 +262,9 @@
 	"utilitycraft:item_exporter": {
 		"sound": "metal"
 	},
+	"utilitycraft:fluid_placer": {
+		"sound": "metal"
+	},
 	"utilitycraft:fluid_extractor": {
 		"sound": "metal"
 	},

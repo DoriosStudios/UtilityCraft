@@ -500,6 +500,9 @@ tile.utilitycraft:item_importer_yellow.tooltip=§r§7- Akzeptierte Verbesserunge
 
 ### [energy.fluid_transport] Flüssigkeitstransport
 
+tile.utilitycraft:fluid_placer.name=Flüssigkeitsplatzierer
+tile.utilitycraft:fluid_placer.tooltip=§r§7- Flüssigkeitsrohr hinten anschließen\n- Platziert eine Quelle für 1.000 mB\n- Redstone pausiert die Platzierung\n§o§9@UtilityCraft
+
 tile.utilitycraft:fluid_extractor.name=Flüssigkeitsextraktor (Standard)
 tile.utilitycraft:fluid_extractor.tooltip=§r§7- Akzeptierte Verbesserungen:\n   §a§7\n§o§9@UtilityCraft
 

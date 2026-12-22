@@ -50,6 +50,7 @@ export const DIRECTION_OFFSETS = {
 
 /** Shared UtilityCraft component registrar installed by the network listener. */
 export const networkRegistrar = createRegistrar("utilitycraft");
+export const PLACER_ID = "utilitycraft:fluid_placer";
 
 /** @param {Vector3} location @param {Vector3} offset */
 export function offsetLocation(location, offset) {
@@ -147,10 +148,12 @@ export function getNetworkColor(block) {
  * @param {Block|undefined} neighbor
  * @param {string[]} networkTags
  * @param {string[]} colorTags
+ * @param {keyof typeof PIPE_DIRECTION_OFFSETS} direction
  */
-function hasVisualConnection(neighbor, networkTags, colorTags) {
+function hasVisualConnection(neighbor, networkTags, colorTags, direction) {
   if (!neighbor) return false;
   if (networkTags.some(tag => neighbor.hasTag(tag))) {
+    if (neighbor.typeId === PLACER_ID) return neighbor.permutation.getState("minecraft:block_face") === direction;
     return !neighbor.hasTag("dorios:isTube")
       || colorTags.some(tag => neighbor.hasTag(tag));
   }
@@ -176,7 +179,7 @@ export function updateGeometry(block) {
   for (const [rawDirection, offset] of Object.entries(PIPE_DIRECTION_OFFSETS)) {
     const direction = /** @type {keyof typeof PIPE_DIRECTION_OFFSETS} */ (rawDirection);
     const neighbor = safeGetBlock(block.dimension, offsetLocation(block.location, offset));
-    let shouldConnect = hasVisualConnection(neighbor, networkTags, colorTags);
+    let shouldConnect = hasVisualConnection(neighbor, networkTags, colorTags, direction);
 
     if (shouldConnect && neighbor && (
       isPipeFaceDisabled(block, direction)
@@ -210,7 +213,7 @@ export function updateEndpointGeometry(block) {
     const direction = /** @type {keyof typeof PIPE_DIRECTION_OFFSETS} */ (rawDirection);
     const visualDirection = getConnectionStateDirection(block, direction);
     const neighbor = safeGetBlock(block.dimension, offsetLocation(block.location, offset));
-    let shouldConnect = hasVisualConnection(neighbor, networkTags, colorTags);
+    let shouldConnect = hasVisualConnection(neighbor, networkTags, colorTags, direction);
     if (shouldConnect && neighbor && (
       isPipeFaceDisabled(block, direction)
       || isPipeFaceDisabled(neighbor, OPPOSITE_DIRECTIONS[direction])

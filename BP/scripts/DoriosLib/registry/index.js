@@ -27,6 +27,7 @@ export const REGISTRATION_EVENT_IDS = Object.freeze({
   CRUSHER_RECIPE: "utilitycraft:register_crusher_recipe",
   FLUID_HOLDER: "utilitycraft:register_fluid_holder",
   FLUID_ITEM: "utilitycraft:register_fluid_item",
+  WORLD_FLUID: "utilitycraft:register_world_fluid",
   FUEL: "utilitycraft:register_fuel",
   FURNACE_RECIPE: "utilitycraft:register_furnace_recipe",
   GAS_HOLDER: "utilitycraft:register_gas_holder",
@@ -101,6 +102,11 @@ export function registerFluidHolder(payload) {
 /** @param {RegistrationPayload} payload */
 export function registerFluidItem(payload) {
   enqueueRegistration(REGISTRATION_EVENT_IDS.FLUID_ITEM, payload);
+}
+
+/** @param {Record<string, {block: string, sound?: string}>} payload Fluid keys mapped to full source blocks. */
+export function registerWorldFluid(payload) {
+  enqueueRegistration(REGISTRATION_EVENT_IDS.WORLD_FLUID, payload);
 }
 
 /** @param {RegistrationPayload} payload */

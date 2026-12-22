@@ -500,6 +500,9 @@ tile.utilitycraft:item_importer_yellow.tooltip=§r§7- Aceita melhorias:\n   §f
 
 ### [energy.fluid_transport] Transporte de líquidos
 
+tile.utilitycraft:fluid_placer.name=Colocador de Líquidos
+tile.utilitycraft:fluid_placer.tooltip=§r§7- Liga um tubo de líquidos à parte de trás\n- Coloca uma fonte por 1.000 mB\n- Redstone interrompe a colocação\n§o§9@UtilityCraft
+
 tile.utilitycraft:fluid_extractor.name=Extrator de Líquidos (Padrão)
 tile.utilitycraft:fluid_extractor.tooltip=§r§7- Aceita melhorias:\n   §a§7\n§o§9@UtilityCraft
 

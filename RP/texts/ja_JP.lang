@@ -500,6 +500,9 @@ tile.utilitycraft:item_importer_yellow.tooltip=§r§7- 受け入れられたア�
 
 ### [energy.fluid_transport] 液体輸送
 
+tile.utilitycraft:fluid_placer.name=液体設置機
+tile.utilitycraft:fluid_placer.tooltip=§r§7- 背面に液体パイプを接続\n- 1,000 mB ごとに液体の源を1つ設置\n- レッドストーン信号で一時停止\n§o§9@UtilityCraft
+
 tile.utilitycraft:fluid_extractor.name=液体抽出器 (デフォルト)
 tile.utilitycraft:fluid_extractor.tooltip=§r§7- 受け入れられたアップグレード:\n   §a§7\n§o§9@UtilityCraft
 

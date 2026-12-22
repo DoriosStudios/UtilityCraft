@@ -500,6 +500,9 @@ tile.utilitycraft:item_importer_yellow.tooltip=§r§7- Принимаемые о
 
 ### [energy.fluid_transport] Транспорт жидкостей
 
+tile.utilitycraft:fluid_placer.name=Разливатель жидкостей
+tile.utilitycraft:fluid_placer.tooltip=§r§7- Подключите трубу для жидкостей сзади\n- Размещает источник за 1 000 mB\n- Сигнал редстоуна приостанавливает работу\n§o§9@UtilityCraft
+
 tile.utilitycraft:fluid_extractor.name=Экстрактор жидкости (по умолчанию)
 tile.utilitycraft:fluid_extractor.tooltip=§r§7- Допустимые обновления:\n   §a§7\n§o§9@UtilityCraft
 

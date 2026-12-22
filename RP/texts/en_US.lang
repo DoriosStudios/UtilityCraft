@@ -500,6 +500,9 @@ tile.utilitycraft:item_importer_yellow.tooltip=§r§7- Accepted upgrades:\n   §
 
 ### [energy.fluid_transport] Liquid transport
 
+tile.utilitycraft:fluid_placer.name=Liquid Placer
+tile.utilitycraft:fluid_placer.tooltip=§r§7- Connect a Liquid Pipe to the back\n- Places a source for 1,000 mB\n- Redstone pauses placement\n§o§9@UtilityCraft
+
 tile.utilitycraft:fluid_extractor.name=Liquid Extractor (Default)
 tile.utilitycraft:fluid_extractor.tooltip=§r§7- Accepted upgrades:\n   §a§7\n§o§9@UtilityCraft
 

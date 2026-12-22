@@ -48,6 +48,8 @@ import {
  * @property {FluidFace} [face]
  * @property {ReadonlyArray<number>} [indices]
  * @property {boolean} [exact] When true, nothing is inserted unless the full amount fits.
+ * @property {number} [unit] Smallest indivisible volume from a world source.
+ * @property {(amount:number)=>number} [consumeSource] Synchronous, all-or-nothing debit after insertion.
  */
 
 /** @type {number[]} */
@@ -227,24 +229,46 @@ export function insertFluid(target, options) {
   for (const fluidIndex of indices) {
     const storage = getOrCreateStorage(resolved, fluidIndex, options.type);
     if (!storage) continue;
-    const currentType = storage.getType();
+    const currentType = storage.type;
     if (currentType !== Constants.EMPTY_FLUID_TYPE && currentType !== options.type) continue;
     const free = storage.getFreeSpace();
     if (free <= 0) continue;
-    storages.push(storage);
+    storages.push({ storage, free, currentType, previous: storage.cap - free });
     freeSpace += free;
+    if (freeSpace >= amount) break;
   }
   if (options.exact && freeSpace < amount) return 0;
 
-  let remaining = amount;
-  for (const storage of storages) {
-    if (remaining <= 0) break;
-    const currentType = storage.getType();
-    if (currentType === Constants.EMPTY_FLUID_TYPE) storage.setType(options.type);
-    const added = storage.add(Math.min(remaining, storage.getFreeSpace()));
-    if (added > 0) remaining -= added;
+  // A full crucible can transfer up to four levels in one write per target.
+  let planned = Math.min(amount, freeSpace);
+  if (options.unit !== undefined) {
+    if (!Number.isSafeInteger(options.unit) || options.unit <= 0) return 0;
+    planned = Math.floor(planned / options.unit) * options.unit;
   }
-  return amount - remaining;
+  if (!planned || (options.exact && planned !== amount)) return 0;
+  let remaining = planned;
+  let touched = 0;
+  try {
+    for (const { storage, free, currentType } of storages) {
+      if (remaining <= 0) break;
+      touched++;
+      if (currentType === Constants.EMPTY_FLUID_TYPE) storage.setType(options.type);
+      remaining -= storage.add(Math.min(remaining, free));
+    }
+    if (!options.consumeSource && !options.exact) return planned - remaining;
+    if (!remaining && (!options.consumeSource || options.consumeSource(planned) === planned)) return planned;
+  } catch (error) {
+    console.warn("[UtilityCraft] Fluid insertion failed", error);
+  }
+
+  // The source rejected the debit or an inventory write failed. Restore all
+  // touched indices, including the type of previously empty machine tanks.
+  for (let i = 0; i < touched; i++) {
+    const { storage, previous, currentType } = storages[i];
+    if (storage.type !== currentType) storage.setType(currentType);
+    storage.set(previous);
+  }
+  return 0;
 }
 
 /**

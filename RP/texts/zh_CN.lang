@@ -500,6 +500,9 @@ tile.utilitycraft:item_importer_yellow.tooltip=§r§7- 可接受的升级：\n  
 
 ### [energy.fluid_transport] 液体运输
 
+tile.utilitycraft:fluid_placer.name=液体放置器
+tile.utilitycraft:fluid_placer.tooltip=§r§7- 在背面连接液体管道\n- 每 1,000 mB 放置一个液体源\n- 收到红石信号时暂停放置\n§o§9@UtilityCraft
+
 tile.utilitycraft:fluid_extractor.name=液体提取器（默认）
 tile.utilitycraft:fluid_extractor.tooltip=§r§7- 可接受的升级：\n   §a§7\n§o§9@UtilityCraft
 
