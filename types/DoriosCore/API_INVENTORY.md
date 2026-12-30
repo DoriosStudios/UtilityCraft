@@ -51,7 +51,7 @@ once in this section.
 
 ## Type-only exports
 
-These 93 contracts exist only for editors and TypeScript/JSDoc consumers. They
+These 99 contracts exist only for editors and TypeScript/JSDoc consumers. They
 must be documented alongside the runtime member that accepts or returns them.
 
 <!-- type-exports:start -->
@@ -95,6 +95,15 @@ must be documented alongside the runtime member that accepts or returns them.
 
 <!-- type-exports:end -->
 
+The base machine and generators accept a separate maximum in `setProgress(value, maxValue, options)`.
+Machines and multiblock machines take `setProgress(value, options)` and default to
+their energy cost when `options.maxValue` is absent.
+
+For a controller block, use `Multiblock.EntityManager.getControllerEntityFromBlock`.
+Pass the pre-break permutation to that lookup or to
+`Multiblock.DeactivationManager.handleBreakController` after the block changes.
+Use `Multiblock.DeactivationManager.deactivateEntity` for an already resolved controller.
+
 ## Source-file coverage
 
 Every current file under `BP/scripts/DoriosCore` was classified during this
@@ -107,8 +116,8 @@ reachable through an exported object such as `Multiblock`.
 | `buttons` | `index.js` | `constants.js` |
 | `containerSessions` | `index.js` | None |
 | `interfaces` | `index.js`, `IOInterface.js`, `linkNodeIO.js`, `fluidIO.js`, `gasIO.js` | `itemIO.js`, `constants.js` |
-| `machinery` | `index.js`, `basicMachine.js`, `machine.js`, `generator.js`, `energyStorage.js`, `fluidStorage.js`, `gasStorage.js`, `machineUpgrades.js`, `resourceLore.js`, `tickScheduler.js`, `outputTracker.js`, `itemContainers.js`, `fluidContainers.js`, `gasContainers.js` | `constants.js` |
-| `multiblock` | `index.js`, `multiblockMachine.js`, `multiblockGenerator.js`; facade APIs from `activationManager.js`, `deactivationManager.js`, `entityManager.js`, `structureDetection.js`, and `constants.js` | `listeners.js` |
+| `machinery` | `index.js`, `basicMachine.js`, `machine.js`, `generator.js`, `energyStorage.js`, `itemEnergyStorage.js`, `temperatureStorage.js`, `temperatureModel.js`, `fluidStorage.js`, `gasStorage.js`, `machineUpgrades.js`, `resourceLore.js`, `tickScheduler.js`, `outputTracker.js`, `itemContainers.js`, `fluidContainers.js`, `gasContainers.js` | `constants.js` |
+| `multiblock` | `index.js`, `multiblockMachine.js`, `multiblockGenerator.js` and facade APIs from `activationManager.js`, `deactivationManager.js`, `entityManager.js`, `structureDetection.js`, and `constants.js` | `listeners.js`, `waterlogging.js` |
 | `utils` | `rotation.js`; `addOpenUICount` and `removeOpenUICount` from `entity.js` | `directions.js`, `scoreboards.js`, `constants.js`; remaining helpers in `entity.js` |
 
 ## Documentation order

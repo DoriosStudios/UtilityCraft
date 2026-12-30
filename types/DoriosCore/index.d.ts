@@ -261,6 +261,8 @@ export interface BasicMachineOptions {
   rate: number;
   /** Bypasses scheduler throttling. */
   ignoreTick?: boolean;
+  /** Overrides how a specialized runtime resolves its helper entity. */
+  entityResolver?: (block: Block) => Entity | undefined;
 }
 
 /** One visual item IO mode and the machine slots represented by that mode. */
@@ -741,7 +743,7 @@ export function getGasStorage(target: GasContainerTarget, gasIndex: number): Gas
  * common container/energy handles, and provides UI helpers such as labels,
  * progress bars, energy displays, slot blocking, and active/off state toggles.
  */
-export class BasicMachine {
+export class BasicMachine<ProgressArgs extends unknown[] = [maxValue?: number, options?: ProgressOptions]> {
   /** Whether the helper entity, inventory, and scheduler checks succeeded. */
   valid: boolean;
   /** Helper entity paired with the machine block. */
@@ -794,7 +796,7 @@ export class BasicMachine {
   /** Reads the current progress from a dynamic progress channel. */
   getProgress(index?: number): number;
   /** Stores progress and optionally redraws the UI progress bar. */
-  setProgress(value: number, maxValue?: number, options?: ProgressOptions): void;
+  setProgress(value: number, ...args: ProgressArgs): void;
   /** Draws the current progress into an inventory slot as a progress item. */
   displayProgress(maxValue?: number, options?: ProgressOptions): void;
   /** Draws the current energy bar using the attached {@link EnergyStorage}. */
@@ -813,7 +815,7 @@ export class BasicMachine {
  * Extends {@link BasicMachine} with upgrade boosts, item transfer helpers,
  * energy-cost based progress, machine labels, spawn logic, and destroy logic.
  */
-export class Machine extends BasicMachine {
+export class Machine extends BasicMachine<[options?: ProgressOptions]> {
   /** Full machine configuration passed into the constructor. */
   settings: MachineSettings;
   /** Global resolved upgrade perks, including custom registered values. */
@@ -866,7 +868,7 @@ export class Generator extends BasicMachine {
   settings: GeneratorSettings;
 
   /** Creates a generator runtime bound to a generator block. */
-  constructor(block: Block, settings: GeneratorSettings);
+  constructor(block: Block, settings: GeneratorSettings, entityResolver?: (block: Block) => Entity | undefined);
   /**
    * Handles generator destruction, drops inventory contents, preserves stored
    * energy/fluid in item lore, releases the tick group, and removes the helper entity.
@@ -1642,7 +1644,7 @@ export interface MachineStats {
  * validation/activation, computed machine stats, output distribution, and
  * multiblock-friendly progress display.
  */
-export class MultiblockMachine extends BasicMachine {
+export class MultiblockMachine extends BasicMachine<[options?: ProgressOptions]> {
   /** Base rate from `config.machine.rate_speed_base`, before custom multipliers. */
   configuredRate: number;
   /** Full multiblock machine config. */
@@ -1774,10 +1776,17 @@ export interface MultiblockActivationManager {
 export interface MultiblockDeactivationManager {
   /** Empties previously filled multiblock bounds layer by layer. */
   emptyBlocks(entity: Entity, blockId?: string): void;
-  /** Deactivates a structure associated with a controller or internal block. */
+  /** Resolves and deactivates the active structure that owns a general block. */
   deactivateMultiblock(block: Block, player?: Player, emptyBlocksConfig?: FillBlocksConfig): Entity | undefined;
+  /** Deactivates an already resolved controller entity. */
+  deactivateEntity(entity: Entity, player?: Player, emptyBlocksConfig?: FillBlocksConfig): Entity | undefined;
   /** Deactivates a multiblock and removes its controller entity shortly after. */
-  handleBreakController(block: Block, player?: Player, emptyBlocksConfig?: FillBlocksConfig): Entity | undefined;
+  handleBreakController(
+    block: Block,
+    player?: Player,
+    emptyBlocksConfig?: FillBlocksConfig,
+    controllerPermutation?: BlockPermutation,
+  ): Entity | undefined;
 }
 
 /** Entity helper API exposed as `Multiblock.EntityManager`. */
@@ -1788,7 +1797,9 @@ export interface MultiblockEntityManager {
   getVolume(bounds: Bounds): number;
   /** Returns true when a position lies inside inclusive bounds. */
   isInsideBounds(pos: Vector3, bounds: Bounds): boolean;
-  /** Resolves the controller entity associated with a block. */
+  /** Resolves the helper entity stored directly on a tagged controller block. */
+  getControllerEntityFromBlock(block: Block, permutation?: BlockPermutation): Entity | undefined;
+  /** Resolves the active structure whose serialized bounds contain a general block. */
   getEntityFromBlock(block: Block): Entity | undefined;
 }
 
@@ -1807,6 +1818,7 @@ export interface MultiblockConstants {
   readonly HIDE_EVENT_ID: "utilitycraft:hide";
   readonly ACTIVE_STATE_ID: "utilitycraft:active";
   readonly MULTIBLOCK_CASE_TAG_PREFIX: "dorios:multiblock.case";
+  readonly MULTIBLOCK_CONTROLLER_TAG: "dorios:multiblock.controller";
   readonly MULTIBLOCK_COMPONENT_TAG: "dorios:multiblock_component";
   readonly MULTIBLOCK_FAMILY: "dorios:multiblock";
   readonly VENT_BLOCK_TAG: "dorios:vent_block";
