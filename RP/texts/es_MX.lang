@@ -3072,11 +3072,16 @@ message.utilitycraft.spawner.use_empty_bottle=§eUsa una botella vacía para rec
 
 ui.utilitycraft:recipe.chemical_converter_0.ingredient_1=Hidrógeno\nRequiere: 125 mB
 ui.utilitycraft:recipe.chemical_converter_0.ingredient_2=Metano\nProduce: 125 mB
+ui.utilitycraft:recipe.chemical_converter_0.name=Metano
 ui.utilitycraft:recipe.chemical_converter_0.summary=Metano 125 mB
 
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_0=Agua\nRequiere: 1000 mB
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_1=Hidrógeno\nProduce: 1000 mB
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_2=Oxígeno\nProduce: 500 mB
+ui.utilitycraft:recipe.electrolyzer.requires=Requiere
+ui.utilitycraft:recipe.electrolyzer_0.input_name=Agua
+ui.utilitycraft:recipe.electrolyzer_0.output_1_name=Hidrógeno
+ui.utilitycraft:recipe.electrolyzer_0.output_2_name=Oxígeno
 ui.utilitycraft:recipe.electrolyzer_0.summary=Hidrógeno 1000 mB\nOxígeno 500 mB
 
 ui.utilitycraft:recipe.recolor_terracotta.summary=Teñir: Terracota (ejemplo) x1\nObjeto de cualquier color + tinte

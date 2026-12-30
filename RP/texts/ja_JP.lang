@@ -3072,11 +3072,16 @@ message.utilitycraft.spawner.use_empty_bottle=§e空のボトルを使用して�
 
 ui.utilitycraft:recipe.chemical_converter_0.ingredient_1=水素\n必要なもの: 125 mB
 ui.utilitycraft:recipe.chemical_converter_0.ingredient_2=メタン\n生成物: 125 mB
+ui.utilitycraft:recipe.chemical_converter_0.name=メタン
 ui.utilitycraft:recipe.chemical_converter_0.summary=メタン 125 mB
 
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_0=水\n必要なもの: 1000 mB
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_1=水素\n生成: 1000 mB
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_2=酸素\n生成: 500 mB
+ui.utilitycraft:recipe.electrolyzer.requires=必要
+ui.utilitycraft:recipe.electrolyzer_0.input_name=水
+ui.utilitycraft:recipe.electrolyzer_0.output_1_name=水素
+ui.utilitycraft:recipe.electrolyzer_0.output_2_name=酸素
 ui.utilitycraft:recipe.electrolyzer_0.summary=水素 1000 mB\n酸素 500 mB
 
 ui.utilitycraft:recipe.recolor_terracotta.summary=テラコッタの染色（例） x1\n任意の色の同じアイテム + 染料

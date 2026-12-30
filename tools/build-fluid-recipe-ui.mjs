@@ -34,6 +34,58 @@ common['fluid_recipe_ingredient@uc.recipe_toggle']={size:[16,16],$toggle_size:[1
  $toggle_unchecked:'textures/ui/slots/transparent_slot',$toggle_checked:'textures/ui/slots/transparent_slot',
  $toggle_unchecked_hover:'textures/ui/slots/transparent_slot',$toggle_checked_hover:'textures/ui/slots/transparent_slot'};
 write('RP/ui/recipes/fluid_core.json',common);
+// Align the entire hit area with the Magmatic Chamber's 126px strips.
+// The shared scroll viewport centers the first 18px slot at the row origin.
+function fluidRow(group,height,content){
+ const size=[126,height];
+ const button={
+  size,$toggle_size:size,$has_toggle_icon:false,
+  $toggle_name:group,$toggle_default_state:'$row_default_state',
+  // The icon tooltip would cover the labels on a full-width row.
+  $toggle_hover_text_localize:false,$toggle_checked_hover_text_localize:false,
+  $toggle_unchecked:'textures/ui/toggle_button/recipe_base_unchecked',
+  $toggle_unchecked_hover:'textures/ui/recipe_row_hover',$toggle_checked_hover:'textures/ui/recipe_row_hover'
+ };
+ return {type:'panel',size,'$row_default_state|default':false,controls:[{row:{
+  type:'panel',size,offset:[54,0],controls:[{'button@uc.recipe_toggle':button},...content]
+ }}]};
+}
+const rowCenter=11;
+const chemicalRow=fluidRow('chemical_converter_recipes',2*rowCenter,[
+   {frame:image('textures/ui/recipe_book_item_bg',[18,18],[3,rowCenter-9],1)},
+   {icon:image('$recipe_icon',[16,16],[4,rowCenter-8],2)},
+   {name:{...label('$recipe_name',[100,'default'],[24,rowCenter-8],0.65),localize:true,shadow:false,color:[0.21,0.21,0.21],layer:2}},
+   {amount:{...label('$recipe_amount',[100,'default'],[24,rowCenter+2],0.55),localize:false,shadow:false,color:[0.28,0.32,0.41],layer:2}}
+]);
+
+function rowLabel(text,x,y,width,scale,localize=true,alignment='left'){
+ return {...label(text,[width,'default'],[x,y],scale),text_alignment:alignment,
+  localize,shadow:false,color:localize?[0.21,0.21,0.21]:[0.28,0.32,0.41],layer:2};
+}
+function electrolyzerOutput(id,x){
+ return [
+  {[id+'_frame']:image('textures/ui/recipe_book_item_bg',[18,18],[x,3],1)},
+  {[id+'_icon']:image('$'+id+'_icon',[16,16],[x+1,4])},
+  {[id+'_name']:rowLabel('$'+id+'_name',x+20,5,37,0.6)},
+  {[id+'_amount']:rowLabel('$'+id+'_amount',x+20,13,36,0.55,false)}
+ ];
+}
+// Stretch only the solid fill. Preserving its square aspect ratio leaves a dot or a square.
+function electrolyzerBand(y,height,alpha){
+ return {...image('textures/ui/black_background',[124,height],[1,y],1),keep_ratio:false,alpha};
+}
+const electrolyzerRow=fluidRow('electrolyzer_recipes',38,[
+ ...electrolyzerOutput('output_1',3),
+ {plus:rowLabel('+',59,8,8,0.75,false,'center')},
+ ...electrolyzerOutput('output_2',68),
+ {divider:electrolyzerBand(23,1,0.2)},
+ {input_strip:electrolyzerBand(24,13,0.08)},
+ {requires_label:rowLabel('ui.utilitycraft:recipe.electrolyzer.requires',3,28,24,0.5)},
+ {input_frame:image('textures/ui/recipe_book_item_bg',[10,10],[27,25],2)},
+ {input_icon:image('$input_icon',[8,8],[28,26],3)},
+ {input_name:rowLabel('$input_name',39,28,59,0.5)},
+ {input_amount:rowLabel('$input_amount',99,28,24,0.5,false,'right')}
+]);
 for(const machine of ['electrolyzer','chemical_converter']){
  const script=fs.readFileSync('BP/scripts/config/recipes/'+machine+'.js','utf8');
  const match=script.match(/const defaultRecipes = (\{[\s\S]*?\n\});/);assert(match,'default recipes');
@@ -46,8 +98,9 @@ for(const machine of ['electrolyzer','chemical_converter']){
  energy.offset='$energy_bar_offset';energy.$bar_bg_texture='$energy_bar_bg_texture';
  top.controls=top.controls.filter(c=>!Object.keys(c).some(k=>k.startsWith('recipe_overlays@')));
  const defs={namespace:'uc'};
+ defs[machine+'_recipe_row']=machine==='chemical_converter'?chemicalRow:electrolyzerRow;
  const buttons={type:'stack_panel',anchor_from:'top_left',anchor_to:'top_left',size:[126,'100%c'],offset:[0,-1],orientation:'vertical',controls:[]};
- const preview={type:'collection_panel',anchor_from:'center',anchor_to:'center',size:[162,72],collection_name:'container_items',$item_collection_name:'container_items',bindings:visible('recipes_toggle_button'),controls:[]};
+ const preview={type:'collection_panel',anchor_from:'center',anchor_to:'center',size:[162,72],collection_name:'container_items',$item_collection_name:'container_items'};
  const recipeControls=[];
  let index=0;
  for(const [key,recipe] of Object.entries(recipes)){
@@ -68,18 +121,30 @@ for(const machine of ['electrolyzer','chemical_converter']){
    bar('output_gas@uc.liquid_output_1_bar',recipe.output_gas.type,recipe.output_gas.amount,'output_1',1);
   }
   const outputs=parts.filter(p=>p.role===1);
-  const tooltip=translate(prefix+'.summary',localeNames.map((_,lang)=>outputs.map(p=>resources[p.type].names[lang]).join('\\n')));
-  const toggle={$toggle_name:machine+'_recipes',$toggle_index:index,$toggle_control_name:select,$toggle_hover_text:tooltip,$toggle_default_state:index===0,$recipe_icon:resources[outputs[0].type].texture,anchor_from:'top_left',anchor_to:'top_left',offset:[0,0]};
-  if(outputs.length===2){
-   toggle.$recipe_icon_2=resources[outputs[1].type].texture;
-   // Standard recipe toggles fill the row and center their 18px native button.
-   // Match that left edge; anchoring the 42px wrapper at row origin clips it.
-   toggle.anchor_from='center';toggle.anchor_to='left_middle';toggle.offset=[-9,0];
-   // The child recipe_toggle sets its own default state; forward it explicitly.
-   toggle.$pair_default_state=toggle.$toggle_default_state;
-   delete toggle.$toggle_default_state;
+  const tooltip=translate(prefix+'.summary',localeNames.map((_,lang)=>outputs.map(p=>resources[p.type].names[lang]+(machine==='chemical_converter'?' '+p.amount+' mB':'')).join('\\n')));
+  if(machine==='chemical_converter'){
+   const result=outputs[0];
+   buttons.controls.push({[id+'_toggle@uc.chemical_converter_recipe_row']:{
+    $toggle_index:index,$toggle_control_name:select,$row_default_state:index===0,
+    $recipe_icon:resources[result.type].texture,$recipe_name:translate(prefix+'.name',resources[result.type].names),
+    $recipe_amount:result.amount+' mB'
+   }});
+  }else if(outputs.length===2 && parts.length===3){
+   const row={$toggle_index:index,$toggle_control_name:select,$row_default_state:index===0};
+   for(const [i,field] of ['input','output_1','output_2'].entries()){
+    const {type,amount}=parts[i];
+    row['$'+field+'_icon']=resources[type].texture;
+    row['$'+field+'_name']=translate(prefix+'.'+field+'_name',resources[type].names);
+    row['$'+field+'_amount']=amount+' mB';
+   }
+   buttons.controls.push({[id+'_toggle@uc.electrolyzer_recipe_row']:row});
+  }else{
+   // Keep the existing compact fallback for other input and output counts.
+   const toggle={$toggle_name:machine+'_recipes',$toggle_index:index,$toggle_control_name:select,$toggle_hover_text:tooltip,$recipe_icon:resources[outputs[0].type].texture};
+   if(outputs.length===2)Object.assign(toggle,{$recipe_icon_2:resources[outputs[1].type].texture,anchor_from:'center',anchor_to:'left_middle',offset:[-9,0],$pair_default_state:index===0});
+   else Object.assign(toggle,{$toggle_default_state:index===0,anchor_from:'top_left',anchor_to:'top_left',offset:[0,0]});
+   buttons.controls.push({['row_'+index]:{type:'panel',size:[126,20],controls:[{[id+'_toggle@uc.'+(outputs.length===2?'fluid_pair_recipe_toggle':'recipe_toggle')]:toggle}]}});
   }
-  buttons.controls.push({['row_'+index]:{type:'panel',size:[126,20],controls:[{[id+'_toggle@uc.'+(outputs.length===2?'fluid_pair_recipe_toggle':'recipe_toggle')]:toggle}]}});
   const controls=[];
   for(let n=0;n<parts.length;n++){
    const p=parts[n],resource=resources[p.type];assert(resource,p.type);
@@ -96,8 +161,15 @@ for(const machine of ['electrolyzer','chemical_converter']){
   recipeControls.push({[id+'_preview']:{type:'collection_panel',size:[162,72],collection_name:'container_items',$item_collection_name:'container_items',bindings:visible(select),controls}});
   index++;
  }
- preview.controls.push(...recipeControls);
- defs[machine+'_recipes_panel']=preview;
+ // Match the Crusher extension paths while keeping the full fluid bar layout.
+ buttons.controls.push(
+  {addon_recipe_rows:{type:'stack_panel',size:[126,'100%c'],orientation:'vertical',controls:[]}},
+  {recipes_bottom_padding:{type:'panel',size:[126,8]}}
+ );
+ recipeControls.push({addon_recipe_panels:{type:'panel',anchor_from:'center',anchor_to:'center',size:[162,72],controls:[]}});
+ defs[machine+'_recipes_panel']={...preview,controls:[{
+  recipes_panel:{...preview,layer:0,bindings:visible('recipes_toggle_button'),controls:recipeControls}
+ }]};
  defs[machine+'_recipes_buttons']=buttons;
  defs[machine+'_recipes_side_panel']=JSON.parse(JSON.stringify(book.crusher_recipes_side_panel).replaceAll('crusher_recipes_buttons',machine+'_recipes_buttons'));
  defs[machine+'_recipes_connector']=structuredClone(book.crusher_recipes_connector);

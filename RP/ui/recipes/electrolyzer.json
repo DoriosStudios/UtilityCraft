@@ -1,5 +1,398 @@
 {
   "namespace": "uc",
+  "electrolyzer_recipe_row": {
+    "type": "panel",
+    "size": [
+      126,
+      38
+    ],
+    "$row_default_state|default": false,
+    "controls": [
+      {
+        "row": {
+          "type": "panel",
+          "size": [
+            126,
+            38
+          ],
+          "offset": [
+            54,
+            0
+          ],
+          "controls": [
+            {
+              "button@uc.recipe_toggle": {
+                "size": [
+                  126,
+                  38
+                ],
+                "$toggle_size": [
+                  126,
+                  38
+                ],
+                "$has_toggle_icon": false,
+                "$toggle_name": "electrolyzer_recipes",
+                "$toggle_default_state": "$row_default_state",
+                "$toggle_hover_text_localize": false,
+                "$toggle_checked_hover_text_localize": false,
+                "$toggle_unchecked": "textures/ui/toggle_button/recipe_base_unchecked",
+                "$toggle_unchecked_hover": "textures/ui/recipe_row_hover",
+                "$toggle_checked_hover": "textures/ui/recipe_row_hover"
+              }
+            },
+            {
+              "output_1_frame": {
+                "type": "image",
+                "texture": "textures/ui/recipe_book_item_bg",
+                "size": [
+                  18,
+                  18
+                ],
+                "offset": [
+                  3,
+                  3
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "layer": 1
+              }
+            },
+            {
+              "output_1_icon": {
+                "type": "image",
+                "texture": "$output_1_icon",
+                "size": [
+                  16,
+                  16
+                ],
+                "offset": [
+                  4,
+                  4
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "layer": 2
+              }
+            },
+            {
+              "output_1_name": {
+                "type": "label",
+                "text": "$output_1_name",
+                "size": [
+                  37,
+                  "default"
+                ],
+                "offset": [
+                  23,
+                  5
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "text_alignment": "left",
+                "font_scale_factor": 0.6,
+                "color": [
+                  0.21,
+                  0.21,
+                  0.21
+                ],
+                "shadow": false,
+                "layer": 2,
+                "localize": true
+              }
+            },
+            {
+              "output_1_amount": {
+                "type": "label",
+                "text": "$output_1_amount",
+                "size": [
+                  36,
+                  "default"
+                ],
+                "offset": [
+                  23,
+                  13
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "text_alignment": "left",
+                "font_scale_factor": 0.55,
+                "color": [
+                  0.28,
+                  0.32,
+                  0.41
+                ],
+                "shadow": false,
+                "layer": 2,
+                "localize": false
+              }
+            },
+            {
+              "plus": {
+                "type": "label",
+                "text": "+",
+                "size": [
+                  8,
+                  "default"
+                ],
+                "offset": [
+                  59,
+                  8
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "text_alignment": "center",
+                "font_scale_factor": 0.75,
+                "color": [
+                  0.28,
+                  0.32,
+                  0.41
+                ],
+                "shadow": false,
+                "layer": 2,
+                "localize": false
+              }
+            },
+            {
+              "output_2_frame": {
+                "type": "image",
+                "texture": "textures/ui/recipe_book_item_bg",
+                "size": [
+                  18,
+                  18
+                ],
+                "offset": [
+                  68,
+                  3
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "layer": 1
+              }
+            },
+            {
+              "output_2_icon": {
+                "type": "image",
+                "texture": "$output_2_icon",
+                "size": [
+                  16,
+                  16
+                ],
+                "offset": [
+                  69,
+                  4
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "layer": 2
+              }
+            },
+            {
+              "output_2_name": {
+                "type": "label",
+                "text": "$output_2_name",
+                "size": [
+                  37,
+                  "default"
+                ],
+                "offset": [
+                  88,
+                  5
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "text_alignment": "left",
+                "font_scale_factor": 0.6,
+                "color": [
+                  0.21,
+                  0.21,
+                  0.21
+                ],
+                "shadow": false,
+                "layer": 2,
+                "localize": true
+              }
+            },
+            {
+              "output_2_amount": {
+                "type": "label",
+                "text": "$output_2_amount",
+                "size": [
+                  36,
+                  "default"
+                ],
+                "offset": [
+                  88,
+                  13
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "text_alignment": "left",
+                "font_scale_factor": 0.55,
+                "color": [
+                  0.28,
+                  0.32,
+                  0.41
+                ],
+                "shadow": false,
+                "layer": 2,
+                "localize": false
+              }
+            },
+            {
+              "divider": {
+                "type": "image",
+                "texture": "textures/ui/black_background",
+                "size": [
+                  124,
+                  1
+                ],
+                "offset": [
+                  1,
+                  23
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "layer": 1,
+                "keep_ratio": false,
+                "alpha": 0.2
+              }
+            },
+            {
+              "input_strip": {
+                "type": "image",
+                "texture": "textures/ui/black_background",
+                "size": [
+                  124,
+                  13
+                ],
+                "offset": [
+                  1,
+                  24
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "layer": 1,
+                "keep_ratio": false,
+                "alpha": 0.08
+              }
+            },
+            {
+              "requires_label": {
+                "type": "label",
+                "text": "ui.utilitycraft:recipe.electrolyzer.requires",
+                "size": [
+                  24,
+                  "default"
+                ],
+                "offset": [
+                  3,
+                  28
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "text_alignment": "left",
+                "font_scale_factor": 0.5,
+                "color": [
+                  0.21,
+                  0.21,
+                  0.21
+                ],
+                "shadow": false,
+                "layer": 2,
+                "localize": true
+              }
+            },
+            {
+              "input_frame": {
+                "type": "image",
+                "texture": "textures/ui/recipe_book_item_bg",
+                "size": [
+                  10,
+                  10
+                ],
+                "offset": [
+                  27,
+                  25
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "layer": 2
+              }
+            },
+            {
+              "input_icon": {
+                "type": "image",
+                "texture": "$input_icon",
+                "size": [
+                  8,
+                  8
+                ],
+                "offset": [
+                  28,
+                  26
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "layer": 3
+              }
+            },
+            {
+              "input_name": {
+                "type": "label",
+                "text": "$input_name",
+                "size": [
+                  59,
+                  "default"
+                ],
+                "offset": [
+                  39,
+                  28
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "text_alignment": "left",
+                "font_scale_factor": 0.5,
+                "color": [
+                  0.21,
+                  0.21,
+                  0.21
+                ],
+                "shadow": false,
+                "layer": 2,
+                "localize": true
+              }
+            },
+            {
+              "input_amount": {
+                "type": "label",
+                "text": "$input_amount",
+                "size": [
+                  24,
+                  "default"
+                ],
+                "offset": [
+                  99,
+                  28
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "text_alignment": "right",
+                "font_scale_factor": 0.5,
+                "color": [
+                  0.28,
+                  0.32,
+                  0.41
+                ],
+                "shadow": false,
+                "layer": 2,
+                "localize": false
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
   "electrolyzer_recipes_panel": {
     "type": "collection_panel",
     "anchor_from": "center",
@@ -10,29 +403,23 @@
     ],
     "collection_name": "container_items",
     "$item_collection_name": "container_items",
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "recipes_toggle_button",
-        "source_property_name": "#toggle_state",
-        "target_property_name": "#visible",
-        "resolve_sibling_scope": false
-      }
-    ],
     "controls": [
       {
-        "electrolyzer_0_preview": {
+        "recipes_panel": {
           "type": "collection_panel",
+          "anchor_from": "center",
+          "anchor_to": "center",
           "size": [
             162,
             72
           ],
           "collection_name": "container_items",
           "$item_collection_name": "container_items",
+          "layer": 0,
           "bindings": [
             {
               "binding_type": "view",
-              "source_control_name": "electrolyzer_0_recipe",
+              "source_control_name": "recipes_toggle_button",
               "source_property_name": "#toggle_state",
               "target_property_name": "#visible",
               "resolve_sibling_scope": false
@@ -40,45 +427,79 @@
           ],
           "controls": [
             {
-              "fluid_0@uc.fluid_recipe_ingredient": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  65,
-                  49
+              "electrolyzer_0_preview": {
+                "type": "collection_panel",
+                "size": [
+                  162,
+                  72
                 ],
-                "$recipe_icon": "textures/static/images/water",
-                "$toggle_control_name": "electrolyzer_0_ingredient_0",
-                "$toggle_name": "electrolyzer_0_ingredient_0",
-                "$toggle_hover_text": "ui.utilitycraft:recipe.electrolyzer_0.ingredient_0"
+                "collection_name": "container_items",
+                "$item_collection_name": "container_items",
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "source_control_name": "electrolyzer_0_recipe",
+                    "source_property_name": "#toggle_state",
+                    "target_property_name": "#visible",
+                    "resolve_sibling_scope": false
+                  }
+                ],
+                "controls": [
+                  {
+                    "fluid_0@uc.fluid_recipe_ingredient": {
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        65,
+                        49
+                      ],
+                      "$recipe_icon": "textures/static/images/water",
+                      "$toggle_control_name": "electrolyzer_0_ingredient_0",
+                      "$toggle_name": "electrolyzer_0_ingredient_0",
+                      "$toggle_hover_text": "ui.utilitycraft:recipe.electrolyzer_0.ingredient_0"
+                    }
+                  },
+                  {
+                    "fluid_1@uc.fluid_recipe_ingredient": {
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        133,
+                        49
+                      ],
+                      "$recipe_icon": "textures/static/images/hydrogen_gas",
+                      "$toggle_control_name": "electrolyzer_0_ingredient_1",
+                      "$toggle_name": "electrolyzer_0_ingredient_1",
+                      "$toggle_hover_text": "ui.utilitycraft:recipe.electrolyzer_0.ingredient_1"
+                    }
+                  },
+                  {
+                    "fluid_2@uc.fluid_recipe_ingredient": {
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        153,
+                        49
+                      ],
+                      "$recipe_icon": "textures/static/images/oxygen_gas",
+                      "$toggle_control_name": "electrolyzer_0_ingredient_2",
+                      "$toggle_name": "electrolyzer_0_ingredient_2",
+                      "$toggle_hover_text": "ui.utilitycraft:recipe.electrolyzer_0.ingredient_2"
+                    }
+                  }
+                ]
               }
             },
             {
-              "fluid_1@uc.fluid_recipe_ingredient": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  133,
-                  49
+              "addon_recipe_panels": {
+                "type": "panel",
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "size": [
+                  162,
+                  72
                 ],
-                "$recipe_icon": "textures/static/images/hydrogen_gas",
-                "$toggle_control_name": "electrolyzer_0_ingredient_1",
-                "$toggle_name": "electrolyzer_0_ingredient_1",
-                "$toggle_hover_text": "ui.utilitycraft:recipe.electrolyzer_0.ingredient_1"
-              }
-            },
-            {
-              "fluid_2@uc.fluid_recipe_ingredient": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  153,
-                  49
-                ],
-                "$recipe_icon": "textures/static/images/oxygen_gas",
-                "$toggle_control_name": "electrolyzer_0_ingredient_2",
-                "$toggle_name": "electrolyzer_0_ingredient_2",
-                "$toggle_hover_text": "ui.utilitycraft:recipe.electrolyzer_0.ingredient_2"
+                "controls": []
               }
             }
           ]
@@ -101,30 +522,38 @@
     "orientation": "vertical",
     "controls": [
       {
-        "row_0": {
+        "electrolyzer_0_toggle@uc.electrolyzer_recipe_row": {
+          "$toggle_index": 0,
+          "$toggle_control_name": "electrolyzer_0_recipe",
+          "$row_default_state": true,
+          "$input_icon": "textures/static/images/water",
+          "$input_name": "ui.utilitycraft:recipe.electrolyzer_0.input_name",
+          "$input_amount": "1000 mB",
+          "$output_1_icon": "textures/static/images/hydrogen_gas",
+          "$output_1_name": "ui.utilitycraft:recipe.electrolyzer_0.output_1_name",
+          "$output_1_amount": "1000 mB",
+          "$output_2_icon": "textures/static/images/oxygen_gas",
+          "$output_2_name": "ui.utilitycraft:recipe.electrolyzer_0.output_2_name",
+          "$output_2_amount": "500 mB"
+        }
+      },
+      {
+        "addon_recipe_rows": {
+          "type": "stack_panel",
+          "size": [
+            126,
+            "100%c"
+          ],
+          "orientation": "vertical",
+          "controls": []
+        }
+      },
+      {
+        "recipes_bottom_padding": {
           "type": "panel",
           "size": [
             126,
-            20
-          ],
-          "controls": [
-            {
-              "electrolyzer_0_toggle@uc.fluid_pair_recipe_toggle": {
-                "$toggle_name": "electrolyzer_recipes",
-                "$toggle_index": 0,
-                "$toggle_control_name": "electrolyzer_0_recipe",
-                "$toggle_hover_text": "ui.utilitycraft:recipe.electrolyzer_0.summary",
-                "$recipe_icon": "textures/static/images/hydrogen_gas",
-                "anchor_from": "center",
-                "anchor_to": "left_middle",
-                "offset": [
-                  -9,
-                  0
-                ],
-                "$recipe_icon_2": "textures/static/images/oxygen_gas",
-                "$pair_default_state": true
-              }
-            }
+            8
           ]
         }
       }

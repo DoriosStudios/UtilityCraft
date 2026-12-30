@@ -3072,11 +3072,16 @@ message.utilitycraft.spawner.use_empty_bottle=§eVerwenden Sie eine leere Flasch
 
 ui.utilitycraft:recipe.chemical_converter_0.ingredient_1=Wasserstoff\nErfordert: 125 mB
 ui.utilitycraft:recipe.chemical_converter_0.ingredient_2=Methan\nErzeugt: 125 mB
+ui.utilitycraft:recipe.chemical_converter_0.name=Methan
 ui.utilitycraft:recipe.chemical_converter_0.summary=Methan 125 mB
 
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_0=Wasser\nErfordert: 1000 mB
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_1=Wasserstoff\nErzeugt: 1000 mB
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_2=Sauerstoff\nErzeugt: 500 mB
+ui.utilitycraft:recipe.electrolyzer.requires=Benötigt
+ui.utilitycraft:recipe.electrolyzer_0.input_name=Wasser
+ui.utilitycraft:recipe.electrolyzer_0.output_1_name=Wasserstoff
+ui.utilitycraft:recipe.electrolyzer_0.output_2_name=Sauerstoff
 ui.utilitycraft:recipe.electrolyzer_0.summary=Wasserstoff 1000 mB\nSauerstoff 500 mB
 
 ui.utilitycraft:recipe.recolor_terracotta.summary=Umfärben: Terrakotta (Beispiel) x1\nBeliebige Farbe dieses Items + Farbstoff

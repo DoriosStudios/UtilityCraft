@@ -1,5 +1,136 @@
 {
   "namespace": "uc",
+  "chemical_converter_recipe_row": {
+    "type": "panel",
+    "size": [
+      126,
+      22
+    ],
+    "$row_default_state|default": false,
+    "controls": [
+      {
+        "row": {
+          "type": "panel",
+          "size": [
+            126,
+            22
+          ],
+          "offset": [
+            54,
+            0
+          ],
+          "controls": [
+            {
+              "button@uc.recipe_toggle": {
+                "size": [
+                  126,
+                  22
+                ],
+                "$toggle_size": [
+                  126,
+                  22
+                ],
+                "$has_toggle_icon": false,
+                "$toggle_name": "chemical_converter_recipes",
+                "$toggle_default_state": "$row_default_state",
+                "$toggle_hover_text_localize": false,
+                "$toggle_checked_hover_text_localize": false,
+                "$toggle_unchecked": "textures/ui/toggle_button/recipe_base_unchecked",
+                "$toggle_unchecked_hover": "textures/ui/recipe_row_hover",
+                "$toggle_checked_hover": "textures/ui/recipe_row_hover"
+              }
+            },
+            {
+              "frame": {
+                "type": "image",
+                "texture": "textures/ui/recipe_book_item_bg",
+                "size": [
+                  18,
+                  18
+                ],
+                "offset": [
+                  3,
+                  2
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "layer": 1
+              }
+            },
+            {
+              "icon": {
+                "type": "image",
+                "texture": "$recipe_icon",
+                "size": [
+                  16,
+                  16
+                ],
+                "offset": [
+                  4,
+                  3
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "layer": 2
+              }
+            },
+            {
+              "name": {
+                "type": "label",
+                "text": "$recipe_name",
+                "size": [
+                  100,
+                  "default"
+                ],
+                "offset": [
+                  24,
+                  3
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "text_alignment": "left",
+                "font_scale_factor": 0.65,
+                "color": [
+                  0.21,
+                  0.21,
+                  0.21
+                ],
+                "shadow": false,
+                "layer": 2,
+                "localize": true
+              }
+            },
+            {
+              "amount": {
+                "type": "label",
+                "text": "$recipe_amount",
+                "size": [
+                  100,
+                  "default"
+                ],
+                "offset": [
+                  24,
+                  13
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "text_alignment": "left",
+                "font_scale_factor": 0.55,
+                "color": [
+                  0.28,
+                  0.32,
+                  0.41
+                ],
+                "shadow": false,
+                "layer": 2,
+                "localize": false
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
   "chemical_converter_recipes_panel": {
     "type": "collection_panel",
     "anchor_from": "center",
@@ -10,29 +141,23 @@
     ],
     "collection_name": "container_items",
     "$item_collection_name": "container_items",
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "recipes_toggle_button",
-        "source_property_name": "#toggle_state",
-        "target_property_name": "#visible",
-        "resolve_sibling_scope": false
-      }
-    ],
     "controls": [
       {
-        "chemical_converter_0_preview": {
+        "recipes_panel": {
           "type": "collection_panel",
+          "anchor_from": "center",
+          "anchor_to": "center",
           "size": [
             162,
             72
           ],
           "collection_name": "container_items",
           "$item_collection_name": "container_items",
+          "layer": 0,
           "bindings": [
             {
               "binding_type": "view",
-              "source_control_name": "chemical_converter_0_recipe",
+              "source_control_name": "recipes_toggle_button",
               "source_property_name": "#toggle_state",
               "target_property_name": "#visible",
               "resolve_sibling_scope": false
@@ -40,48 +165,82 @@
           ],
           "controls": [
             {
-              "item_0@uc.recipe_slot_overlay": {
-                "collection_index": 3,
-                "$slot_offset": [
-                  -8,
-                  5
+              "chemical_converter_0_preview": {
+                "type": "collection_panel",
+                "size": [
+                  162,
+                  72
                 ],
-                "$slot_red_size": [
-                  16,
-                  16
+                "collection_name": "container_items",
+                "$item_collection_name": "container_items",
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "source_control_name": "chemical_converter_0_recipe",
+                    "source_property_name": "#toggle_state",
+                    "target_property_name": "#visible",
+                    "resolve_sibling_scope": false
+                  }
                 ],
-                "$slot_item_texture": "textures/items/dusts/charcoal_dust",
-                "$has_slot_hover": false,
-                "$has_slot_count": true,
-                "$slot_count_text": "4"
+                "controls": [
+                  {
+                    "item_0@uc.recipe_slot_overlay": {
+                      "collection_index": 3,
+                      "$slot_offset": [
+                        -8,
+                        5
+                      ],
+                      "$slot_red_size": [
+                        16,
+                        16
+                      ],
+                      "$slot_item_texture": "textures/items/dusts/charcoal_dust",
+                      "$has_slot_hover": false,
+                      "$has_slot_count": true,
+                      "$slot_count_text": "4"
+                    }
+                  },
+                  {
+                    "fluid_1@uc.fluid_recipe_ingredient": {
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        105,
+                        49
+                      ],
+                      "$recipe_icon": "textures/static/images/hydrogen_gas",
+                      "$toggle_control_name": "chemical_converter_0_ingredient_1",
+                      "$toggle_name": "chemical_converter_0_ingredient_1",
+                      "$toggle_hover_text": "ui.utilitycraft:recipe.chemical_converter_0.ingredient_1"
+                    }
+                  },
+                  {
+                    "fluid_2@uc.fluid_recipe_ingredient": {
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        153,
+                        49
+                      ],
+                      "$recipe_icon": "textures/static/images/methane_gas",
+                      "$toggle_control_name": "chemical_converter_0_ingredient_2",
+                      "$toggle_name": "chemical_converter_0_ingredient_2",
+                      "$toggle_hover_text": "ui.utilitycraft:recipe.chemical_converter_0.ingredient_2"
+                    }
+                  }
+                ]
               }
             },
             {
-              "fluid_1@uc.fluid_recipe_ingredient": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  105,
-                  49
+              "addon_recipe_panels": {
+                "type": "panel",
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "size": [
+                  162,
+                  72
                 ],
-                "$recipe_icon": "textures/static/images/hydrogen_gas",
-                "$toggle_control_name": "chemical_converter_0_ingredient_1",
-                "$toggle_name": "chemical_converter_0_ingredient_1",
-                "$toggle_hover_text": "ui.utilitycraft:recipe.chemical_converter_0.ingredient_1"
-              }
-            },
-            {
-              "fluid_2@uc.fluid_recipe_ingredient": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  153,
-                  49
-                ],
-                "$recipe_icon": "textures/static/images/methane_gas",
-                "$toggle_control_name": "chemical_converter_0_ingredient_2",
-                "$toggle_name": "chemical_converter_0_ingredient_2",
-                "$toggle_hover_text": "ui.utilitycraft:recipe.chemical_converter_0.ingredient_2"
+                "controls": []
               }
             }
           ]
@@ -104,29 +263,32 @@
     "orientation": "vertical",
     "controls": [
       {
-        "row_0": {
+        "chemical_converter_0_toggle@uc.chemical_converter_recipe_row": {
+          "$toggle_index": 0,
+          "$toggle_control_name": "chemical_converter_0_recipe",
+          "$row_default_state": true,
+          "$recipe_icon": "textures/static/images/methane_gas",
+          "$recipe_name": "ui.utilitycraft:recipe.chemical_converter_0.name",
+          "$recipe_amount": "125 mB"
+        }
+      },
+      {
+        "addon_recipe_rows": {
+          "type": "stack_panel",
+          "size": [
+            126,
+            "100%c"
+          ],
+          "orientation": "vertical",
+          "controls": []
+        }
+      },
+      {
+        "recipes_bottom_padding": {
           "type": "panel",
           "size": [
             126,
-            20
-          ],
-          "controls": [
-            {
-              "chemical_converter_0_toggle@uc.recipe_toggle": {
-                "$toggle_name": "chemical_converter_recipes",
-                "$toggle_index": 0,
-                "$toggle_control_name": "chemical_converter_0_recipe",
-                "$toggle_hover_text": "ui.utilitycraft:recipe.chemical_converter_0.summary",
-                "$toggle_default_state": true,
-                "$recipe_icon": "textures/static/images/methane_gas",
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  0,
-                  0
-                ]
-              }
-            }
+            8
           ]
         }
       }

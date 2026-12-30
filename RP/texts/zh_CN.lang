@@ -3072,11 +3072,16 @@ message.utilitycraft.spawner.use_empty_bottle=§e使用空瓶从机械刷怪笼�
 
 ui.utilitycraft:recipe.chemical_converter_0.ingredient_1=氢气\n需要： 125 mB
 ui.utilitycraft:recipe.chemical_converter_0.ingredient_2=甲烷\n产生： 125 mB
+ui.utilitycraft:recipe.chemical_converter_0.name=甲烷
 ui.utilitycraft:recipe.chemical_converter_0.summary=甲烷 125 mB
 
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_0=水\n需要： 1000 mB
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_1=氢气\n产生： 1000 mB
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_2=氧气\n产生： 500 mB
+ui.utilitycraft:recipe.electrolyzer.requires=需要
+ui.utilitycraft:recipe.electrolyzer_0.input_name=水
+ui.utilitycraft:recipe.electrolyzer_0.output_1_name=氢气
+ui.utilitycraft:recipe.electrolyzer_0.output_2_name=氧气
 ui.utilitycraft:recipe.electrolyzer_0.summary=氢气 1000 mB\n氧气 500 mB
 
 ui.utilitycraft:recipe.recolor_terracotta.summary=陶瓦重新染色（示例） x1\n任意颜色的同类物品 + 染料

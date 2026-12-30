@@ -3072,11 +3072,16 @@ message.utilitycraft.spawner.use_empty_bottle=§eИспользуйте пуст
 
 ui.utilitycraft:recipe.chemical_converter_0.ingredient_1=Водород\nТребуется: 125 mB
 ui.utilitycraft:recipe.chemical_converter_0.ingredient_2=Метан\nпроизводит: 125 mB
+ui.utilitycraft:recipe.chemical_converter_0.name=Метан
 ui.utilitycraft:recipe.chemical_converter_0.summary=Метан 125 mB
 
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_0=Вода\nТребуется: 1000 mB
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_1=Водород\nпроизводит: 1000 mB
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_2=Кислород\nпроизводит: 500 mB
+ui.utilitycraft:recipe.electrolyzer.requires=Нужно
+ui.utilitycraft:recipe.electrolyzer_0.input_name=Вода
+ui.utilitycraft:recipe.electrolyzer_0.output_1_name=Водород
+ui.utilitycraft:recipe.electrolyzer_0.output_2_name=Кислород
 ui.utilitycraft:recipe.electrolyzer_0.summary=Водород 1000 mB\nКислород 500 mB
 
 ui.utilitycraft:recipe.recolor_terracotta.summary=Перекрасить: Терракота (пример) x1\nПредмет любого цвета + краситель

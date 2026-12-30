@@ -3072,11 +3072,16 @@ message.utilitycraft.spawner.use_empty_bottle=§eUse an empty bottle to recover 
 
 ui.utilitycraft:recipe.chemical_converter_0.ingredient_1=Hydrogen\nRequires: 125 mB
 ui.utilitycraft:recipe.chemical_converter_0.ingredient_2=Methane\nProduces: 125 mB
+ui.utilitycraft:recipe.chemical_converter_0.name=Methane
 ui.utilitycraft:recipe.chemical_converter_0.summary=Methane 125 mB
 
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_0=Water\nRequires: 1000 mB
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_1=Hydrogen\nProduces: 1000 mB
 ui.utilitycraft:recipe.electrolyzer_0.ingredient_2=Oxygen\nProduces: 500 mB
+ui.utilitycraft:recipe.electrolyzer.requires=Requires
+ui.utilitycraft:recipe.electrolyzer_0.input_name=Water
+ui.utilitycraft:recipe.electrolyzer_0.output_1_name=Hydrogen
+ui.utilitycraft:recipe.electrolyzer_0.output_2_name=Oxygen
 ui.utilitycraft:recipe.electrolyzer_0.summary=Hydrogen 1000 mB\nOxygen 500 mB
 
 ui.utilitycraft:recipe.recolor_terracotta.summary=Recolor Terracotta (example) x1\nAny color of this item + dye
