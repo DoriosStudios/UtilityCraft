@@ -107,79 +107,79 @@
           "size": [126, 18],
           "controls": [
             {
-              "chip_toggle@uc.infuser_recipe_toggle": {
+              "steel_dust_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 0,
-                "$toggle_hover_text": "item.utilitycraft:chip",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_steel_dust.summary",
+                "$toggle_control_name": "steel_dust_recipe",
+                "$recipe_icon": "textures/items/dusts/steel_dust",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "energized_iron_dust_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 1,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_energized_iron_dust.summary",
+                "$toggle_control_name": "energized_iron_dust_recipe",
+                "$recipe_icon": "textures/items/dusts/energized_iron_dust",
+                "offset": [18, 0]
+              }
+            },
+            {
+              "netherite_dust_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 2,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_netherite_dust.summary",
+                "$toggle_control_name": "netherite_dust_recipe",
+                "$recipe_icon": "textures/items/dusts/netherite_dust",
+                "offset": [36, 0]
+              }
+            },
+            {
+              "stabilized_obsidian_dust_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 3,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_stabilized_obsidian_dust.summary",
+                "$toggle_control_name": "stabilized_obsidian_dust_recipe",
+                "$recipe_icon": "textures/items/dusts/stabilized_obsidian_dust",
+                "offset": [54, 0]
+              }
+            },
+            {
+              "stabilized_obsidian_dust_from_crying_obsidian_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 4,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_stabilized_obsidian_dust_from_crying_obsidian.summary",
+                "$toggle_control_name": "stabilized_obsidian_dust_from_crying_obsidian_recipe",
+                "$recipe_icon": "textures/items/dusts/stabilized_obsidian_dust",
+                "offset": [72, 0]
+              }
+            },
+            {
+              "chip_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 5,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_chip.summary",
                 "$toggle_control_name": "chip_recipe",
                 "$recipe_icon": "textures/items/machinery/chip",
-                "offset": [0, 0]
+                "offset": [90, 0]
               }
             },
             {
               "basic_chip_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 1,
-                "$toggle_hover_text": "item.utilitycraft:basic_chip",
+                "$toggle_index": 6,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_basic_chip.summary",
                 "$toggle_control_name": "basic_chip_recipe",
                 "$recipe_icon": "textures/items/machinery/basic_chip",
-                "offset": [18, 0]
-              }
-            },
-            {
-              "advanced_chip_toggle@uc.infuser_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 2,
-                "$toggle_hover_text": "item.utilitycraft:advanced_chip",
-                "$toggle_control_name": "advanced_chip_recipe",
-                "$recipe_icon": "textures/items/machinery/advanced_chip",
-                "offset": [36, 0]
-              }
-            },
-            {
-              "expert_chip_toggle@uc.infuser_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 3,
-                "$toggle_hover_text": "item.utilitycraft:expert_chip",
-                "$toggle_control_name": "expert_chip_recipe",
-                "$recipe_icon": "textures/items/machinery/expert_chip",
-                "offset": [54, 0]
-              }
-            },
-            {
-              "ultimate_chip_toggle@uc.infuser_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 4,
-                "$toggle_hover_text": "item.utilitycraft:ultimate_chip",
-                "$toggle_control_name": "ultimate_chip_recipe",
-                "$recipe_icon": "textures/items/machinery/ultimate_chip",
-                "offset": [72, 0]
-              }
-            },
-            {
-              "brute_steel_toggle@uc.infuser_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 5,
-                "$toggle_hover_text": "item.utilitycraft:raw_steel",
-                "$toggle_control_name": "brute_steel_recipe",
-                "$recipe_icon": "textures/items/ores/raw_steel",
-                "offset": [90, 0]
-              }
-            },
-            {
-              "steel_dust_toggle@uc.infuser_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 6,
-                "$toggle_hover_text": "item.utilitycraft:steel_dust",
-                "$toggle_control_name": "steel_dust_recipe",
-                "$recipe_icon": "textures/items/dusts/steel_dust",
                 "offset": [108, 0]
               }
             }
@@ -192,83 +192,79 @@
           "size": [126, 18],
           "controls": [
             {
-              "steel_ingot_toggle@uc.infuser_recipe_toggle": {
+              "advanced_chip_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 7,
-                "$toggle_hover_text": "item.utilitycraft:steel_ingot",
-                "$toggle_control_name": "steel_ingot_recipe",
-                "$recipe_icon": "textures/items/ores/steel_ingot",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_advanced_chip.summary",
+                "$toggle_control_name": "advanced_chip_recipe",
+                "$recipe_icon": "textures/items/machinery/advanced_chip",
                 "offset": [0, 0]
               }
             },
             {
-              "steel_block_toggle@uc.infuser_recipe_toggle": {
+              "expert_chip_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 8,
-                "$toggle_hover_text": "tile.utilitycraft:steel_block.name",
-                "$toggle_control_name": "steel_block_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_steel_block",
-                "$recipe_icon": "textures/blocks/materials/steel_block",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_expert_chip.summary",
+                "$toggle_control_name": "expert_chip_recipe",
+                "$recipe_icon": "textures/items/machinery/expert_chip",
                 "offset": [18, 0]
               }
             },
             {
-              "energized_iron_dust_toggle@uc.infuser_recipe_toggle": {
+              "ultimate_chip_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 9,
-                "$toggle_hover_text": "item.utilitycraft:energized_iron_dust",
-                "$toggle_control_name": "energized_iron_dust_recipe",
-                "$recipe_icon": "textures/items/dusts/energized_iron_dust",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_ultimate_chip.summary",
+                "$toggle_control_name": "ultimate_chip_recipe",
+                "$recipe_icon": "textures/items/machinery/ultimate_chip",
                 "offset": [36, 0]
+              }
+            },
+            {
+              "brute_steel_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 10,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_brute_steel.summary",
+                "$toggle_control_name": "brute_steel_recipe",
+                "$recipe_icon": "textures/items/ores/raw_steel",
+                "offset": [54, 0]
+              }
+            },
+            {
+              "steel_ingot_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 11,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_steel_ingot.summary",
+                "$toggle_control_name": "steel_ingot_recipe",
+                "$recipe_icon": "textures/items/ores/steel_ingot",
+                "offset": [72, 0]
               }
             },
             {
               "energized_iron_ingot_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 10,
-                "$toggle_hover_text": "item.utilitycraft:energized_iron_ingot",
+                "$toggle_index": 12,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_energized_iron_ingot.summary",
                 "$toggle_control_name": "energized_iron_ingot_recipe",
                 "$recipe_icon": "textures/items/ores/energized_iron_ingot",
-                "offset": [54, 0]
+                "offset": [90, 0]
               }
             },
             {
               "raw_energized_iron_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 11,
-                "$toggle_hover_text": "item.utilitycraft:raw_energized_iron",
+                "$toggle_index": 13,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_raw_energized_iron.summary",
                 "$toggle_control_name": "raw_energized_iron_recipe",
                 "$recipe_icon": "textures/items/ores/brute_energized_iron",
-                "offset": [72, 0]
-              }
-            },
-            {
-              "energized_iron_block_toggle@uc.infuser_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 12,
-                "$toggle_hover_text": "tile.utilitycraft:energized_iron_block.name",
-                "$toggle_control_name": "energized_iron_block_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_energized_iron_block",
-                "$recipe_icon": "textures/blocks/materials/block_of_energized_iron",
-                "offset": [90, 0]
-              }
-            },
-            {
-              "netherite_dust_toggle@uc.infuser_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 13,
-                "$toggle_hover_text": "item.utilitycraft:netherite_dust",
-                "$toggle_control_name": "netherite_dust_recipe",
-                "$recipe_icon": "textures/items/dusts/netherite_dust",
                 "offset": [108, 0]
               }
             }
@@ -285,75 +281,77 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 14,
-                "$toggle_hover_text": "item.netherite_ingot.name",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_netherite_ingot.summary",
                 "$toggle_control_name": "netherite_ingot_recipe",
                 "$recipe_icon": "textures/items/netherite_ingot",
                 "offset": [0, 0]
               }
             },
             {
-              "stabilized_obsidian_dust_toggle@uc.infuser_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 15,
-                "$toggle_hover_text": "item.utilitycraft:stabilized_obsidian_dust",
-                "$toggle_control_name": "stabilized_obsidian_dust_recipe",
-                "$recipe_icon": "textures/items/dusts/stabilized_obsidian_dust",
-                "offset": [18, 0]
-              }
-            },
-            {
               "ender_eye_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 16,
-                "$toggle_hover_text": "item.ender_eye.name",
+                "$toggle_index": 15,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_ender_eye.summary",
                 "$toggle_control_name": "ender_eye_recipe",
                 "$recipe_icon": "textures/items/ender_eye",
-                "offset": [36, 0]
+                "offset": [18, 0]
               }
             },
             {
               "magma_cream_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 17,
-                "$toggle_hover_text": "item.magma_cream.name",
+                "$toggle_index": 16,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_magma_cream.summary",
                 "$toggle_control_name": "magma_cream_recipe",
                 "$recipe_icon": "textures/items/magma_cream",
-                "offset": [54, 0]
+                "offset": [36, 0]
               }
             },
             {
               "golden_carrot_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 18,
-                "$toggle_hover_text": "item.golden_carrot.name",
+                "$toggle_index": 17,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_golden_carrot.summary",
                 "$toggle_control_name": "golden_carrot_recipe",
                 "$recipe_icon": "textures/items/carrot_golden",
-                "offset": [72, 0]
+                "offset": [54, 0]
               }
             },
             {
               "golden_apple_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 19,
-                "$toggle_hover_text": "item.golden_apple.name",
+                "$toggle_index": 18,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_golden_apple.summary",
                 "$toggle_control_name": "golden_apple_recipe",
                 "$recipe_icon": "textures/items/apple_golden",
-                "offset": [90, 0]
+                "offset": [72, 0]
               }
             },
             {
               "glistering_melon_slice_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 20,
-                "$toggle_hover_text": "item.speckled_melon.name",
+                "$toggle_index": 19,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_glistering_melon_slice.summary",
                 "$toggle_control_name": "glistering_melon_slice_recipe",
                 "$recipe_icon": "textures/items/melon_speckled",
+                "offset": [90, 0]
+              }
+            },
+            {
+              "steel_block_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 20,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_steel_block.summary",
+                "$toggle_control_name": "steel_block_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_steel_block",
+                "$recipe_icon": "textures/blocks/materials/steel_block",
                 "offset": [108, 0]
               }
             }
@@ -366,93 +364,93 @@
           "size": [126, 18],
           "controls": [
             {
-              "andesite_toggle@uc.infuser_recipe_toggle": {
+              "energized_iron_block_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 21,
-                "$toggle_hover_text": "tile.stone.andesite.name",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_energized_iron_block.summary",
+                "$toggle_control_name": "energized_iron_block_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_energized_iron_block",
+                "$recipe_icon": "textures/blocks/materials/block_of_energized_iron",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "andesite_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 22,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_andesite.summary",
                 "$toggle_control_name": "andesite_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_andesite",
                 "$recipe_icon": "textures/blocks/stone_andesite",
-                "offset": [0, 0]
+                "offset": [18, 0]
               }
             },
             {
               "calcite_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 22,
-                "$toggle_hover_text": "tile.calcite.name",
+                "$toggle_index": 23,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_calcite.summary",
                 "$toggle_control_name": "calcite_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_calcite",
                 "$recipe_icon": "textures/blocks/calcite",
-                "offset": [18, 0]
+                "offset": [36, 0]
               }
             },
             {
               "diorite_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 23,
-                "$toggle_hover_text": "tile.stone.diorite.name",
+                "$toggle_index": 24,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_diorite.summary",
                 "$toggle_control_name": "diorite_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_diorite",
                 "$recipe_icon": "textures/blocks/stone_diorite",
-                "offset": [36, 0]
+                "offset": [54, 0]
               }
             },
             {
               "granite_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 24,
-                "$toggle_hover_text": "tile.stone.granite.name",
+                "$toggle_index": 25,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_granite.summary",
                 "$toggle_control_name": "granite_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_granite",
                 "$recipe_icon": "textures/blocks/stone_granite",
-                "offset": [54, 0]
+                "offset": [72, 0]
               }
             },
             {
               "cinnabar_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 25,
-                "$toggle_hover_text": "tile.cinnabar.name",
+                "$toggle_index": 26,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_cinnabar.summary",
                 "$toggle_control_name": "cinnabar_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_cinnabar",
                 "$recipe_icon": "textures/blocks/cinnabar",
-                "offset": [72, 0]
+                "offset": [90, 0]
               }
             },
             {
               "blackstone_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 26,
-                "$toggle_hover_text": "tile.blackstone.name",
+                "$toggle_index": 27,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_blackstone.summary",
                 "$toggle_control_name": "blackstone_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_blackstone",
                 "$recipe_icon": "textures/blocks/blackstone",
-                "offset": [90, 0]
-              }
-            },
-            {
-              "gilded_blackstone_toggle@uc.infuser_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 27,
-                "$toggle_hover_text": "tile.gilded_blackstone.name",
-                "$toggle_control_name": "gilded_blackstone_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_gilded_blackstone",
-                "$recipe_icon": "textures/blocks/gilded_blackstone",
                 "offset": [108, 0]
               }
             }
@@ -465,93 +463,93 @@
           "size": [126, 18],
           "controls": [
             {
-              "compressed_blackstone_toggle@uc.infuser_recipe_toggle": {
+              "gilded_blackstone_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 28,
-                "$toggle_hover_text": "tile.utilitycraft:compressed_blackstone.name",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_gilded_blackstone.summary",
+                "$toggle_control_name": "gilded_blackstone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_gilded_blackstone",
+                "$recipe_icon": "textures/blocks/gilded_blackstone",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "compressed_blackstone_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 29,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_compressed_blackstone.summary",
                 "$toggle_control_name": "compressed_blackstone_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_block_compressed_blackstone",
                 "$recipe_icon": "textures/blocks/compressed/blackstone",
-                "offset": [0, 0]
+                "offset": [18, 0]
               }
             },
             {
               "netherrack_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 29,
-                "$toggle_hover_text": "tile.netherrack.name",
+                "$toggle_index": 30,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_netherrack.summary",
                 "$toggle_control_name": "netherrack_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_netherrack",
                 "$recipe_icon": "textures/blocks/netherrack",
-                "offset": [18, 0]
+                "offset": [36, 0]
               }
             },
             {
               "compressed_netherrack_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 30,
-                "$toggle_hover_text": "tile.utilitycraft:compressed_netherrack.name",
+                "$toggle_index": 31,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_compressed_netherrack.summary",
                 "$toggle_control_name": "compressed_netherrack_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_block_compressed_netherrack",
                 "$recipe_icon": "textures/blocks/compressed/netherrack",
-                "offset": [36, 0]
+                "offset": [54, 0]
               }
             },
             {
               "end_stone_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 31,
-                "$toggle_hover_text": "tile.end_stone.name",
+                "$toggle_index": 32,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_end_stone.summary",
                 "$toggle_control_name": "end_stone_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_end_stone",
                 "$recipe_icon": "textures/blocks/end_stone",
-                "offset": [54, 0]
+                "offset": [72, 0]
               }
             },
             {
               "crimson_nylium_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 32,
-                "$toggle_hover_text": "tile.crimson_nylium.name",
+                "$toggle_index": 33,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_crimson_nylium.summary",
                 "$toggle_control_name": "crimson_nylium_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_crimson_nylium",
                 "$recipe_icon": "textures/blocks/crimson_nylium_top",
-                "offset": [72, 0]
+                "offset": [90, 0]
               }
             },
             {
               "warped_nylium_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 33,
-                "$toggle_hover_text": "tile.warped_nylium.name",
+                "$toggle_index": 34,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_warped_nylium.summary",
                 "$toggle_control_name": "warped_nylium_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_warped_nylium",
                 "$recipe_icon": "textures/blocks/warped_nylium_top",
-                "offset": [90, 0]
-              }
-            },
-            {
-              "grass_block_toggle@uc.infuser_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 34,
-                "$toggle_hover_text": "tile.grass.name",
-                "$toggle_control_name": "grass_block_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_grass_block",
-                "$recipe_icon": "textures/blocks/grass_carried",
                 "offset": [108, 0]
               }
             }
@@ -564,93 +562,93 @@
           "size": [126, 18],
           "controls": [
             {
-              "podzol_toggle@uc.infuser_recipe_toggle": {
+              "grass_block_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 35,
-                "$toggle_hover_text": "tile.podzol.name",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_grass_block.summary",
+                "$toggle_control_name": "grass_block_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_grass_block",
+                "$recipe_icon": "textures/blocks/grass_carried",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "podzol_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 36,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_podzol.summary",
                 "$toggle_control_name": "podzol_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_podzol",
                 "$recipe_icon": "textures/blocks/dirt_podzol_top",
-                "offset": [0, 0]
+                "offset": [18, 0]
               }
             },
             {
               "mycelium_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 36,
-                "$toggle_hover_text": "tile.mycelium.name",
+                "$toggle_index": 37,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_mycelium.summary",
                 "$toggle_control_name": "mycelium_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_mycelium",
                 "$recipe_icon": "textures/blocks/mycelium_top",
-                "offset": [18, 0]
+                "offset": [36, 0]
               }
             },
             {
               "moss_block_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 37,
-                "$toggle_hover_text": "tile.moss_block.name",
+                "$toggle_index": 38,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_moss_block.summary",
                 "$toggle_control_name": "moss_block_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_moss_block",
                 "$recipe_icon": "textures/blocks/moss_block",
-                "offset": [36, 0]
+                "offset": [54, 0]
               }
             },
             {
               "mossy_cobblestone_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 38,
-                "$toggle_hover_text": "tile.mossy_cobblestone.name",
+                "$toggle_index": 39,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_mossy_cobblestone.summary",
                 "$toggle_control_name": "mossy_cobblestone_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_mossy_cobblestone",
                 "$recipe_icon": "textures/blocks/cobblestone_mossy",
-                "offset": [54, 0]
+                "offset": [72, 0]
               }
             },
             {
               "mossy_stone_bricks_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 39,
-                "$toggle_hover_text": "tile.stonebrick.mossy.name",
+                "$toggle_index": 40,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_mossy_stone_bricks.summary",
                 "$toggle_control_name": "mossy_stone_bricks_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_mossy_stone_bricks",
                 "$recipe_icon": "textures/blocks/stonebrick_mossy",
-                "offset": [72, 0]
+                "offset": [90, 0]
               }
             },
             {
               "rooted_dirt_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 40,
-                "$toggle_hover_text": "tile.dirt_with_roots.name",
+                "$toggle_index": 41,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_rooted_dirt.summary",
                 "$toggle_control_name": "rooted_dirt_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_dirt_with_roots",
                 "$recipe_icon": "textures/blocks/dirt_with_roots",
-                "offset": [90, 0]
-              }
-            },
-            {
-              "sculk_toggle@uc.infuser_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 41,
-                "$toggle_hover_text": "tile.sculk.name",
-                "$toggle_control_name": "sculk_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_sculk",
-                "$recipe_icon": "textures/blocks/sculk",
                 "offset": [108, 0]
               }
             }
@@ -663,66 +661,227 @@
           "size": [126, 18],
           "controls": [
             {
-              "red_sand_toggle@uc.infuser_recipe_toggle": {
+              "sculk_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 42,
-                "$toggle_hover_text": "tile.sand.red.name",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_sculk.summary",
+                "$toggle_control_name": "sculk_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_sculk",
+                "$recipe_icon": "textures/blocks/sculk",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "red_sand_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 43,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_red_sand.summary",
                 "$toggle_control_name": "red_sand_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_red_sand",
                 "$recipe_icon": "textures/blocks/red_sand",
-                "offset": [0, 0]
+                "offset": [18, 0]
               }
             },
             {
               "soul_sand_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 43,
-                "$toggle_hover_text": "tile.soul_sand.name",
+                "$toggle_index": 44,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_soul_sand.summary",
                 "$toggle_control_name": "soul_sand_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_soul_sand",
                 "$recipe_icon": "textures/blocks/soul_sand",
-                "offset": [18, 0]
+                "offset": [36, 0]
               }
             },
             {
               "soul_soil_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 44,
-                "$toggle_hover_text": "tile.soul_soil.name",
+                "$toggle_index": 45,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_soul_soil.summary",
                 "$toggle_control_name": "soul_soil_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_soul_soil",
                 "$recipe_icon": "textures/blocks/soul_soil",
-                "offset": [36, 0]
+                "offset": [54, 0]
               }
             },
             {
               "crying_obsidian_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 45,
-                "$toggle_hover_text": "tile.crying_obsidian.name",
+                "$toggle_index": 46,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.infuser_crying_obsidian.summary",
                 "$toggle_control_name": "crying_obsidian_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_crying_obsidian",
                 "$recipe_icon": "textures/blocks/crying_obsidian",
+                "offset": [72, 0]
+              }
+            },
+            {
+              "recolor_terracotta_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 47,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.recolor_terracotta.summary",
+                "$toggle_control_name": "recolor_terracotta_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_red_terracotta",
+                "$recipe_icon": "textures/blocks/hardened_clay_stained_red",
+                "offset": [90, 0]
+              }
+            },
+            {
+              "recolor_glazed_terracotta_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 48,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.recolor_glazed_terracotta.summary",
+                "$toggle_control_name": "recolor_glazed_terracotta_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_red_glazed_terracotta",
+                "$recipe_icon": "textures/blocks/glazed_terracotta_red",
+                "offset": [108, 0]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "recipe_row_7": {
+          "type": "panel",
+          "size": [126, 18],
+          "controls": [
+            {
+              "recolor_concrete_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 49,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.recolor_concrete.summary",
+                "$toggle_control_name": "recolor_concrete_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_red_concrete",
+                "$recipe_icon": "textures/blocks/concrete_red",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "recolor_concrete_powder_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 50,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.recolor_concrete_powder.summary",
+                "$toggle_control_name": "recolor_concrete_powder_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_red_concrete_powder",
+                "$recipe_icon": "textures/blocks/concrete_powder_red",
+                "offset": [18, 0]
+              }
+            },
+            {
+              "recolor_stained_glass_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 51,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.recolor_stained_glass.summary",
+                "$toggle_control_name": "recolor_stained_glass_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_red_stained_glass",
+                "$recipe_icon": "textures/blocks/glass_red",
+                "offset": [36, 0]
+              }
+            },
+            {
+              "recolor_stained_glass_pane_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 52,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.recolor_stained_glass_pane.summary",
+                "$toggle_control_name": "recolor_stained_glass_pane_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_red_stained_glass_pane",
+                "$recipe_icon": "textures/blocks/glass_red",
                 "offset": [54, 0]
               }
             },
             {
-              "stabilized_obsidian_dust_from_crying_obsidian_toggle@uc.infuser_recipe_toggle": {
+              "recolor_wool_toggle@uc.infuser_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 46,
-                "$toggle_hover_text": "",
-                "$toggle_control_name": "stabilized_obsidian_dust_from_crying_obsidian_recipe",
-                "$recipe_icon": "textures/items/dusts/stabilized_obsidian_dust",
+                "$toggle_index": 53,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.recolor_wool.summary",
+                "$toggle_control_name": "recolor_wool_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_red_wool",
+                "$recipe_icon": "textures/blocks/wool_colored_red",
                 "offset": [72, 0]
+              }
+            },
+            {
+              "recolor_candle_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 54,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.recolor_candle.summary",
+                "$toggle_control_name": "recolor_candle_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_red_candle",
+                "$recipe_icon": "textures/items/candle_red",
+                "offset": [90, 0]
+              }
+            },
+            {
+              "recolor_harness_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 55,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.recolor_harness.summary",
+                "$toggle_control_name": "recolor_harness_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_red_harness",
+                "$recipe_icon": "",
+                "offset": [108, 0]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "recipe_row_8": {
+          "type": "panel",
+          "size": [126, 18],
+          "controls": [
+            {
+              "recolor_elevator_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 56,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.recolor_elevator.summary",
+                "$toggle_control_name": "recolor_elevator_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_red_elevator",
+                "$recipe_icon": "textures/blocks/elevators/red_elevator",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "recolor_elevator_white_toggle@uc.infuser_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 57,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.recolor_elevator_white.summary",
+                "$toggle_control_name": "recolor_elevator_white_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_elevator",
+                "$recipe_icon": "textures/blocks/elevators/white_elevator",
+                "offset": [18, 0]
               }
             }
           ]
@@ -1826,7 +1985,9 @@
                   },
                   {
                     "input@uc.infuser_recipe_input": {
-                      "$slot_item_texture": "textures/items/dusts/obsidian_dust"
+                      "$slot_item_texture": "textures/items/dusts/obsidian_dust",
+                      "$slot_hover_text": "item.utilitycraft:obsidian_dust",
+                      "$has_slot_hover": true
                     }
                   },
                   {
@@ -2296,8 +2457,9 @@
                       "$has_slot_item": false,
                       "$has_slot_flipbook": true,
                       "$slot_item_flipbook_texture": "textures/blocks/sculk",
-                      "$has_slot_hover": false,
-                      "$slot_item_flipbook_uv": "@uc.sculk_output_animation"
+                      "$has_slot_hover": true,
+                      "$slot_item_flipbook_uv": "@uc.sculk_output_animation",
+                      "$slot_hover_text": "tile.sculk.name"
                     }
                   }
                 ]
@@ -2373,17 +2535,375 @@
                 "controls": [
                   {
                     "catalyst@uc.infuser_recipe_catalyst": {
-                      "$slot_item_texture": "textures/items/dusts/amethyst_dust"
+                      "$slot_item_texture": "textures/items/dusts/amethyst_dust",
+                      "$slot_hover_text": "item.utilitycraft:amethyst_dust",
+                      "$has_slot_hover": true
                     }
                   },
                   {
                     "input@uc.infuser_recipe_input": {
-                      "$slot_item_texture": "textures/items/dusts/crying_obsidian_dust"
+                      "$slot_item_texture": "textures/items/dusts/crying_obsidian_dust",
+                      "$slot_hover_text": "item.utilitycraft:crying_obsidian_dust",
+                      "$has_slot_hover": true
                     }
                   },
                   {
                     "output@uc.infuser_recipe_output": {
-                      "$slot_item_texture": "textures/items/dusts/stabilized_obsidian_dust"
+                      "$slot_item_texture": "textures/items/dusts/stabilized_obsidian_dust",
+                      "$slot_hover_text": "item.utilitycraft:stabilized_obsidian_dust",
+                      "$has_slot_hover": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "recolor_terracotta_panel@uc.recipe_panel": {
+                "$recipe_control_name": "recolor_terracotta_recipe",
+                "controls": [
+                  {
+                    "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_texture": "textures/items/dye_powder_red",
+                      "$slot_hover_text": "item.dye.red.name",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_white_terracotta",
+                      "$slot_item_texture": "textures/blocks/hardened_clay_stained_white",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_terracotta.input",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_red_terracotta",
+                      "$slot_item_texture": "textures/blocks/hardened_clay_stained_red",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_terracotta.output",
+                      "$has_slot_hover": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "recolor_glazed_terracotta_panel@uc.recipe_panel": {
+                "$recipe_control_name": "recolor_glazed_terracotta_recipe",
+                "controls": [
+                  {
+                    "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_texture": "textures/items/dye_powder_red",
+                      "$slot_hover_text": "item.dye.red.name",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_white_glazed_terracotta",
+                      "$slot_item_texture": "textures/blocks/glazed_terracotta_white",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_glazed_terracotta.input",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_red_glazed_terracotta",
+                      "$slot_item_texture": "textures/blocks/glazed_terracotta_red",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_glazed_terracotta.output",
+                      "$has_slot_hover": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "recolor_concrete_panel@uc.recipe_panel": {
+                "$recipe_control_name": "recolor_concrete_recipe",
+                "controls": [
+                  {
+                    "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_texture": "textures/items/dye_powder_red",
+                      "$slot_hover_text": "item.dye.red.name",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_white_concrete",
+                      "$slot_item_texture": "textures/blocks/concrete_white",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_concrete.input",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_red_concrete",
+                      "$slot_item_texture": "textures/blocks/concrete_red",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_concrete.output",
+                      "$has_slot_hover": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "recolor_concrete_powder_panel@uc.recipe_panel": {
+                "$recipe_control_name": "recolor_concrete_powder_recipe",
+                "controls": [
+                  {
+                    "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_texture": "textures/items/dye_powder_red",
+                      "$slot_hover_text": "item.dye.red.name",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_white_concrete_powder",
+                      "$slot_item_texture": "textures/blocks/concrete_powder_white",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_concrete_powder.input",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_red_concrete_powder",
+                      "$slot_item_texture": "textures/blocks/concrete_powder_red",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_concrete_powder.output",
+                      "$has_slot_hover": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "recolor_stained_glass_panel@uc.recipe_panel": {
+                "$recipe_control_name": "recolor_stained_glass_recipe",
+                "controls": [
+                  {
+                    "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_texture": "textures/items/dye_powder_red",
+                      "$slot_hover_text": "item.dye.red.name",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_white_stained_glass",
+                      "$slot_item_texture": "textures/blocks/glass_white",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_stained_glass.input",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_red_stained_glass",
+                      "$slot_item_texture": "textures/blocks/glass_red",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_stained_glass.output",
+                      "$has_slot_hover": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "recolor_stained_glass_pane_panel@uc.recipe_panel": {
+                "$recipe_control_name": "recolor_stained_glass_pane_recipe",
+                "controls": [
+                  {
+                    "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_texture": "textures/items/dye_powder_red",
+                      "$slot_hover_text": "item.dye.red.name",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_white_stained_glass_pane",
+                      "$slot_item_texture": "textures/blocks/glass_white",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_stained_glass_pane.input",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_red_stained_glass_pane",
+                      "$slot_item_texture": "textures/blocks/glass_red",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_stained_glass_pane.output",
+                      "$has_slot_hover": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "recolor_wool_panel@uc.recipe_panel": {
+                "$recipe_control_name": "recolor_wool_recipe",
+                "controls": [
+                  {
+                    "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_texture": "textures/items/dye_powder_red",
+                      "$slot_hover_text": "item.dye.red.name",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_white_wool",
+                      "$slot_item_texture": "textures/blocks/wool_colored_white",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_wool.input",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_red_wool",
+                      "$slot_item_texture": "textures/blocks/wool_colored_red",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_wool.output",
+                      "$has_slot_hover": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "recolor_candle_panel@uc.recipe_panel": {
+                "$recipe_control_name": "recolor_candle_recipe",
+                "controls": [
+                  {
+                    "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_texture": "textures/items/dye_powder_red",
+                      "$slot_hover_text": "item.dye.red.name",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_white_candle",
+                      "$slot_item_texture": "textures/items/candle_white",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_candle.input",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_red_candle",
+                      "$slot_item_texture": "textures/items/candle_red",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_candle.output",
+                      "$has_slot_hover": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "recolor_harness_panel@uc.recipe_panel": {
+                "$recipe_control_name": "recolor_harness_recipe",
+                "controls": [
+                  {
+                    "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_texture": "textures/items/dye_powder_red",
+                      "$slot_hover_text": "item.dye.red.name",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_white_harness",
+                      "$slot_item_texture": "",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_harness.input",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_vanilla_block_red_harness",
+                      "$slot_item_texture": "",
+                      "$slot_hover_text": "ui.utilitycraft:recipe.recolor_harness.output",
+                      "$has_slot_hover": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "recolor_elevator_panel@uc.recipe_panel": {
+                "$recipe_control_name": "recolor_elevator_recipe",
+                "controls": [
+                  {
+                    "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_texture": "textures/items/dye_powder_red",
+                      "$slot_hover_text": "item.dye.red.name",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_elevator",
+                      "$slot_item_texture": "textures/blocks/elevators/white_elevator",
+                      "$slot_hover_text": "tile.utilitycraft:elevator.name",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_red_elevator",
+                      "$slot_item_texture": "textures/blocks/elevators/red_elevator",
+                      "$slot_hover_text": "tile.utilitycraft:red_elevator.name",
+                      "$has_slot_hover": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "recolor_elevator_white_panel@uc.recipe_panel": {
+                "$recipe_control_name": "recolor_elevator_white_recipe",
+                "controls": [
+                  {
+                    "catalyst@uc.infuser_recipe_catalyst": {
+                      "$slot_item_texture": "textures/items/dye_powder_white",
+                      "$slot_hover_text": "item.dye.white.name",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "input@uc.infuser_recipe_input": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_red_elevator",
+                      "$slot_item_texture": "textures/blocks/elevators/red_elevator",
+                      "$slot_hover_text": "tile.utilitycraft:red_elevator.name",
+                      "$has_slot_hover": true
+                    }
+                  },
+                  {
+                    "output@uc.infuser_recipe_output": {
+                      "$slot_item_control": "uc.recipe_slot_item_with_native",
+                      "$slot_native_item": "uc.recipe_block_elevator",
+                      "$slot_item_texture": "textures/blocks/elevators/white_elevator",
+                      "$slot_hover_text": "tile.utilitycraft:elevator.name",
+                      "$has_slot_hover": true
                     }
                   }
                 ]

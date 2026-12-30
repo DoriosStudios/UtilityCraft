@@ -1247,13 +1247,10 @@
                 "$toggle_name": "seed_plants_inputs",
                 "$toggle_index": 18,
                 "$toggle_default_state": false,
-                "$toggle_hover_text": "",
+                "$toggle_hover_text": "Sea Pickle",
                 "$toggle_control_name": "seed_sea_pickle_recipe",
                 "$recipe_icon": "textures/items/sea_pickle",
-                "offset": [
-                  72,
-                  0
-                ]
+                "offset": [72, 0]
               }
             }
           ]
@@ -1900,19 +1897,13 @@
   },
   "seed_resources_tier_3_plant_rows": {
     "type": "stack_panel",
-    "size": [
-      126,
-      36
-    ],
+    "size": [126, 18],
     "orientation": "vertical",
     "controls": [
       {
         "input_row_0": {
           "type": "panel",
-          "size": [
-            126,
-            18
-          ],
+          "size": [126, 18],
           "controls": [
             {
               "amethyst_seeds_toggle@uc.seed_input_toggle": {
@@ -1924,10 +1915,7 @@
                 "$toggle_hover_text": "Amethyst Seeds",
                 "$toggle_control_name": "seed_amethyst_seeds_recipe",
                 "$recipe_icon": "textures/items/seeds/amethyst_seeds",
-                "offset": [
-                  0,
-                  0
-                ]
+                "offset": [0, 0]
               }
             },
             {
@@ -1940,10 +1928,7 @@
                 "$toggle_hover_text": "Blaze Seeds",
                 "$toggle_control_name": "seed_blaze_seeds_recipe",
                 "$recipe_icon": "textures/items/seeds/blaze_seeds",
-                "offset": [
-                  18,
-                  0
-                ]
+                "offset": [18, 0]
               }
             },
             {
@@ -1956,10 +1941,7 @@
                 "$toggle_hover_text": "Diamond Seeds",
                 "$toggle_control_name": "seed_diamond_seeds_recipe",
                 "$recipe_icon": "textures/items/seeds/diamond_seeds",
-                "offset": [
-                  36,
-                  0
-                ]
+                "offset": [36, 0]
               }
             },
             {
@@ -1972,10 +1954,7 @@
                 "$toggle_hover_text": "Emerald Seeds",
                 "$toggle_control_name": "seed_emerald_seeds_recipe",
                 "$recipe_icon": "textures/items/seeds/emerald_seeds",
-                "offset": [
-                  54,
-                  0
-                ]
+                "offset": [54, 0]
               }
             },
             {
@@ -1988,10 +1967,7 @@
                 "$toggle_hover_text": "Enderpearl Seeds",
                 "$toggle_control_name": "seed_enderpearl_seeds_recipe",
                 "$recipe_icon": "textures/items/seeds/ender_pearl_seeds",
-                "offset": [
-                  72,
-                  0
-                ]
+                "offset": [72, 0]
               }
             },
             {
@@ -2004,23 +1980,10 @@
                 "$toggle_hover_text": "Obsidian Seeds",
                 "$toggle_control_name": "seed_obsidian_seeds_recipe",
                 "$recipe_icon": "textures/items/seeds/obsidian_seeds",
-                "offset": [
-                  90,
-                  0
-                ]
+                "offset": [90, 0]
               }
             }
           ]
-        }
-      },
-      {
-        "input_row_1": {
-          "type": "panel",
-          "size": [
-            126,
-            18
-          ],
-          "controls": []
         }
       }
     ]
@@ -2084,19 +2047,13 @@
   },
   "seed_resources_tier_4_plant_rows": {
     "type": "stack_panel",
-    "size": [
-      126,
-      36
-    ],
+    "size": [126, 18],
     "orientation": "vertical",
     "controls": [
       {
         "input_row_0": {
           "type": "panel",
-          "size": [
-            126,
-            18
-          ],
+          "size": [126, 18],
           "controls": [
             {
               "nether_star_seeds_toggle@uc.seed_input_toggle": {
@@ -2108,10 +2065,7 @@
                 "$toggle_hover_text": "Nether Star Seeds",
                 "$toggle_control_name": "seed_nether_star_seeds_recipe",
                 "$recipe_icon": "textures/items/seeds/nether_star_seeds",
-                "offset": [
-                  0,
-                  0
-                ]
+                "offset": [0, 0]
               }
             },
             {
@@ -2124,10 +2078,7 @@
                 "$toggle_hover_text": "Netherite Seeds",
                 "$toggle_control_name": "seed_netherite_seeds_recipe",
                 "$recipe_icon": "textures/items/seeds/netherite_seeds",
-                "offset": [
-                  18,
-                  0
-                ]
+                "offset": [18, 0]
               }
             },
             {
@@ -2140,10 +2091,7 @@
                 "$toggle_hover_text": "Shulker Seeds",
                 "$toggle_control_name": "seed_shulker_seeds_recipe",
                 "$recipe_icon": "textures/items/seeds/shulker_seeds",
-                "offset": [
-                  36,
-                  0
-                ]
+                "offset": [36, 0]
               }
             },
             {
@@ -2156,10 +2104,7 @@
                 "$toggle_hover_text": "Totem Seeds",
                 "$toggle_control_name": "seed_totem_seeds_recipe",
                 "$recipe_icon": "textures/items/seeds/totem_seeds",
-                "offset": [
-                  54,
-                  0
-                ]
+                "offset": [54, 0]
               }
             },
             {
@@ -2172,23 +2117,10 @@
                 "$toggle_hover_text": "Wither Seeds",
                 "$toggle_control_name": "seed_wither_seeds_recipe",
                 "$recipe_icon": "textures/items/seeds/wither_seeds",
-                "offset": [
-                  72,
-                  0
-                ]
+                "offset": [72, 0]
               }
             }
           ]
-        }
-      },
-      {
-        "input_row_1": {
-          "type": "panel",
-          "size": [
-            126,
-            18
-          ],
-          "controls": []
         }
       }
     ]

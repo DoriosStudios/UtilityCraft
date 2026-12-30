@@ -677,5 +677,62 @@
   },
   "recipe_vanilla_block_white_wool@uc.recipe_slot_native_item": {
     "property_bag": { "#item_name": "minecraft:white_wool", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_red_terracotta@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:red_terracotta", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_white_terracotta@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:white_terracotta", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_red_glazed_terracotta@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:red_glazed_terracotta", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_white_glazed_terracotta@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:white_glazed_terracotta", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_red_concrete@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:red_concrete", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_white_concrete@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:white_concrete", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_red_concrete_powder@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:red_concrete_powder", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_white_concrete_powder@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:white_concrete_powder", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_red_stained_glass@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:red_stained_glass", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_white_stained_glass@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:white_stained_glass", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_red_stained_glass_pane@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:red_stained_glass_pane", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_white_stained_glass_pane@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:white_stained_glass_pane", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_red_wool@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:red_wool", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_red_candle@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:red_candle", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_white_candle@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:white_candle", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_red_harness@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:red_harness", "#item_id_aux": 0}
+  },
+  "recipe_vanilla_block_white_harness@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "minecraft:white_harness", "#item_id_aux": 0}
+  },
+  "recipe_block_red_elevator@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "utilitycraft:red_elevator", "#item_id_aux": 0}
+  },
+  "recipe_block_elevator@uc.recipe_slot_native_item": {
+    "property_bag": {"#item_name": "utilitycraft:elevator", "#item_id_aux": 0}
   }
 }

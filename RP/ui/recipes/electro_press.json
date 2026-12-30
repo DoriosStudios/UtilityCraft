@@ -54,7 +54,7 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 0,
-                "$toggle_hover_text": "item.utilitycraft:iron_plate",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_iron_plate.summary",
                 "$toggle_control_name": "iron_plate_recipe",
                 "$recipe_icon": "textures/items/plates/iron_plate",
                 "offset": [0, 0]
@@ -65,7 +65,7 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 1,
-                "$toggle_hover_text": "item.utilitycraft:gold_plate",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_gold_plate.summary",
                 "$toggle_control_name": "gold_plate_recipe",
                 "$recipe_icon": "textures/items/plates/gold_plate",
                 "offset": [18, 0]
@@ -76,7 +76,7 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 2,
-                "$toggle_hover_text": "item.utilitycraft:copper_plate",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_copper_plate.summary",
                 "$toggle_control_name": "copper_plate_recipe",
                 "$recipe_icon": "textures/items/plates/copper_plate",
                 "offset": [36, 0]
@@ -87,7 +87,7 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 3,
-                "$toggle_hover_text": "item.utilitycraft:netherite_plate",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_netherite_plate.summary",
                 "$toggle_control_name": "netherite_plate_recipe",
                 "$recipe_icon": "textures/items/plates/netherite_plate",
                 "offset": [54, 0]
@@ -98,7 +98,7 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 4,
-                "$toggle_hover_text": "item.utilitycraft:steel_plate",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_steel_plate.summary",
                 "$toggle_control_name": "steel_plate_recipe",
                 "$recipe_icon": "textures/items/plates/steel_plate",
                 "offset": [72, 0]
@@ -109,20 +109,20 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 5,
-                "$toggle_hover_text": "item.utilitycraft:energized_iron_plate",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_energized_iron_plate.summary",
                 "$toggle_control_name": "energized_iron_plate_recipe",
                 "$recipe_icon": "textures/items/plates/energized_iron_plate",
                 "offset": [90, 0]
               }
             },
             {
-              "blaze_rod_toggle@uc.electro_press_recipe_toggle": {
+              "lead_ingot_to_lead_plate_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 6,
-                "$toggle_hover_text": "item.blaze_rod.name",
-                "$toggle_control_name": "blaze_rod_recipe",
-                "$recipe_icon": "textures/items/blaze_rod",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_lead_ingot_to_lead_plate.summary",
+                "$toggle_control_name": "lead_ingot_to_lead_plate_recipe",
+                "$recipe_icon": "textures/items/lead_plate",
                 "offset": [108, 0]
               }
             }
@@ -135,82 +135,79 @@
           "size": [126, 18],
           "controls": [
             {
-              "diamond_toggle@uc.electro_press_recipe_toggle": {
+              "uranium_ingot_to_uranium_pellet_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 7,
-                "$toggle_hover_text": "item.diamond.name",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_uranium_ingot_to_uranium_pellet.summary",
+                "$toggle_control_name": "uranium_ingot_to_uranium_pellet_recipe",
+                "$recipe_icon": "textures/items/uranium_pellet",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "blaze_rod_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 8,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_blaze_rod.summary",
+                "$toggle_control_name": "blaze_rod_recipe",
+                "$recipe_icon": "textures/items/blaze_rod",
+                "offset": [18, 0]
+              }
+            },
+            {
+              "diamond_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 9,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_diamond.summary",
                 "$toggle_control_name": "diamond_recipe",
                 "$recipe_icon": "textures/items/diamond",
-                "offset": [0, 0]
+                "offset": [36, 0]
               }
             },
             {
               "emerald_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 8,
-                "$toggle_hover_text": "item.emerald.name",
+                "$toggle_index": 10,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_emerald.summary",
                 "$toggle_control_name": "emerald_recipe",
                 "$recipe_icon": "textures/items/emerald",
-                "offset": [18, 0]
+                "offset": [54, 0]
               }
             },
             {
               "nether_star_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 9,
-                "$toggle_hover_text": "item.netherStar.name",
+                "$toggle_index": 11,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_nether_star.summary",
                 "$toggle_control_name": "nether_star_recipe",
                 "$recipe_icon": "textures/items/nether_star",
-                "offset": [36, 0]
+                "offset": [72, 0]
               }
             },
             {
               "shulker_shell_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 10,
-                "$toggle_hover_text": "item.shulker_shell.name",
+                "$toggle_index": 12,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_shulker_shell.summary",
                 "$toggle_control_name": "shulker_shell_recipe",
                 "$recipe_icon": "textures/items/shulker_shell",
-                "offset": [54, 0]
+                "offset": [90, 0]
               }
             },
             {
               "totem_of_undying_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 11,
-                "$toggle_hover_text": "item.totem.name",
+                "$toggle_index": 13,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_totem_of_undying.summary",
                 "$toggle_control_name": "totem_of_undying_recipe",
                 "$recipe_icon": "textures/items/totem",
-                "offset": [72, 0]
-              }
-            },
-            {
-              "wither_skeleton_skull_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 12,
-                "$toggle_hover_text": "item.skull.wither.name",
-                "$toggle_control_name": "wither_skeleton_skull_recipe",
-                "$recipe_icon": "textures/static/images/wither_skull",
-                "offset": [90, 0],
-                "$toggle_icon_uv_size": [64, 64]
-              }
-            },
-            {
-              "copper_ore_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 13,
-                "$toggle_hover_text": "tile.copper_ore.name",
-                "$toggle_control_name": "copper_ore_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_copper_ore",
-                "$recipe_icon": "textures/blocks/copper_ore",
                 "offset": [108, 0]
               }
             }
@@ -223,93 +220,92 @@
           "size": [126, 18],
           "controls": [
             {
-              "gold_ore_toggle@uc.electro_press_recipe_toggle": {
+              "wither_skeleton_skull_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 14,
-                "$toggle_hover_text": "tile.gold_ore.name",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_wither_skeleton_skull.summary",
+                "$toggle_control_name": "wither_skeleton_skull_recipe",
+                "$recipe_icon": "textures/static/images/wither_skull",
+                "offset": [0, 0],
+                "$toggle_icon_uv_size": [64, 64]
+              }
+            },
+            {
+              "copper_ore_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 15,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_copper_ore.summary",
+                "$toggle_control_name": "copper_ore_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_copper_ore",
+                "$recipe_icon": "textures/blocks/copper_ore",
+                "offset": [18, 0]
+              }
+            },
+            {
+              "gold_ore_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 16,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_gold_ore.summary",
                 "$toggle_control_name": "gold_ore_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_gold_ore",
                 "$recipe_icon": "textures/blocks/gold_ore",
-                "offset": [0, 0]
+                "offset": [36, 0]
               }
             },
             {
               "deepslate_gold_ore_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 15,
-                "$toggle_hover_text": "tile.deepslate_gold_ore.name",
+                "$toggle_index": 17,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_deepslate_gold_ore.summary",
                 "$toggle_control_name": "deepslate_gold_ore_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_deepslate_gold_ore",
                 "$recipe_icon": "textures/blocks/deepslate/deepslate_gold_ore",
-                "offset": [18, 0]
+                "offset": [54, 0]
               }
             },
             {
               "iron_ore_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 16,
-                "$toggle_hover_text": "tile.iron_ore.name",
+                "$toggle_index": 18,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_iron_ore.summary",
                 "$toggle_control_name": "iron_ore_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_iron_ore",
                 "$recipe_icon": "textures/blocks/iron_ore",
-                "offset": [36, 0]
+                "offset": [72, 0]
               }
             },
             {
               "deepslate_iron_ore_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 17,
-                "$toggle_hover_text": "tile.deepslate_iron_ore.name",
+                "$toggle_index": 19,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_deepslate_iron_ore.summary",
                 "$toggle_control_name": "deepslate_iron_ore_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_deepslate_iron_ore",
                 "$recipe_icon": "textures/blocks/deepslate/deepslate_iron_ore",
-                "offset": [54, 0]
+                "offset": [90, 0]
               }
             },
             {
               "coal_ore_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 18,
-                "$toggle_hover_text": "tile.coal_ore.name",
+                "$toggle_index": 20,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_coal_ore.summary",
                 "$toggle_control_name": "coal_ore_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_coal_ore",
                 "$recipe_icon": "textures/blocks/coal_ore",
-                "offset": [72, 0]
-              }
-            },
-            {
-              "deepslate_coal_ore_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 19,
-                "$toggle_hover_text": "tile.deepslate_coal_ore.name",
-                "$toggle_control_name": "deepslate_coal_ore_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_deepslate_coal_ore",
-                "$recipe_icon": "textures/blocks/deepslate/deepslate_coal_ore",
-                "offset": [90, 0]
-              }
-            },
-            {
-              "quartz_ore_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 20,
-                "$toggle_hover_text": "tile.quartz_ore.name",
-                "$toggle_control_name": "quartz_ore_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_quartz_ore",
-                "$recipe_icon": "textures/blocks/quartz_ore",
                 "offset": [108, 0]
               }
             }
@@ -322,93 +318,93 @@
           "size": [126, 18],
           "controls": [
             {
-              "nether_gold_ore_toggle@uc.electro_press_recipe_toggle": {
+              "deepslate_coal_ore_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 21,
-                "$toggle_hover_text": "tile.nether_gold_ore.name",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_deepslate_coal_ore.summary",
+                "$toggle_control_name": "deepslate_coal_ore_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_deepslate_coal_ore",
+                "$recipe_icon": "textures/blocks/deepslate/deepslate_coal_ore",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "quartz_ore_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 22,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_quartz_ore.summary",
+                "$toggle_control_name": "quartz_ore_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_quartz_ore",
+                "$recipe_icon": "textures/blocks/quartz_ore",
+                "offset": [18, 0]
+              }
+            },
+            {
+              "nether_gold_ore_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 23,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_nether_gold_ore.summary",
                 "$toggle_control_name": "nether_gold_ore_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_nether_gold_ore",
                 "$recipe_icon": "textures/blocks/nether_gold_ore",
-                "offset": [0, 0]
+                "offset": [36, 0]
               }
             },
             {
               "ancient_debris_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 22,
-                "$toggle_hover_text": "tile.ancient_debris.name",
+                "$toggle_index": 24,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_ancient_debris.summary",
                 "$toggle_control_name": "ancient_debris_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_ancient_debris",
                 "$recipe_icon": "textures/blocks/ancient_debris_side",
-                "offset": [18, 0]
-              }
-            },
-            {
-              "bone_block_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 23,
-                "$toggle_hover_text": "tile.bone_block.name",
-                "$toggle_control_name": "bone_block_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_bone_block",
-                "$recipe_icon": "textures/blocks/bone_block_top",
-                "offset": [36, 0]
-              }
-            },
-            {
-              "dried_kelp_block_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 24,
-                "$toggle_hover_text": "tile.dried_kelp_block.name",
-                "$toggle_control_name": "dried_kelp_block_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_dried_kelp_block",
-                "$recipe_icon": "textures/blocks/dried_kelp_top",
                 "offset": [54, 0]
               }
             },
             {
-              "hay_block_toggle@uc.electro_press_recipe_toggle": {
+              "lead_chunk_to_lead_ore_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 25,
-                "$toggle_hover_text": "tile.hay_block.name",
-                "$toggle_control_name": "hay_block_recipe",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_lead_chunk_to_lead_ore.summary",
+                "$toggle_control_name": "lead_chunk_to_lead_ore_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_hay_block",
-                "$recipe_icon": "textures/blocks/hay_block_side",
+                "$slot_native_item": "uc.recipe_block_lead_ore",
+                "$recipe_icon": "textures/blocks/ores/lead_ore",
                 "offset": [72, 0]
               }
             },
             {
-              "wool_toggle@uc.electro_press_recipe_toggle": {
+              "deepslate_lead_chunk_to_deepslate_lead_ore_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 26,
-                "$toggle_hover_text": "tile.wool.name",
-                "$toggle_control_name": "wool_recipe",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_deepslate_lead_chunk_to_deepslate_lead_ore.summary",
+                "$toggle_control_name": "deepslate_lead_chunk_to_deepslate_lead_ore_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_white_wool",
-                "$recipe_icon": "textures/blocks/wool_colored_white",
+                "$slot_native_item": "uc.recipe_block_deepslate_lead_ore",
+                "$recipe_icon": "textures/blocks/ores/deepslate_lead_ore",
                 "offset": [90, 0]
               }
             },
             {
-              "clay_toggle@uc.electro_press_recipe_toggle": {
+              "deepslate_uranium_chunk_to_deepslate_uranium_ore_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 27,
-                "$toggle_hover_text": "tile.clay.name",
-                "$toggle_control_name": "clay_recipe",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_deepslate_uranium_chunk_to_deepslate_uranium_ore.summary",
+                "$toggle_control_name": "deepslate_uranium_chunk_to_deepslate_uranium_ore_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_clay",
-                "$recipe_icon": "textures/blocks/clay",
+                "$slot_native_item": "uc.recipe_block_deepslate_uranium_ore",
+                "$recipe_icon": "textures/blocks/ores/deepslate_uranium_ore",
                 "offset": [108, 0]
               }
             }
@@ -421,93 +417,93 @@
           "size": [126, 18],
           "controls": [
             {
-              "brick_block_toggle@uc.electro_press_recipe_toggle": {
+              "bone_block_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 28,
-                "$toggle_hover_text": "tile.brick_block.name",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_bone_block.summary",
+                "$toggle_control_name": "bone_block_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_bone_block",
+                "$recipe_icon": "textures/blocks/bone_block_top",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "dried_kelp_block_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 29,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_dried_kelp_block.summary",
+                "$toggle_control_name": "dried_kelp_block_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_dried_kelp_block",
+                "$recipe_icon": "textures/blocks/dried_kelp_top",
+                "offset": [18, 0]
+              }
+            },
+            {
+              "hay_block_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 30,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_hay_block.summary",
+                "$toggle_control_name": "hay_block_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_hay_block",
+                "$recipe_icon": "textures/blocks/hay_block_side",
+                "offset": [36, 0]
+              }
+            },
+            {
+              "wool_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 31,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_wool.summary",
+                "$toggle_control_name": "wool_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_white_wool",
+                "$recipe_icon": "textures/blocks/wool_colored_white",
+                "offset": [54, 0]
+              }
+            },
+            {
+              "clay_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 32,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_clay.summary",
+                "$toggle_control_name": "clay_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_clay",
+                "$recipe_icon": "textures/blocks/clay",
+                "offset": [72, 0]
+              }
+            },
+            {
+              "brick_block_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 33,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_brick_block.summary",
                 "$toggle_control_name": "brick_block_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_brick_block",
                 "$recipe_icon": "textures/blocks/brick",
-                "offset": [0, 0]
+                "offset": [90, 0]
               }
             },
             {
               "nether_brick_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 29,
-                "$toggle_hover_text": "tile.nether_brick.name",
+                "$toggle_index": 34,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_nether_brick.summary",
                 "$toggle_control_name": "nether_brick_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_nether_brick",
                 "$recipe_icon": "textures/blocks/nether_brick",
-                "offset": [18, 0]
-              }
-            },
-            {
-              "glowstone_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 30,
-                "$toggle_hover_text": "tile.glowstone.name",
-                "$toggle_control_name": "glowstone_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_glowstone",
-                "$recipe_icon": "textures/blocks/glowstone",
-                "offset": [36, 0]
-              }
-            },
-            {
-              "sulfur_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 31,
-                "$toggle_hover_text": "tile.sulfur.name",
-                "$toggle_control_name": "sulfur_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_sulfur",
-                "$recipe_icon": "textures/blocks/sulfur",
-                "offset": [54, 0]
-              }
-            },
-            {
-              "quartz_block_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 32,
-                "$toggle_hover_text": "tile.quartz_block.name",
-                "$toggle_control_name": "quartz_block_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_quartz_block",
-                "$recipe_icon": "textures/blocks/quartz_block_side",
-                "offset": [72, 0]
-              }
-            },
-            {
-              "amethyst_block_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 33,
-                "$toggle_hover_text": "tile.amethyst_block.name",
-                "$toggle_control_name": "amethyst_block_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_amethyst_block",
-                "$recipe_icon": "textures/blocks/amethyst_block",
-                "offset": [90, 0]
-              }
-            },
-            {
-              "snow_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 34,
-                "$toggle_hover_text": "tile.snow.name",
-                "$toggle_control_name": "snow_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_snow",
-                "$recipe_icon": "textures/blocks/snow",
                 "offset": [108, 0]
               }
             }
@@ -520,91 +516,93 @@
           "size": [126, 18],
           "controls": [
             {
-              "packed_ice_toggle@uc.electro_press_recipe_toggle": {
+              "glowstone_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 35,
-                "$toggle_hover_text": "tile.packed_ice.name",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_glowstone.summary",
+                "$toggle_control_name": "glowstone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_glowstone",
+                "$recipe_icon": "textures/blocks/glowstone",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "sulfur_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 36,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_sulfur.summary",
+                "$toggle_control_name": "sulfur_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_sulfur",
+                "$recipe_icon": "textures/blocks/sulfur",
+                "offset": [18, 0]
+              }
+            },
+            {
+              "quartz_block_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 37,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_quartz_block.summary",
+                "$toggle_control_name": "quartz_block_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_quartz_block",
+                "$recipe_icon": "textures/blocks/quartz_block_side",
+                "offset": [36, 0]
+              }
+            },
+            {
+              "amethyst_block_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 38,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_amethyst_block.summary",
+                "$toggle_control_name": "amethyst_block_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_amethyst_block",
+                "$recipe_icon": "textures/blocks/amethyst_block",
+                "offset": [54, 0]
+              }
+            },
+            {
+              "snow_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 39,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_snow.summary",
+                "$toggle_control_name": "snow_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_snow",
+                "$recipe_icon": "textures/blocks/snow",
+                "offset": [72, 0]
+              }
+            },
+            {
+              "packed_ice_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 40,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_packed_ice.summary",
                 "$toggle_control_name": "packed_ice_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_packed_ice",
                 "$recipe_icon": "textures/blocks/ice_packed",
-                "offset": [0, 0]
+                "offset": [90, 0]
               }
             },
             {
               "blue_ice_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 36,
-                "$toggle_hover_text": "tile.blue_ice.name",
+                "$toggle_index": 41,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_blue_ice.summary",
                 "$toggle_control_name": "blue_ice_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_blue_ice",
                 "$recipe_icon": "textures/blocks/blue_ice",
-                "offset": [18, 0]
-              }
-            },
-            {
-              "slime_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 37,
-                "$toggle_hover_text": "tile.slime.name",
-                "$toggle_control_name": "slime_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_slime",
-                "$recipe_icon": "textures/blocks/slime",
-                "offset": [36, 0]
-              }
-            },
-            {
-              "magma_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 38,
-                "$toggle_hover_text": "tile.magma.name",
-                "$toggle_control_name": "magma_recipe",
-                "$recipe_icon": "textures/static/images/magma",
-                "offset": [54, 0]
-              }
-            },
-            {
-              "cobblestone_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 39,
-                "$toggle_hover_text": "tile.cobblestone.name",
-                "$toggle_control_name": "cobblestone_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_cobblestone",
-                "$recipe_icon": "textures/blocks/cobblestone",
-                "offset": [72, 0]
-              }
-            },
-            {
-              "compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 40,
-                "$toggle_hover_text": "tile.utilitycraft:compressed_cobblestone.name",
-                "$toggle_control_name": "compressed_cobblestone_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_compressed_cobblestone",
-                "$recipe_icon": "textures/blocks/compressed/cobblestone",
-                "offset": [90, 0]
-              }
-            },
-            {
-              "double_compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 41,
-                "$toggle_hover_text": "tile.utilitycraft:double_compressed_cobblestone.name",
-                "$toggle_control_name": "double_compressed_cobblestone_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_double_compressed_cobblestone",
-                "$recipe_icon": "textures/blocks/compressed/cobblestone_2",
                 "offset": [108, 0]
               }
             }
@@ -617,93 +615,91 @@
           "size": [126, 18],
           "controls": [
             {
-              "triple_compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
+              "slime_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 42,
-                "$toggle_hover_text": "tile.utilitycraft:triple_compressed_cobblestone.name",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_slime.summary",
+                "$toggle_control_name": "slime_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_slime",
+                "$recipe_icon": "textures/blocks/slime",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "magma_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 43,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_magma.summary",
+                "$toggle_control_name": "magma_recipe",
+                "$recipe_icon": "textures/static/images/magma",
+                "offset": [18, 0]
+              }
+            },
+            {
+              "cobblestone_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 44,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_cobblestone.summary",
+                "$toggle_control_name": "cobblestone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_cobblestone",
+                "$recipe_icon": "textures/blocks/cobblestone",
+                "offset": [36, 0]
+              }
+            },
+            {
+              "compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 45,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_compressed_cobblestone.summary",
+                "$toggle_control_name": "compressed_cobblestone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_cobblestone",
+                "$recipe_icon": "textures/blocks/compressed/cobblestone",
+                "offset": [54, 0]
+              }
+            },
+            {
+              "double_compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 46,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_double_compressed_cobblestone.summary",
+                "$toggle_control_name": "double_compressed_cobblestone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_double_compressed_cobblestone",
+                "$recipe_icon": "textures/blocks/compressed/cobblestone_2",
+                "offset": [72, 0]
+              }
+            },
+            {
+              "triple_compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 47,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_triple_compressed_cobblestone.summary",
                 "$toggle_control_name": "triple_compressed_cobblestone_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_block_triple_compressed_cobblestone",
                 "$recipe_icon": "textures/blocks/compressed/cobblestone_3",
-                "offset": [0, 0]
+                "offset": [90, 0]
               }
             },
             {
               "quadruple_compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 43,
-                "$toggle_hover_text": "tile.utilitycraft:quadruple_compressed_cobblestone.name",
+                "$toggle_index": 48,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_quadruple_compressed_cobblestone.summary",
                 "$toggle_control_name": "quadruple_compressed_cobblestone_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_block_quadruple_compressed_cobblestone",
                 "$recipe_icon": "textures/blocks/compressed/cobblestone_4",
-                "offset": [18, 0]
-              }
-            },
-            {
-              "quintuple_compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 44,
-                "$toggle_hover_text": "tile.utilitycraft:quintuple_compressed_cobblestone.name",
-                "$toggle_control_name": "quintuple_compressed_cobblestone_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_quintuple_compressed_cobblestone",
-                "$recipe_icon": "textures/blocks/compressed/cobblestone_5",
-                "offset": [36, 0]
-              }
-            },
-            {
-              "sextuple_compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 45,
-                "$toggle_hover_text": "tile.utilitycraft:sextuple_compressed_cobblestone.name",
-                "$toggle_control_name": "sextuple_compressed_cobblestone_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_sextuple_compressed_cobblestone",
-                "$recipe_icon": "textures/blocks/compressed/cobblestone_6",
-                "offset": [54, 0]
-              }
-            },
-            {
-              "septuple_compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 46,
-                "$toggle_hover_text": "tile.utilitycraft:septuple_compressed_cobblestone.name",
-                "$toggle_control_name": "septuple_compressed_cobblestone_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_septuple_compressed_cobblestone",
-                "$recipe_icon": "textures/blocks/compressed/cobblestone_7",
-                "offset": [72, 0]
-              }
-            },
-            {
-              "octuple_compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 47,
-                "$toggle_hover_text": "tile.utilitycraft:octuple_compressed_cobblestone.name",
-                "$toggle_control_name": "octuple_compressed_cobblestone_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_octuple_compressed_cobblestone",
-                "$recipe_icon": "textures/blocks/compressed/cobblestone_8",
-                "offset": [90, 0]
-              }
-            },
-            {
-              "nonuple_compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 48,
-                "$toggle_hover_text": "tile.utilitycraft:nonuple_compressed_cobblestone.name",
-                "$toggle_control_name": "nonuple_compressed_cobblestone_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_nonuple_compressed_cobblestone",
-                "$recipe_icon": "textures/blocks/compressed/cobblestone_9",
                 "offset": [108, 0]
               }
             }
@@ -716,93 +712,93 @@
           "size": [126, 18],
           "controls": [
             {
-              "deepslate_toggle@uc.electro_press_recipe_toggle": {
+              "quintuple_compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 49,
-                "$toggle_hover_text": "tile.deepslate.name",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_quintuple_compressed_cobblestone.summary",
+                "$toggle_control_name": "quintuple_compressed_cobblestone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_quintuple_compressed_cobblestone",
+                "$recipe_icon": "textures/blocks/compressed/cobblestone_5",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "sextuple_compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 50,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_sextuple_compressed_cobblestone.summary",
+                "$toggle_control_name": "sextuple_compressed_cobblestone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_sextuple_compressed_cobblestone",
+                "$recipe_icon": "textures/blocks/compressed/cobblestone_6",
+                "offset": [18, 0]
+              }
+            },
+            {
+              "septuple_compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 51,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_septuple_compressed_cobblestone.summary",
+                "$toggle_control_name": "septuple_compressed_cobblestone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_septuple_compressed_cobblestone",
+                "$recipe_icon": "textures/blocks/compressed/cobblestone_7",
+                "offset": [36, 0]
+              }
+            },
+            {
+              "octuple_compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 52,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_octuple_compressed_cobblestone.summary",
+                "$toggle_control_name": "octuple_compressed_cobblestone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_octuple_compressed_cobblestone",
+                "$recipe_icon": "textures/blocks/compressed/cobblestone_8",
+                "offset": [54, 0]
+              }
+            },
+            {
+              "nonuple_compressed_cobblestone_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 53,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_nonuple_compressed_cobblestone.summary",
+                "$toggle_control_name": "nonuple_compressed_cobblestone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_nonuple_compressed_cobblestone",
+                "$recipe_icon": "textures/blocks/compressed/cobblestone_9",
+                "offset": [72, 0]
+              }
+            },
+            {
+              "deepslate_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 54,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_deepslate.summary",
                 "$toggle_control_name": "deepslate_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_deepslate",
                 "$recipe_icon": "textures/blocks/deepslate/deepslate",
-                "offset": [0, 0]
+                "offset": [90, 0]
               }
             },
             {
               "compressed_deepslate_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 50,
-                "$toggle_hover_text": "tile.utilitycraft:compressed_deepslate.name",
+                "$toggle_index": 55,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_compressed_deepslate.summary",
                 "$toggle_control_name": "compressed_deepslate_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_block_compressed_deepslate",
                 "$recipe_icon": "textures/blocks/compressed/deepslate",
-                "offset": [18, 0]
-              }
-            },
-            {
-              "compressed_deepslate_2_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 51,
-                "$toggle_hover_text": "tile.utilitycraft:compressed_deepslate_2.name",
-                "$toggle_control_name": "compressed_deepslate_2_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_compressed_deepslate_2",
-                "$recipe_icon": "textures/blocks/compressed/deepslate_2",
-                "offset": [36, 0]
-              }
-            },
-            {
-              "compressed_deepslate_3_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 52,
-                "$toggle_hover_text": "tile.utilitycraft:compressed_deepslate_3.name",
-                "$toggle_control_name": "compressed_deepslate_3_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_compressed_deepslate_3",
-                "$recipe_icon": "textures/blocks/compressed/deepslate_3",
-                "offset": [54, 0]
-              }
-            },
-            {
-              "compressed_deepslate_4_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 53,
-                "$toggle_hover_text": "tile.utilitycraft:compressed_deepslate_4.name",
-                "$toggle_control_name": "compressed_deepslate_4_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_compressed_deepslate_4",
-                "$recipe_icon": "textures/blocks/compressed/deepslate_4",
-                "offset": [72, 0]
-              }
-            },
-            {
-              "gravel_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 54,
-                "$toggle_hover_text": "tile.gravel.name",
-                "$toggle_control_name": "gravel_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_gravel",
-                "$recipe_icon": "textures/blocks/gravel",
-                "offset": [90, 0]
-              }
-            },
-            {
-              "compressed_gravel_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 55,
-                "$toggle_hover_text": "tile.utilitycraft:compressed_gravel.name",
-                "$toggle_control_name": "compressed_gravel_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_compressed_gravel",
-                "$recipe_icon": "textures/blocks/compressed/gravel",
                 "offset": [108, 0]
               }
             }
@@ -815,93 +811,93 @@
           "size": [126, 18],
           "controls": [
             {
-              "dirt_toggle@uc.electro_press_recipe_toggle": {
+              "compressed_deepslate_2_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 56,
-                "$toggle_hover_text": "tile.dirt.name",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_compressed_deepslate_2.summary",
+                "$toggle_control_name": "compressed_deepslate_2_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_deepslate_2",
+                "$recipe_icon": "textures/blocks/compressed/deepslate_2",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "compressed_deepslate_3_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 57,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_compressed_deepslate_3.summary",
+                "$toggle_control_name": "compressed_deepslate_3_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_deepslate_3",
+                "$recipe_icon": "textures/blocks/compressed/deepslate_3",
+                "offset": [18, 0]
+              }
+            },
+            {
+              "compressed_deepslate_4_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 58,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_compressed_deepslate_4.summary",
+                "$toggle_control_name": "compressed_deepslate_4_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_deepslate_4",
+                "$recipe_icon": "textures/blocks/compressed/deepslate_4",
+                "offset": [36, 0]
+              }
+            },
+            {
+              "gravel_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 59,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_gravel.summary",
+                "$toggle_control_name": "gravel_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_gravel",
+                "$recipe_icon": "textures/blocks/gravel",
+                "offset": [54, 0]
+              }
+            },
+            {
+              "compressed_gravel_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 60,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_compressed_gravel.summary",
+                "$toggle_control_name": "compressed_gravel_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_gravel",
+                "$recipe_icon": "textures/blocks/compressed/gravel",
+                "offset": [72, 0]
+              }
+            },
+            {
+              "dirt_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 61,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_dirt.summary",
                 "$toggle_control_name": "dirt_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_dirt",
                 "$recipe_icon": "textures/blocks/dirt",
-                "offset": [0, 0]
+                "offset": [90, 0]
               }
             },
             {
               "compressed_dirt_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 57,
-                "$toggle_hover_text": "tile.utilitycraft:compressed_dirt.name",
+                "$toggle_index": 62,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_compressed_dirt.summary",
                 "$toggle_control_name": "compressed_dirt_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_block_compressed_dirt",
                 "$recipe_icon": "textures/blocks/compressed/dirt",
-                "offset": [18, 0]
-              }
-            },
-            {
-              "mud_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 58,
-                "$toggle_hover_text": "tile.mud.name",
-                "$toggle_control_name": "mud_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_mud",
-                "$recipe_icon": "textures/blocks/mud",
-                "offset": [36, 0]
-              }
-            },
-            {
-              "sand_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 59,
-                "$toggle_hover_text": "tile.sand.name",
-                "$toggle_control_name": "sand_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_sand",
-                "$recipe_icon": "textures/blocks/sand",
-                "offset": [54, 0]
-              }
-            },
-            {
-              "compressed_sand_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 60,
-                "$toggle_hover_text": "tile.utilitycraft:compressed_sand.name",
-                "$toggle_control_name": "compressed_sand_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_compressed_sand",
-                "$recipe_icon": "textures/blocks/compressed/sand",
-                "offset": [72, 0]
-              }
-            },
-            {
-              "red_sand_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 61,
-                "$toggle_hover_text": "tile.sand.red.name",
-                "$toggle_control_name": "red_sand_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_red_sand",
-                "$recipe_icon": "textures/blocks/red_sand",
-                "offset": [90, 0]
-              }
-            },
-            {
-              "compressed_netherrack_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 62,
-                "$toggle_hover_text": "tile.utilitycraft:compressed_netherrack.name",
-                "$toggle_control_name": "compressed_netherrack_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_compressed_netherrack",
-                "$recipe_icon": "textures/blocks/compressed/netherrack",
                 "offset": [108, 0]
               }
             }
@@ -914,93 +910,93 @@
           "size": [126, 18],
           "controls": [
             {
-              "nether_wart_block_toggle@uc.electro_press_recipe_toggle": {
+              "mud_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 63,
-                "$toggle_hover_text": "tile.nether_wart_block.name",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_mud.summary",
+                "$toggle_control_name": "mud_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_mud",
+                "$recipe_icon": "textures/blocks/mud",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "sand_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 64,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_sand.summary",
+                "$toggle_control_name": "sand_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_sand",
+                "$recipe_icon": "textures/blocks/sand",
+                "offset": [18, 0]
+              }
+            },
+            {
+              "compressed_sand_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 65,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_compressed_sand.summary",
+                "$toggle_control_name": "compressed_sand_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_sand",
+                "$recipe_icon": "textures/blocks/compressed/sand",
+                "offset": [36, 0]
+              }
+            },
+            {
+              "red_sand_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 66,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_red_sand.summary",
+                "$toggle_control_name": "red_sand_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_red_sand",
+                "$recipe_icon": "textures/blocks/red_sand",
+                "offset": [54, 0]
+              }
+            },
+            {
+              "compressed_netherrack_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 67,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_compressed_netherrack.summary",
+                "$toggle_control_name": "compressed_netherrack_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_netherrack",
+                "$recipe_icon": "textures/blocks/compressed/netherrack",
+                "offset": [72, 0]
+              }
+            },
+            {
+              "nether_wart_block_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 68,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_nether_wart_block.summary",
                 "$toggle_control_name": "nether_wart_block_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_nether_wart_block",
                 "$recipe_icon": "textures/blocks/nether_wart_block",
-                "offset": [0, 0]
+                "offset": [90, 0]
               }
             },
             {
               "basalt_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 64,
-                "$toggle_hover_text": "tile.basalt.name",
+                "$toggle_index": 69,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_basalt.summary",
                 "$toggle_control_name": "basalt_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_basalt",
                 "$recipe_icon": "textures/blocks/basalt_side",
-                "offset": [18, 0]
-              }
-            },
-            {
-              "blackstone_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 65,
-                "$toggle_hover_text": "tile.blackstone.name",
-                "$toggle_control_name": "blackstone_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_blackstone",
-                "$recipe_icon": "textures/blocks/blackstone",
-                "offset": [36, 0]
-              }
-            },
-            {
-              "gilded_blackstone_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 66,
-                "$toggle_hover_text": "tile.gilded_blackstone.name",
-                "$toggle_control_name": "gilded_blackstone_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_gilded_blackstone",
-                "$recipe_icon": "textures/blocks/gilded_blackstone",
-                "offset": [54, 0]
-              }
-            },
-            {
-              "andesite_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 67,
-                "$toggle_hover_text": "tile.stone.andesite.name",
-                "$toggle_control_name": "andesite_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_andesite",
-                "$recipe_icon": "textures/blocks/stone_andesite",
-                "offset": [72, 0]
-              }
-            },
-            {
-              "diorite_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 68,
-                "$toggle_hover_text": "tile.stone.diorite.name",
-                "$toggle_control_name": "diorite_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_diorite",
-                "$recipe_icon": "textures/blocks/stone_diorite",
-                "offset": [90, 0]
-              }
-            },
-            {
-              "granite_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 69,
-                "$toggle_hover_text": "tile.stone.granite.name",
-                "$toggle_control_name": "granite_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_granite",
-                "$recipe_icon": "textures/blocks/stone_granite",
                 "offset": [108, 0]
               }
             }
@@ -1013,93 +1009,93 @@
           "size": [126, 18],
           "controls": [
             {
-              "calcite_toggle@uc.electro_press_recipe_toggle": {
+              "blackstone_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 70,
-                "$toggle_hover_text": "tile.calcite.name",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_blackstone.summary",
+                "$toggle_control_name": "blackstone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_blackstone",
+                "$recipe_icon": "textures/blocks/blackstone",
+                "offset": [0, 0]
+              }
+            },
+            {
+              "gilded_blackstone_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 71,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_gilded_blackstone.summary",
+                "$toggle_control_name": "gilded_blackstone_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_gilded_blackstone",
+                "$recipe_icon": "textures/blocks/gilded_blackstone",
+                "offset": [18, 0]
+              }
+            },
+            {
+              "andesite_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 72,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_andesite.summary",
+                "$toggle_control_name": "andesite_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_andesite",
+                "$recipe_icon": "textures/blocks/stone_andesite",
+                "offset": [36, 0]
+              }
+            },
+            {
+              "diorite_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 73,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_diorite.summary",
+                "$toggle_control_name": "diorite_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_diorite",
+                "$recipe_icon": "textures/blocks/stone_diorite",
+                "offset": [54, 0]
+              }
+            },
+            {
+              "granite_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 74,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_granite.summary",
+                "$toggle_control_name": "granite_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_granite",
+                "$recipe_icon": "textures/blocks/stone_granite",
+                "offset": [72, 0]
+              }
+            },
+            {
+              "calcite_toggle@uc.electro_press_recipe_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_index": 75,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_calcite.summary",
                 "$toggle_control_name": "calcite_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_calcite",
                 "$recipe_icon": "textures/blocks/calcite",
-                "offset": [0, 0]
+                "offset": [90, 0]
               }
             },
             {
               "tuff_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "$toggle_index": 71,
-                "$toggle_hover_text": "tile.tuff.name",
+                "$toggle_index": 76,
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_tuff.summary",
                 "$toggle_control_name": "tuff_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
                 "$slot_native_item": "uc.recipe_vanilla_block_tuff",
                 "$recipe_icon": "textures/blocks/tuff",
-                "offset": [18, 0]
-              }
-            },
-            {
-              "dripstone_block_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 72,
-                "$toggle_hover_text": "tile.dripstone_block.name",
-                "$toggle_control_name": "dripstone_block_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_vanilla_block_dripstone_block",
-                "$recipe_icon": "textures/blocks/dripstone_block",
-                "offset": [36, 0]
-              }
-            },
-            {
-              "compressed_coal_block_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 73,
-                "$toggle_hover_text": "tile.utilitycraft:compressed_coal_block.name",
-                "$toggle_control_name": "compressed_coal_block_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_compressed_coal_block",
-                "$recipe_icon": "textures/blocks/compressed/coal",
-                "offset": [54, 0]
-              }
-            },
-            {
-              "compressed_iron_block_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 74,
-                "$toggle_hover_text": "tile.utilitycraft:compressed_iron_block.name",
-                "$toggle_control_name": "compressed_iron_block_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_compressed_iron_block",
-                "$recipe_icon": "textures/blocks/compressed/iron",
-                "offset": [72, 0]
-              }
-            },
-            {
-              "compressed_diamond_block_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 75,
-                "$toggle_hover_text": "tile.utilitycraft:compressed_diamond_block.name",
-                "$toggle_control_name": "compressed_diamond_block_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_compressed_diamond_block",
-                "$recipe_icon": "textures/blocks/compressed/diamond",
-                "offset": [90, 0]
-              }
-            },
-            {
-              "silicon_block_toggle@uc.electro_press_recipe_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_index": 76,
-                "$toggle_hover_text": "tile.utilitycraft:silicon_block.name",
-                "$toggle_control_name": "silicon_block_recipe",
-                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_silicon_block",
-                "$recipe_icon": "textures/blocks/materials/silicon_block",
                 "offset": [108, 0]
               }
             }
@@ -1112,63 +1108,67 @@
           "size": [126, 18],
           "controls": [
             {
-              "deepslate_uranium_chunk_to_deepslate_uranium_ore_toggle@uc.electro_press_recipe_toggle": {
+              "dripstone_block_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 77,
-                "$toggle_hover_text": "",
-                "$toggle_control_name": "deepslate_uranium_chunk_to_deepslate_uranium_ore_recipe",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_dripstone_block.summary",
+                "$toggle_control_name": "dripstone_block_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_deepslate_uranium_ore",
-                "$recipe_icon": "textures/blocks/ores/deepslate_uranium_ore",
+                "$slot_native_item": "uc.recipe_vanilla_block_dripstone_block",
+                "$recipe_icon": "textures/blocks/dripstone_block",
                 "offset": [0, 0]
               }
             },
             {
-              "uranium_ingot_to_uranium_pellet_toggle@uc.electro_press_recipe_toggle": {
+              "compressed_coal_block_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 78,
-                "$toggle_hover_text": "",
-                "$toggle_control_name": "uranium_ingot_to_uranium_pellet_recipe",
-                "$recipe_icon": "textures/items/uranium_pellet",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_compressed_coal_block.summary",
+                "$toggle_control_name": "compressed_coal_block_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_compressed_coal_block",
+                "$recipe_icon": "textures/blocks/compressed/coal",
                 "offset": [18, 0]
               }
             },
             {
-              "lead_chunk_to_lead_ore_toggle@uc.electro_press_recipe_toggle": {
+              "compressed_iron_block_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 79,
-                "$toggle_hover_text": "",
-                "$toggle_control_name": "lead_chunk_to_lead_ore_recipe",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_compressed_iron_block.summary",
+                "$toggle_control_name": "compressed_iron_block_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_lead_ore",
-                "$recipe_icon": "textures/blocks/ores/lead_ore",
+                "$slot_native_item": "uc.recipe_block_compressed_iron_block",
+                "$recipe_icon": "textures/blocks/compressed/iron",
                 "offset": [36, 0]
               }
             },
             {
-              "deepslate_lead_chunk_to_deepslate_lead_ore_toggle@uc.electro_press_recipe_toggle": {
+              "compressed_diamond_block_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 80,
-                "$toggle_hover_text": "",
-                "$toggle_control_name": "deepslate_lead_chunk_to_deepslate_lead_ore_recipe",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_compressed_diamond_block.summary",
+                "$toggle_control_name": "compressed_diamond_block_recipe",
                 "$toggle_icon_control": "uc.recipe_toggle_native_icon",
-                "$slot_native_item": "uc.recipe_block_deepslate_lead_ore",
-                "$recipe_icon": "textures/blocks/ores/deepslate_lead_ore",
+                "$slot_native_item": "uc.recipe_block_compressed_diamond_block",
+                "$recipe_icon": "textures/blocks/compressed/diamond",
                 "offset": [54, 0]
               }
             },
             {
-              "lead_ingot_to_lead_plate_toggle@uc.electro_press_recipe_toggle": {
+              "silicon_block_toggle@uc.electro_press_recipe_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_index": 81,
-                "$toggle_hover_text": "",
-                "$toggle_control_name": "lead_ingot_to_lead_plate_recipe",
-                "$recipe_icon": "textures/items/lead_plate",
+                "$toggle_hover_text": "ui.utilitycraft:recipe.electro_press_silicon_block.summary",
+                "$toggle_control_name": "silicon_block_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_block_silicon_block",
+                "$recipe_icon": "textures/blocks/materials/silicon_block",
                 "offset": [72, 0]
               }
             }
@@ -3294,14 +3294,18 @@
                     "input@uc.electro_press_recipe_input": {
                       "$slot_item_texture": "textures/items/deepslate_uranium_chunk",
                       "$slot_count_text": "4",
-                      "$has_slot_count": true
+                      "$has_slot_count": true,
+                      "$slot_hover_text": "item.utilitycraft:deepslate_uranium_chunk",
+                      "$has_slot_hover": true
                     }
                   },
                   {
                     "output@uc.electro_press_recipe_output": {
                       "$slot_item_control": "uc.recipe_slot_item_with_native",
                       "$slot_native_item": "uc.recipe_block_deepslate_uranium_ore",
-                      "$slot_item_texture": "textures/blocks/ores/deepslate_uranium_ore"
+                      "$slot_item_texture": "textures/blocks/ores/deepslate_uranium_ore",
+                      "$slot_hover_text": "tile.utilitycraft:deepslate_uranium_ore.name",
+                      "$has_slot_hover": true
                     }
                   }
                 ]
@@ -3313,12 +3317,16 @@
                 "controls": [
                   {
                     "input@uc.electro_press_recipe_input": {
-                      "$slot_item_texture": "textures/items/uranium_ingot"
+                      "$slot_item_texture": "textures/items/uranium_ingot",
+                      "$slot_hover_text": "item.utilitycraft:uranium_ingot",
+                      "$has_slot_hover": true
                     }
                   },
                   {
                     "output@uc.electro_press_recipe_output": {
-                      "$slot_item_texture": "textures/items/uranium_pellet"
+                      "$slot_item_texture": "textures/items/uranium_pellet",
+                      "$slot_hover_text": "item.utilitycraft:uranium_pellet",
+                      "$has_slot_hover": true
                     }
                   }
                 ]
@@ -3332,14 +3340,18 @@
                     "input@uc.electro_press_recipe_input": {
                       "$slot_item_texture": "textures/items/lead_chunk",
                       "$slot_count_text": "4",
-                      "$has_slot_count": true
+                      "$has_slot_count": true,
+                      "$slot_hover_text": "item.utilitycraft:lead_chunk",
+                      "$has_slot_hover": true
                     }
                   },
                   {
                     "output@uc.electro_press_recipe_output": {
                       "$slot_item_control": "uc.recipe_slot_item_with_native",
                       "$slot_native_item": "uc.recipe_block_lead_ore",
-                      "$slot_item_texture": "textures/blocks/ores/lead_ore"
+                      "$slot_item_texture": "textures/blocks/ores/lead_ore",
+                      "$slot_hover_text": "tile.utilitycraft:lead_ore.name",
+                      "$has_slot_hover": true
                     }
                   }
                 ]
@@ -3353,14 +3365,18 @@
                     "input@uc.electro_press_recipe_input": {
                       "$slot_item_texture": "textures/items/deepslate_lead_chunk",
                       "$slot_count_text": "4",
-                      "$has_slot_count": true
+                      "$has_slot_count": true,
+                      "$slot_hover_text": "item.utilitycraft:deepslate_lead_chunk",
+                      "$has_slot_hover": true
                     }
                   },
                   {
                     "output@uc.electro_press_recipe_output": {
                       "$slot_item_control": "uc.recipe_slot_item_with_native",
                       "$slot_native_item": "uc.recipe_block_deepslate_lead_ore",
-                      "$slot_item_texture": "textures/blocks/ores/deepslate_lead_ore"
+                      "$slot_item_texture": "textures/blocks/ores/deepslate_lead_ore",
+                      "$slot_hover_text": "tile.utilitycraft:deepslate_lead_ore.name",
+                      "$has_slot_hover": true
                     }
                   }
                 ]
@@ -3372,12 +3388,16 @@
                 "controls": [
                   {
                     "input@uc.electro_press_recipe_input": {
-                      "$slot_item_texture": "textures/items/lead_ingot"
+                      "$slot_item_texture": "textures/items/lead_ingot",
+                      "$slot_hover_text": "item.utilitycraft:lead_ingot",
+                      "$has_slot_hover": true
                     }
                   },
                   {
                     "output@uc.electro_press_recipe_output": {
-                      "$slot_item_texture": "textures/items/lead_plate"
+                      "$slot_item_texture": "textures/items/lead_plate",
+                      "$slot_hover_text": "item.utilitycraft:lead_plate",
+                      "$has_slot_hover": true
                     }
                   }
                 ]
