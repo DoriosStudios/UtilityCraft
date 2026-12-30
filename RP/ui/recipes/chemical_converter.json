@@ -36,8 +36,7 @@
                 "$toggle_hover_text_localize": false,
                 "$toggle_checked_hover_text_localize": false,
                 "$toggle_unchecked": "textures/ui/toggle_button/recipe_base_unchecked",
-                "$toggle_unchecked_hover": "textures/ui/recipe_row_hover",
-                "$toggle_checked_hover": "textures/ui/recipe_row_hover"
+                "$toggle_hover_background": "uc.fluid_row_hover"
               }
             },
             {

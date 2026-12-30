@@ -2836,8 +2836,13 @@
         "texture": "$toggle_icon_state_texture",
         "uv_size": "$toggle_icon_uv_size"
     },
+    "toggle_hover_image": {
+        "type": "image",
+        "texture": "$toggle_hover_texture"
+    },
     "toggle_button": {
         "type": "panel",
+        "$toggle_hover_background|default": "uc.toggle_hover_image",
         "$toggle_layer|default": 0,
         "$toggle_lost_reset|default": true,
         "$toggle_size|default": [
@@ -3008,9 +3013,8 @@
                                 "$toggle_icon_state_texture": "$toggle_icon_unchecked_hover",
                                 "controls": [
                                     {
-                                        "bg_image": {
-                                            "type": "image",
-                                            "texture": "$toggle_unchecked_hover"
+                                        "bg_image@$toggle_hover_background": {
+                                            "$toggle_hover_texture": "$toggle_unchecked_hover"
                                         }
                                     },
                                     {
@@ -3045,9 +3049,8 @@
                                 "$toggle_icon_state_texture": "$toggle_icon_checked_hover",
                                 "controls": [
                                     {
-                                        "bg_image": {
-                                            "type": "image",
-                                            "texture": "$toggle_checked_hover"
+                                        "bg_image@$toggle_hover_background": {
+                                            "$toggle_hover_texture": "$toggle_checked_hover"
                                         }
                                     },
                                     {
@@ -3144,9 +3147,8 @@
                                 "$toggle_icon_state_texture": "$toggle_icon_unchecked_hover",
                                 "controls": [
                                     {
-                                        "bg_image": {
-                                            "type": "image",
-                                            "texture": "$toggle_unchecked_hover"
+                                        "bg_image@$toggle_hover_background": {
+                                            "$toggle_hover_texture": "$toggle_unchecked_hover"
                                         }
                                     },
                                     {
@@ -3167,9 +3169,8 @@
                                 "$toggle_icon_state_texture": "$toggle_icon_checked_hover",
                                 "controls": [
                                     {
-                                        "bg_image": {
-                                            "type": "image",
-                                            "texture": "$toggle_checked_hover"
+                                        "bg_image@$toggle_hover_background": {
+                                            "$toggle_hover_texture": "$toggle_checked_hover"
                                         }
                                     },
                                     {

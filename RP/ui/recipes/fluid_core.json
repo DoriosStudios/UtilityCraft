@@ -1,5 +1,263 @@
 {
   "namespace": "uc",
+  "fluid_pair_hover": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "controls": [
+      {
+        "left_middle@uc.toggle_hover_image": {
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "size": [
+            1,
+            18
+          ],
+          "uv": [
+            0,
+            0
+          ],
+          "uv_size": [
+            1,
+            18
+          ],
+          "bilinear": false,
+          "keep_ratio": false
+        }
+      },
+      {
+        "center@uc.toggle_hover_image": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "size": [
+            "100% - 2px",
+            18
+          ],
+          "uv": [
+            1,
+            0
+          ],
+          "uv_size": [
+            16,
+            18
+          ],
+          "bilinear": false,
+          "keep_ratio": false
+        }
+      },
+      {
+        "right_middle@uc.toggle_hover_image": {
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "size": [
+            1,
+            18
+          ],
+          "uv": [
+            17,
+            0
+          ],
+          "uv_size": [
+            1,
+            18
+          ],
+          "bilinear": false,
+          "keep_ratio": false
+        }
+      }
+    ]
+  },
+  "fluid_row_hover": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "controls": [
+      {
+        "top_left@uc.toggle_hover_image": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "size": [
+            2,
+            2
+          ],
+          "uv": [
+            0,
+            0
+          ],
+          "uv_size": [
+            2,
+            2
+          ],
+          "bilinear": false,
+          "keep_ratio": false
+        }
+      },
+      {
+        "top_middle@uc.toggle_hover_image": {
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "size": [
+            "100% - 4px",
+            2
+          ],
+          "uv": [
+            2,
+            0
+          ],
+          "uv_size": [
+            14,
+            2
+          ],
+          "bilinear": false,
+          "keep_ratio": false
+        }
+      },
+      {
+        "top_right@uc.toggle_hover_image": {
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "size": [
+            2,
+            2
+          ],
+          "uv": [
+            16,
+            0
+          ],
+          "uv_size": [
+            2,
+            2
+          ],
+          "bilinear": false,
+          "keep_ratio": false
+        }
+      },
+      {
+        "left_middle@uc.toggle_hover_image": {
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "size": [
+            2,
+            "100% - 4px"
+          ],
+          "uv": [
+            0,
+            2
+          ],
+          "uv_size": [
+            2,
+            14
+          ],
+          "bilinear": false,
+          "keep_ratio": false
+        }
+      },
+      {
+        "center@uc.toggle_hover_image": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "size": [
+            "100% - 4px",
+            "100% - 4px"
+          ],
+          "uv": [
+            2,
+            2
+          ],
+          "uv_size": [
+            14,
+            14
+          ],
+          "bilinear": false,
+          "keep_ratio": false
+        }
+      },
+      {
+        "right_middle@uc.toggle_hover_image": {
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "size": [
+            2,
+            "100% - 4px"
+          ],
+          "uv": [
+            16,
+            2
+          ],
+          "uv_size": [
+            2,
+            14
+          ],
+          "bilinear": false,
+          "keep_ratio": false
+        }
+      },
+      {
+        "bottom_left@uc.toggle_hover_image": {
+          "anchor_from": "bottom_left",
+          "anchor_to": "bottom_left",
+          "size": [
+            2,
+            2
+          ],
+          "uv": [
+            0,
+            16
+          ],
+          "uv_size": [
+            2,
+            2
+          ],
+          "bilinear": false,
+          "keep_ratio": false
+        }
+      },
+      {
+        "bottom_middle@uc.toggle_hover_image": {
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "size": [
+            "100% - 4px",
+            2
+          ],
+          "uv": [
+            2,
+            16
+          ],
+          "uv_size": [
+            14,
+            2
+          ],
+          "bilinear": false,
+          "keep_ratio": false
+        }
+      },
+      {
+        "bottom_right@uc.toggle_hover_image": {
+          "anchor_from": "bottom_right",
+          "anchor_to": "bottom_right",
+          "size": [
+            2,
+            2
+          ],
+          "uv": [
+            16,
+            16
+          ],
+          "uv_size": [
+            2,
+            2
+          ],
+          "bilinear": false,
+          "keep_ratio": false
+        }
+      }
+    ]
+  },
   "fluid_pair_recipe_toggle": {
     "type": "panel",
     "size": [
@@ -22,8 +280,7 @@
           ],
           "$has_toggle_icon": false,
           "$toggle_default_state": "$pair_default_state",
-          "$toggle_unchecked_hover": "textures/ui/recipe_pair_hover",
-          "$toggle_checked_hover": "textures/ui/recipe_pair_hover"
+          "$toggle_hover_background": "uc.fluid_pair_hover"
         }
       },
       {

@@ -20,12 +20,28 @@ const visible=(control)=>[{binding_type:'view',source_control_name:control,sourc
 function image(texture,size,offset,layer=2){return {type:'image',texture,size,offset,anchor_from:'top_left',anchor_to:'top_left',layer};}
 function label(text,size,offset,scale=0.55){return {type:'label',text,size,offset,anchor_from:'top_left',anchor_to:'top_left',text_alignment:'left',font_scale_factor:scale,color:[1,1,1],shadow:true,layer:8};}
 const common={namespace:'uc'};
+// Use the vanilla 18x18 recipe hover. Keep the ends fixed and stretch only the middle.
+// The pair keeps the original height, so each of its three strips spans all 18 pixels.
+function slicedHover(border,stretchHeight){
+ const middle=18-2*border,fill='100% - '+(2*border)+'px';
+ const axis=[[0,border,border],[border,middle,fill],[18-border,border,border]];
+ const rows=stretchHeight?axis:[[0,18,18]];
+ const anchors=[['top_left','top_middle','top_right'],['left_middle','center','right_middle'],['bottom_left','bottom_middle','bottom_right']];
+ const controls=[];
+ rows.forEach(([v,h,height],y)=>axis.forEach(([u,w,width],x)=>{
+  const anchor=anchors[stretchHeight?y:1][x];
+  controls.push({[anchor+'@uc.toggle_hover_image']:{
+   anchor_from:anchor,anchor_to:anchor,size:[width,height],uv:[u,v],uv_size:[w,h],bilinear:false,keep_ratio:false
+  }});
+ }));
+ return {type:'panel',size:['100%','100%'],controls};
+}
+common.fluid_pair_hover=slicedHover(1,false);
+common.fluid_row_hover=slicedHover(2,true);
 // Keep the working standard selector; draw both output icons above it.
-// recipe_pair_hover copies Mojang slot_enabled_hover pixels with 1px nine-slice metadata,
-// matching the scalable normal/selected recipe textures at rectangular sizes.
 common.fluid_pair_recipe_toggle={type:'panel',size:[42,18],
  '$recipe_icon|default':'','$recipe_icon_2|default':'','$pair_default_state|default':false,controls:[
-  {'button@uc.recipe_toggle':{size:[42,18],$toggle_size:[42,18],$has_toggle_icon:false,$toggle_default_state:'$pair_default_state',$toggle_unchecked_hover:'textures/ui/recipe_pair_hover',$toggle_checked_hover:'textures/ui/recipe_pair_hover'}},
+  {'button@uc.recipe_toggle':{size:[42,18],$toggle_size:[42,18],$has_toggle_icon:false,$toggle_default_state:'$pair_default_state',$toggle_hover_background:'uc.fluid_pair_hover'}},
   {first_icon:image('$recipe_icon',[16,16],[2,1],1)},
   {plus:{...label('+',[6,10],[18,4],0.8),layer:1}},
   {second_icon:image('$recipe_icon_2',[16,16],[24,1],1)}
@@ -44,7 +60,7 @@ function fluidRow(group,height,content){
   // The icon tooltip would cover the labels on a full-width row.
   $toggle_hover_text_localize:false,$toggle_checked_hover_text_localize:false,
   $toggle_unchecked:'textures/ui/toggle_button/recipe_base_unchecked',
-  $toggle_unchecked_hover:'textures/ui/recipe_row_hover',$toggle_checked_hover:'textures/ui/recipe_row_hover'
+  $toggle_hover_background:'uc.fluid_row_hover'
  };
  return {type:'panel',size,'$row_default_state|default':false,controls:[{row:{
   type:'panel',size,offset:[54,0],controls:[{'button@uc.recipe_toggle':button},...content]
