@@ -687,13 +687,28 @@
           "type": "panel",
           "size": [
               126,
-              18
+              17
           ],
           "$liquid_texture|default": "",
           "$liquid_flipbook_uv|default": "",
           "$input_item_texture|default": "",
           "$input_item_name|default": "",
           "$liquid_amount_text|default": "0 mB",
+          "controls": [
+              {
+                  "row@uc.liquid_recipe_row": {
+                      "anchor_from": "bottom_left",
+                      "anchor_to": "bottom_left"
+                  }
+              }
+          ]
+      },
+      "liquid_recipe_row": {
+          "type": "panel",
+          "size": [
+              126,
+              18
+          ],
           "controls": [
               {
                   "background": {

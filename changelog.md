@@ -60,6 +60,8 @@ Gas Generators produce more power, and each mB of Hydrogen now provides more ene
     - Each selectable recipe shows both gas outputs side by side. A shaded strip across the bottom shows the required fluid and amount.
 - **Gas Generator**
     - Each tier’s tooltip lists separate output rates for Hydrogen and Methane. The information tab also shows the energy per mB of each fuel.
+- **Magmatic Chamber**
+    - The recipe book now shows a single one-pixel border between rows and below the header.
 
 ## BUG FIXES
 
