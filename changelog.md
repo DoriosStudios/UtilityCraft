@@ -70,6 +70,7 @@ Gas Generators produce more power, and each mB of Hydrogen now provides more ene
 
 ## BUG FIXES
 
+- Fixed multiblocks continuing to use cells and modules after a player or explosion removed them. Use a wrench to rescan the structure after repairs.
 - Fixed Water Bottle drops from the **Auto Fisher**.
 - Fixed Oak Log and Oak Leaves drops from apple and oak saplings, and Flowering Azalea Leaves and Spore Blossom drops from Flowering Azalea in the **Bonsai** and **Seed Synthesizer**.
 - Fixed the **Electro Press** recipe that turns four String into one White Wool.
