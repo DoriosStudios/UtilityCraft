@@ -240,6 +240,33 @@
   "recipe_block_uranium_block@uc.recipe_slot_native_item": {
     "property_bag": { "#item_name": "utilitycraft:uranium_block", "#item_id_aux": 0 }
   },
+  "recipe_block_yellow_soil@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:yellow_soil", "#item_id_aux": 0 }
+  },
+  "recipe_block_red_soil@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:red_soil", "#item_id_aux": 0 }
+  },
+  "recipe_block_blue_soil@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:blue_soil", "#item_id_aux": 0 }
+  },
+  "recipe_block_black_soil@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "utilitycraft:black_soil", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_bamboo@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:bamboo", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_kelp@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:kelp", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_nether_wart@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:nether_wart", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_sugar_cane@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:sugar_cane", "#item_id_aux": 0 }
+  },
+  "recipe_vanilla_block_sea_pickle@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:sea_pickle", "#item_id_aux": 0 }
+  },
   "recipe_vanilla_block_acacia_leaves@uc.recipe_slot_native_item": {
     "property_bag": { "#item_name": "minecraft:acacia_leaves", "#item_id_aux": 0 }
   },

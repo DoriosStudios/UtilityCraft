@@ -313,7 +313,6 @@
     ],
     "$soil_texture|default": "",
     "$soil_icon_control|default": "uc.seed_soil_texture",
-    "$slot_item_texture": "$soil_texture",
     "$slot_item_offset": [0, 0],
     "$has_slot_item": true,
     "$recipe_native_icon_size": [14, 14],
@@ -442,6 +441,8 @@
           "$toggle_default_state": true,
           "$toggle_hover_text": "Trees",
           "$toggle_control_name": "seed_trees_category",
+          "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_oak_sapling",
           "$recipe_icon": "textures/blocks/sapling_oak",
           "offset": [
             0,
@@ -532,6 +533,8 @@
           "$toggle_default_state": false,
           "$toggle_hover_text": "Soils",
           "$toggle_control_name": "seed_soils_category",
+          "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+          "$slot_native_item": "uc.recipe_block_yellow_soil",
           "$recipe_icon": "textures/blocks/crops/soil_1",
           "offset": [
             108,
@@ -929,6 +932,8 @@
                 "$toggle_default_state": true,
                 "$toggle_hover_text": "Bamboo",
                 "$toggle_control_name": "seed_bamboo_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_bamboo",
                 "$recipe_icon": "textures/items/bamboo",
                 "offset": [
                   0,
@@ -1013,6 +1018,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Kelp",
                 "$toggle_control_name": "seed_kelp_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_kelp",
                 "$recipe_icon": "textures/items/kelp",
                 "offset": [
                   90,
@@ -1092,6 +1099,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Nether Wart",
                 "$toggle_control_name": "seed_nether_wart_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_nether_wart",
                 "$recipe_icon": "textures/items/nether_wart",
                 "offset": [
                   36,
@@ -1140,6 +1149,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Sugar Cane",
                 "$toggle_control_name": "seed_sugar_cane_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_sugar_cane",
                 "$recipe_icon": "textures/items/reeds",
                 "offset": [
                   90,
@@ -1233,6 +1244,8 @@
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Sea Pickle",
                 "$toggle_control_name": "seed_sea_pickle_recipe",
+                "$toggle_icon_control": "uc.recipe_toggle_native_icon",
+                "$slot_native_item": "uc.recipe_vanilla_block_sea_pickle",
                 "$recipe_icon": "textures/items/sea_pickle",
                 "offset": [
                   54,
@@ -2185,7 +2198,9 @@
       },
       {
         "dirt_soil_strip@uc.seed_soil_strip": {
-          "$soil_texture": "textures/blocks/dirt",
+          "$soil_icon_control": "uc.recipe_slot_item_with_native",
+          "$slot_native_item": "uc.recipe_vanilla_block_dirt",
+          "$slot_item_texture": "textures/blocks/dirt",
           "$soil_name": "Dirt",
           "$soil_speed_text": "x0.5",
           "$soil_efficiency_text": "x2"
@@ -2193,7 +2208,9 @@
       },
       {
         "grass_block_soil_strip@uc.seed_soil_strip": {
-          "$soil_texture": "textures/blocks/grass_carried",
+          "$soil_icon_control": "uc.recipe_slot_item_with_native",
+          "$slot_native_item": "uc.recipe_vanilla_block_grass_block",
+          "$slot_item_texture": "textures/blocks/grass_carried",
           "$soil_name": "Grass Block",
           "$soil_speed_text": "x0.67",
           "$soil_efficiency_text": "x1.5"
@@ -2201,7 +2218,9 @@
       },
       {
         "yellow_soil_soil_strip@uc.seed_soil_strip": {
-          "$soil_texture": "textures/blocks/crops/soil_1",
+          "$soil_icon_control": "uc.recipe_slot_item_with_native",
+          "$slot_native_item": "uc.recipe_block_yellow_soil",
+          "$slot_item_texture": "textures/blocks/crops/soil_1",
           "$soil_name": "Yellow Soil",
           "$soil_speed_text": "x1",
           "$soil_efficiency_text": "x1"
@@ -2209,7 +2228,9 @@
       },
       {
         "red_soil_soil_strip@uc.seed_soil_strip": {
-          "$soil_texture": "textures/blocks/crops/soil_2",
+          "$soil_icon_control": "uc.recipe_slot_item_with_native",
+          "$slot_native_item": "uc.recipe_block_red_soil",
+          "$slot_item_texture": "textures/blocks/crops/soil_2",
           "$soil_name": "Red Soil",
           "$soil_speed_text": "x1.33",
           "$soil_efficiency_text": "x0.75"
@@ -2217,7 +2238,9 @@
       },
       {
         "blue_soil_soil_strip@uc.seed_soil_strip": {
-          "$soil_texture": "textures/blocks/crops/soil_3",
+          "$soil_icon_control": "uc.recipe_slot_item_with_native",
+          "$slot_native_item": "uc.recipe_block_blue_soil",
+          "$slot_item_texture": "textures/blocks/crops/soil_3",
           "$soil_name": "Blue Soil",
           "$soil_speed_text": "x2",
           "$soil_efficiency_text": "x0.5"
@@ -2225,7 +2248,9 @@
       },
       {
         "black_soil_soil_strip@uc.seed_soil_strip": {
-          "$soil_texture": "textures/blocks/crops/soil_4",
+          "$soil_icon_control": "uc.recipe_slot_item_with_native",
+          "$slot_native_item": "uc.recipe_block_black_soil",
+          "$slot_item_texture": "textures/blocks/crops/soil_4",
           "$soil_name": "Black Soil",
           "$soil_speed_text": "x4",
           "$soil_efficiency_text": "x0.25"
@@ -3210,6 +3235,8 @@
     "controls": [
       {
         "bamboo_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_bamboo",
           "$result_item_texture": "textures/items/bamboo",
           "$result_item_name": "Bamboo",
           "$result_chance_text": "100%%",
@@ -3506,6 +3533,8 @@
     "controls": [
       {
         "kelp_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_kelp",
           "$result_item_texture": "textures/items/kelp",
           "$result_item_name": "Kelp",
           "$result_chance_text": "100%%",
@@ -3672,6 +3701,8 @@
     "controls": [
       {
         "nether_wart_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_nether_wart",
           "$result_item_texture": "textures/items/nether_wart",
           "$result_item_name": "Nether Wart",
           "$result_chance_text": "100%%",
@@ -3804,6 +3835,8 @@
     "controls": [
       {
         "sugar_cane_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_sugar_cane",
           "$result_item_texture": "textures/items/reeds",
           "$result_item_name": "Sugar Cane",
           "$result_chance_text": "100%%",
@@ -6084,6 +6117,8 @@
     "controls": [
       {
         "sea_pickle_0_strip@uc.seed_drop_result_strip": {
+          "$result_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_sea_pickle",
           "$result_item_texture": "textures/items/sea_pickle",
           "$result_item_name": "Sea Pickle",
           "$result_chance_text": "100%%",

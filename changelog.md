@@ -67,6 +67,8 @@ Gas Generators produce more power, and each mB of Hydrogen now provides more ene
 - **Magmatic Chamber**
     - The recipe book displays block ingredients as 3D inventory icons.
     - The recipe book now shows a single one-pixel border between rows and below the header.
+- **Seed Synthesizer**
+    - The recipe book now uses inventory icons for all six soils and for Bamboo, Kelp, Nether Wart, Sugar Cane, and Sea Pickles. Opening the soil list no longer requests a missing texture variable.
 
 ## BUG FIXES
 

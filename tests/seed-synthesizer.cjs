@@ -1,6 +1,52 @@
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const ui = require("../RP/ui/recipes/seed_synthesizer.json");
+const icons = require("../RP/ui/recipes/block_icons.json");
+const core = require("../RP/ui/recipes/core.json");
+
+function nativeId(row) {
+    const key = row.$slot_native_item.replace(/^uc\./, "") + "@uc.recipe_slot_native_item";
+    return icons[key].property_bag["#item_name"];
+}
+
+test("soil rows use native items without resolving a sibling texture variable", () => {
+    const strip = ui.seed_soil_strip;
+    assert.ok(!Object.values(strip).includes("$soil_texture"));
+    assert.ok(strip.controls.some(row => row["soil_icon@$soil_icon_control"]));
+    assert.equal(core.recipe_slot_native_item.renderer, "inventory_item_renderer");
+    const rows = ui.seed_soils_category_content.controls.flatMap(row =>
+        Object.entries(row).filter(([name]) => name.endsWith("@uc.seed_soil_strip")).map(([, value]) => value));
+    assert.deepEqual(rows.map(nativeId), [
+        "minecraft:dirt", "minecraft:grass_block", "utilitycraft:yellow_soil",
+        "utilitycraft:red_soil", "utilitycraft:blue_soil", "utilitycraft:black_soil"
+    ]);
+    for (const row of rows) {
+        assert.equal(row.$soil_icon_control, "uc.recipe_slot_item_with_native");
+        assert.match(row.$slot_item_texture, /^textures\/blocks\//);
+    }
+    // Extension rows such as Ascendant Technology's Pink Soil supply only a texture.
+    assert.equal(strip["$soil_icon_control|default"], "uc.seed_soil_texture");
+    assert.equal(ui.seed_soil_texture.texture, "$soil_texture");
+});
+
+test("block tabs, plant selectors and harvests resolve registered inventory icons", () => {
+    const categories = ui.seed_category_row.controls.map(row => Object.values(row)[0]);
+    assert.equal(nativeId(categories[0]), "minecraft:oak_sapling");
+    assert.equal(nativeId(categories.at(-1)), "utilitycraft:yellow_soil");
+    const inputs = Object.assign({}, ...ui.seed_plants_plant_rows.controls.flatMap(row => Object.values(row)[0].controls));
+    for (const id of ["bamboo", "kelp", "nether_wart", "sugar_cane", "sea_pickle", "cactus_flower"]) {
+        if (id !== "cactus_flower") {
+            const input = inputs[id + "_toggle@uc.seed_input_toggle"];
+            assert.equal(input.$toggle_icon_control, "uc.recipe_toggle_native_icon");
+            assert.equal(nativeId(input), "minecraft:" + id);
+        }
+        const source = id === "cactus_flower" ? "poppy" : id;
+        const drops = Object.assign({}, ...ui["seed_" + source + "_results"].controls);
+        const drop = Object.entries(drops).find(([name]) => name.startsWith(id + "_"))[1];
+        assert.equal(drop.$result_item_control, "uc.recipe_result_native_icon");
+        assert.equal(nativeId(drop), "minecraft:" + id);
+    }
+});
 
 test("only Chorus Flower starts the chorus recipe and both drops remain available", async () => {
     const { plantsData } = await import("../BP/scripts/config/recipes/plants.js");
