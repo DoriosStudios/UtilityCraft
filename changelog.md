@@ -1,4 +1,4 @@
-Gas Generators produce more power, and each mB of Hydrogen now provides more energy. This update fixes recipe books when UtilityCraft and Heavy Machinery are active together.
+Gas Generators produce more power, and each mB of Hydrogen now provides more energy. This update brings the Incinerator and Primitive Forge in line with Bedrock 26.70 furnace recipes, fixes machine outputs and recoloring, and restores recipe books when Heavy Machinery is active.
 
 <!-- Upcoming release: v3.6.4. -->
 <!-- Previous release: extras/past_changelogs/changelog_v3.6.3.md -->
@@ -19,6 +19,32 @@ Gas Generators produce more power, and each mB of Hydrogen now provides more ene
     - **Ultimate**
         - Hydrogen increased from 1,600 DE/t (1.6 kDE/t) to 2,500 DE/t (2.5 kDE/t) and Methane from 3,200 DE/t (3.2 kDE/t) to 5,000 DE/t (5 kDE/t).
 
+## FLUIDS
+
+- Removed built-in support for filling and emptying water and lava cells from Cloud's Fluid Cells.
+
+## RECIPES
+
+### Crusher
+
+- Added Orange, Red, and Yellow Poplar Leaves. Each block yields two String.
+
+### Incinerator and Primitive Forge
+
+- Added charcoal recipes for all 20 wood and stripped wood blocks, plus regular and stripped Pale Oak and Poplar Logs.
+- Added Leaf Litter from all 14 leaf types, Glass from Red Sand, and Light Gray Glazed Terracotta from Light Gray Terracotta.
+- Added smelting for Resin Clumps. Each clump yields one Resin Brick.
+- Added smelting for all four compression tiers of Raw Energized Iron Blocks. Each produces one Energized Iron Block of the same compression tier.
+- Added recycling for chainmail armor and for iron, gold, and copper spears, horse armor, and nautilus armor. Each piece yields one matching nugget. Chainmail yields one Iron Nugget.
+- Changed the recycling yield for iron, gold, and copper tools, swords, and player armor from one ingot to one nugget per piece.
+- Cobbled Deepslate now smelts into Deepslate, and Stone Bricks now smelt into Cracked Stone Bricks.
+- Removed recycling for Titanium and Aetherium equipment from Ascendant Technology.
+- Removed the built-in recipes for Eternal Steak, Draconium Ingots, Auxillium ores, Coagulated Blood, Ardite, Aluminium, Cobalt, and Seared Bricks.
+
+### Infuser
+
+- Removed 160 recipes that consumed dye without changing the item's color.
+
 ## UI/UX
 
 - **Chemical Converter** and **Electrolyzer**
@@ -30,5 +56,14 @@ Gas Generators produce more power, and each mB of Hydrogen now provides more ene
     - Each selectable recipe shows both gas outputs side by side. A shaded strip across the bottom shows the required fluid and amount.
 - **Gas Generator**
     - Each tier’s tooltip lists separate output rates for Hydrogen and Methane. The information tab also shows the energy per mB of each fuel.
+
+## BUG FIXES
+
+- Fixed Water Bottle drops from the **Auto Fisher**.
+- Fixed Oak Log and Oak Leaves drops from apple and oak saplings, and Flowering Azalea Leaves and Spore Blossom drops from Flowering Azalea in the **Bonsai** and **Seed Synthesizer**.
+- Fixed the **Electro Press** recipe that turns four String into one White Wool.
+- Fixed recoloring Glazed Terracotta to and from Light Gray in the **Infuser**.
+- Fixed Poppy, Dandelion, and Sunflower drops from Grass Blocks in the **Sieve** and **Auto Sieve**.
+- Fixed White Wool drops from Wool Seeds.
 
 Contributors: @Kauziin, @Milo504

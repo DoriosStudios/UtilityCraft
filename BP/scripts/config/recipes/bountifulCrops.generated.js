@@ -381,7 +381,7 @@ export const BOUNTIFUL_CROP_DEFINITIONS = Object.freeze([
     "cost": 64000,
     "drops": [
       {
-        "item": "minecraft:wool",
+        "item": "minecraft:white_wool",
         "amount": [
           4,
           8

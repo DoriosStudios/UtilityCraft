@@ -9,8 +9,7 @@
 		],
 		"key": {
 			"O": {
-				"item": "skull",
-				"data": 1
+				"item": "minecraft:wither_skeleton_skull"
 			},
 			"S": {
 				"item": "utilitycraft:base_seeds"
@@ -26,8 +25,7 @@
 		},
 		"unlock": [
 			{
-				"item": "minecraft:skull",
-				"data": 1
+				"item": "minecraft:wither_skeleton_skull"
 			},
 			{
 				"item": "utilitycraft:base_seeds"

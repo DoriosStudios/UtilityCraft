@@ -132,7 +132,7 @@
 			"tier": 1,
 			"soil": "utilitycraft:yellow_soil",
 			"cost": 64000,
-			"drops": [{ "item": "minecraft:wool", "amount": [4, 8], "chance": 1 }]
+			"drops": [{ "item": "minecraft:white_wool", "amount": [4, 8], "chance": 1 }]
 		},
 		{
 			"key": "ghast",

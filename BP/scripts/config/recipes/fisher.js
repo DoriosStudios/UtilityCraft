@@ -40,6 +40,7 @@ world.afterEvents.worldLoad.subscribe(() => {
  *
  * @typedef {Object} FisherLoot
  * @property {string} item         Item identifier (namespace:item_name).
+ * @property {string} [potionEffect] Effect ID for a drinkable potion.
  * @property {number|[number,number]} amount Item count or min/max range.
  * @property {number} chance       Drop probability (0-1).
  * @property {number} tier         Minimum fishing net tier required.
@@ -113,7 +114,7 @@ export const autoFisherLoot = [
     { item: 'minecraft:name_tag', amount: 1, chance: 0.02, tier: 4 },
     { item: 'minecraft:saddle', amount: 1, chance: 0.02, tier: 4 },
     { item: 'minecraft:emerald', amount: [1, 2], chance: 0.015, tier: 5 },
-    { item: 'minecraft:water_bottle', amount: 1, chance: 0.005, tier: 2 },
+    { item: 'minecraft:potion', potionEffect: 'minecraft:water', amount: 1, chance: 0.005, tier: 2 },
     { item: 'minecraft:book', amount: 1, chance: 0.005, tier: 4 },
     {
         item: 'minecraft:fishing_rod',

@@ -37,17 +37,6 @@ const defaultFluids = {
         'utilitycraft:petroleum_bucket': { amount: 1000, type: 'petroleum', output: 'minecraft:bucket' },
         'utilitycraft:diesel_bucket': { amount: 1000, type: 'diesel', output: 'minecraft:bucket' },
         'utilitycraft:saline_coolant_bucket': { amount: 1000, type: 'saline_coolant', output: 'minecraft:bucket' },
-
-        // Cloud's Fluid Cells
-        'fluidcells:water_cell': { amount: 4000, type: 'water', output: 'fluidcells:empty_cell' },
-        'fluidcells:water_cell_2': { amount: 3000, type: 'water', output: 'fluidcells:empty_cell' },
-        'fluidcells:water_cell_3': { amount: 2000, type: 'water', output: 'fluidcells:empty_cell' },
-        'fluidcells:water_cell_4': { amount: 1000, type: 'water', output: 'fluidcells:empty_cell' },
-
-        'fluidcells:lava_cell': { amount: 4000, type: 'lava', output: 'fluidcells:empty_cell' },
-        'fluidcells:lava_cell_2': { amount: 3000, type: 'lava', output: 'fluidcells:empty_cell' },
-        'fluidcells:lava_cell_3': { amount: 2000, type: 'lava', output: 'fluidcells:empty_cell' },
-        'fluidcells:lava_cell_4': { amount: 1000, type: 'lava', output: 'fluidcells:empty_cell' }
 };
 
 DoriosLib.registry.registerFluidItem(defaultFluids);
@@ -65,7 +54,6 @@ DoriosLib.registry.registerFluidItem(defaultFluids);
  *
  * Purpose:
  * - Defines all default items that can draw fluid from machines or tanks.
- * - Adds support for upgrade chains (e.g., water_cell → water_cell_2).
  * - Allows external addons to extend or override behavior cleanly.
  *
  * Behavior:
@@ -94,15 +82,6 @@ const holders = {
             required: 1000
         },
 
-        // Empty Cell → first tier
-        "fluidcells:empty_cell": {
-            types: {
-                water: "fluidcells:water_cell",
-                lava: "fluidcells:lava_cell"
-            },
-            required: 1000
-        },
-
         // Bottle
         "minecraft:glass_bottle": {
             types: {
@@ -110,16 +89,6 @@ const holders = {
             },
             required: 8
         },
-
-        // Water cells chain
-        "fluidcells:water_cell": { types: { water: "fluidcells:water_cell_2" }, required: 3000 },
-        "fluidcells:water_cell_2": { types: { water: "fluidcells:water_cell_3" }, required: 2000 },
-        "fluidcells:water_cell_3": { types: { water: "fluidcells:water_cell_4" }, required: 1000 },
-
-        // Lava cells chain
-        "fluidcells:lava_cell": { types: { lava: "fluidcells:lava_cell_2" }, required: 3000 },
-        "fluidcells:lava_cell_2": { types: { lava: "fluidcells:lava_cell_3" }, required: 2000 },
-        "fluidcells:lava_cell_3": { types: { lava: "fluidcells:lava_cell_4" }, required: 1000 }
 };
 
 DoriosLib.registry.registerFluidHolder(holders);

@@ -292,134 +292,48 @@ const infuserRecipesRegister = {
   "minecraft:{x}_dye|minecraft:{y}_wool": { output: "minecraft:{x}_wool", required: 1 }, // Wool recolor template
   "minecraft:{x}_dye|minecraft:{y}_candle": { output: "minecraft:{x}_candle", required: 1 }, // Candle recolor template
   "minecraft:{x}_dye|minecraft:{y}_harness": { output: "minecraft:{x}_harness", required: 1 }, // Harness recolor template
-  "minecraft:white_dye|utilitycraft:{y}_elevator": { output: "utilitycraft:elevator", required: 1 }, // Elevator reset-to-white template
   "minecraft:{x}_dye|utilitycraft:{y}_elevator": { output: "utilitycraft:{x}_elevator", required: 1 }, // Elevator recolor template
   // Note: bundles and shulker_boxes are intentionally NOT added because they are prone to data loss
 };
 
-/**
- * Families that must not be auto-expanded due to NBT/data risks.
- */
-const BLOCKED_SUFFIXES = ["_bundle", "_shulker_box"];
-/**
- * Normalizes legacy elevator IDs that no longer exist.
- *
- * @param {string} value
- * @returns {string}
- */
-function normalizeLegacyElevatorId(value) {
-  if (typeof value !== "string") return value;
-  return value.split("utilitycraft:white_elevator").join("utilitycraft:elevator");
+function normalizeInfuserIds(value) {
+  return value.split("|").map(id => {
+    if (id === "utilitycraft:white_elevator") return "utilitycraft:elevator";
+    if (id === "minecraft:light_gray_glazed_terracotta") return "minecraft:silver_glazed_terracotta";
+    return id;
+  }).join("|");
 }
 
-/**
- * Colors used for expansion. Order matches Minecraft color names.
- */
 const COLORS = [
-  "white",
-  "orange",
-  "magenta",
-  "light_blue",
-  "yellow",
-  "lime",
-  "pink",
-  "gray",
-  "light_gray",
-  "cyan",
-  "purple",
-  "blue",
-  "brown",
-  "green",
-  "red",
-  "black",
+  "white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray",
+  "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black",
 ];
 
-/**
- * Expand pattern-based recipes that contain placeholders like {x} and {y}.
- * Example key: "minecraft:{x}_dye|minecraft:{y}_terracotta" with output "minecraft:{x}_terracotta"
- * will expand into 256 explicit entries (16x16 combinations).
- *
- * Rules:
- * - Placeholders are expressed as {name} in the key and/or output.
- * - Each placeholder will be substituted with every value in COLORS.
- * - Existing explicit keys in the original register are preserved and won't be overridden.
- */
+// Each family has 16 target colors and 15 different starting colors.
+// Register explicit recipes first so they always take precedence.
 function expandColorPatterns(register) {
   const expanded = {};
-
-  const patternRegex = /{([^}]+)}/g;
-
-  // First pass: copy explicit (non-pattern) entries
+  const patterns = [];
   for (const [key, data] of Object.entries(register)) {
-    if (!patternRegex.test(key) && !(data.output && patternRegex.test(data.output))) {
-      const normalizedKey = normalizeLegacyElevatorId(key);
-      const normalizedData = Object.assign({}, data);
-      if (typeof normalizedData.output === "string") {
-        normalizedData.output = normalizeLegacyElevatorId(normalizedData.output);
-      }
-      expanded[normalizedKey] = normalizedData;
-    }
-    // Reset regex state
-    patternRegex.lastIndex = 0;
-  }
-
-  // Second pass: expand pattern entries
-  for (const [key, data] of Object.entries(register)) {
-    // Check if this key or its output contains a placeholder
-    if (!patternRegex.test(key) && !(data.output && patternRegex.test(data.output))) {
-      patternRegex.lastIndex = 0;
-      continue;
-    }
-
-    // Collect unique token names from key + output
-    const combined = key + "|" + (data.output ?? "");
-    const tokens = [];
-    let m;
-    while ((m = patternRegex.exec(combined)) !== null) {
-      if (!tokens.includes(m[1])) tokens.push(m[1]);
-    }
-    patternRegex.lastIndex = 0;
-
-    // Generate all combinations of colors for the tokens
-    const combos = [];
-    function gen(idx, current) {
-      if (idx >= tokens.length) {
-        combos.push(Object.assign({}, current));
-        return;
-      }
-      const token = tokens[idx];
-      for (const color of COLORS) {
-        current[token] = color;
-        gen(idx + 1, current);
-      }
-    }
-    gen(0, {});
-
-    // Expand each combination into a concrete recipe
-    for (const combo of combos) {
-      const expandedKey = normalizeLegacyElevatorId(key.replace(/\{([^}]+)\}/g, (_, t) => combo[t] ?? _));
-      const newData = Object.assign({}, data);
-      if (typeof newData.output === "string") {
-        newData.output = normalizeLegacyElevatorId(newData.output.replace(/\{([^}]+)\}/g, (_, t) => combo[t] ?? _));
-      }
-
-      // Skip blocked families to avoid data loss (bundles/shulker boxes etc.)
-      const blocked = (s) => {
-        if (!s || typeof s !== "string") return false;
-        return BLOCKED_SUFFIXES.some((suf) => s.includes(suf));
-      };
-
-      if (blocked(expandedKey) || blocked(newData.output)) {
-        continue;
-      }
-
-      // Don't override explicit entries
-      if (!expanded[expandedKey]) {
-        expanded[expandedKey] = newData;
-      }
+    if (key.includes("{x}") && key.includes("{y}")) {
+      patterns.push([key, data]);
+    } else {
+      expanded[normalizeInfuserIds(key)] = { ...data, output: normalizeInfuserIds(data.output) };
     }
   }
 
+  for (const [pattern, data] of patterns) {
+    // Recoloring containers would discard their contents.
+    if (/_bundle|_shulker_box/.test(pattern + "|" + data.output)) continue;
+    for (const target of COLORS) {
+      const output = normalizeInfuserIds(data.output.replace("{x}", target));
+      for (const source of COLORS) {
+        if (source === target) continue;
+        const key = normalizeInfuserIds(pattern.replace("{x}", target).replace("{y}", source));
+        if (!expanded[key]) expanded[key] = { ...data, output };
+      }
+    }
+  }
   return expanded;
 }
 
@@ -459,14 +373,14 @@ system.afterEvents.scriptEventReceive.subscribe(({ id, message }) => {
     for (const [recipeKey, data] of Object.entries(payload)) {
       if (!data.output || typeof data.output !== "string") continue;
 
-      const normalizedRecipeKey = normalizeLegacyElevatorId(recipeKey);
+      const normalizedRecipeKey = normalizeInfuserIds(recipeKey);
       if (!normalizedRecipeKey.includes("|")) {
         console.warn(`[UtilityCraft] Invalid infuser key '${normalizedRecipeKey}', expected "catalyst|input" format.`);
         continue;
       }
 
       const normalizedData = Object.assign({}, data, {
-        output: normalizeLegacyElevatorId(data.output),
+        output: normalizeInfuserIds(data.output),
       });
 
       if (infuserRecipes[normalizedRecipeKey]) {

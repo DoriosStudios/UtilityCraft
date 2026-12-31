@@ -71,10 +71,10 @@ export const plantsData = {
         cost: 8000,
         drops: [
             { item: 'minecraft:oak_log', amount: [4, 9], chance: 1 },
-            { item: 'minecraft:flowering_azalea_leaves', amount: [2, 5], chance: 1 },
+            { item: 'minecraft:azalea_leaves_flowered', amount: [2, 5], chance: 1 },
             { item: 'minecraft:stick', amount: [6, 8], chance: 1 },
             { item: 'minecraft:flowering_azalea', amount: [1, 2], chance: 0.2 },
-            { item: 'minecraft:spore_flower', amount: 1, chance: 0.05 }
+            { item: 'minecraft:spore_blossom', amount: 1, chance: 0.05 }
         ]
     },
 
@@ -88,8 +88,8 @@ export const plantsData = {
         },
         cost: 8000,
         drops: [
-            { item: 'minecraft:log', amount: [6, 10], chance: 1 },
-            { item: 'minecraft:leaves', amount: [0, 4], chance: 1 },
+            { item: 'minecraft:oak_log', amount: [6, 10], chance: 1 },
+            { item: 'minecraft:oak_leaves', amount: [0, 4], chance: 1 },
             { item: 'minecraft:stick', amount: [6, 10], chance: 1 },
             { item: 'utilitycraft:apple_sapling', amount: 1, chance: 0.05 },
             { item: 'minecraft:apple', amount: [1, 4], chance: 1 },
@@ -345,8 +345,8 @@ export const plantsData = {
         },
         cost: 8000,
         drops: [
-            { item: 'minecraft:log', amount: [6, 10], chance: 1 },
-            { item: 'minecraft:leaves', amount: [0, 4], chance: 1 },
+            { item: 'minecraft:oak_log', amount: [6, 10], chance: 1 },
+            { item: 'minecraft:oak_leaves', amount: [0, 4], chance: 1 },
             { item: 'minecraft:stick', amount: [0, 6], chance: 1 },
             { item: 'minecraft:oak_sapling', amount: 1, chance: 0.05 }
         ]

@@ -1,5 +1,5 @@
 import * as DoriosLib from "DoriosLib/index.js";
-import { ItemStack, EnchantmentTypes } from '@minecraft/server';
+import { ItemStack, EnchantmentTypes, Potions } from '@minecraft/server';
 import { Machine, registerIOInterface } from "DoriosCore/index.js"
 import { autoFisherConfig, autoFisherLoot } from '../../config/recipes/fisher.js';
 
@@ -708,7 +708,12 @@ DoriosLib.registry.blockComponent('utilitycraft:autofisher', {
                         try {
                             const lootItemId = resolveLootItemId(loot);
 
-                            if (lootItemId === BOOK_ITEM_ID) {
+                            if (lootItemId === 'minecraft:potion' && loot.potionEffect) {
+                                const bottle = Potions.resolve(loot.potionEffect, "Consume");
+                                for (let i = 0; i < qty; i++) {
+                                    DoriosLib.entity.tryAddItem(machine.entity, { item: bottle });
+                                }
+                            } else if (lootItemId === BOOK_ITEM_ID) {
                                 const bookStacks = createBookDropStacks(qty, netTier, netLuck);
                                 for (const stack of bookStacks) {
                                     DoriosLib.entity.tryAddItem(machine.entity, { item: stack });

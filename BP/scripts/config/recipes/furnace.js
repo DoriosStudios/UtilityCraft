@@ -165,9 +165,7 @@ const furnaceRecipesRegister = {
         output: "utilitycraft:compressed_copper_block_4",
         cost: 5248800
     },
-    "utilitycraft:brute_steel_block": {
-        output: "utilitycraft:steel_block"
-    },
+    // Only the compressed variants retain the legacy "brute" identifiers.
     "utilitycraft:compressed_brute_steel_block": {
         output: "utilitycraft:compressed_steel_block",
         cost: 7200
@@ -184,8 +182,21 @@ const furnaceRecipesRegister = {
         output: "utilitycraft:compressed_steel_block_4",
         cost: 5248800
     },
-    "utilitycraft:brute_energized_iron_block": {
-        output: "utilitycraft:energized_iron_block"
+    "utilitycraft:compressed_brute_energized_iron_block": {
+        output: "utilitycraft:compressed_energized_iron_block",
+        cost: 7200
+    },
+    "utilitycraft:compressed_brute_energized_iron_block_2": {
+        output: "utilitycraft:compressed_energized_iron_block_2",
+        cost: 64800
+    },
+    "utilitycraft:compressed_brute_energized_iron_block_3": {
+        output: "utilitycraft:compressed_energized_iron_block_3",
+        cost: 583200
+    },
+    "utilitycraft:compressed_brute_energized_iron_block_4": {
+        output: "utilitycraft:compressed_energized_iron_block_4",
+        cost: 5248800
     },
 
     // Utility Useful Recipes
@@ -198,330 +209,177 @@ const furnaceRecipesRegister = {
     "minecraft:raw_copper_block": {
         output: "minecraft:copper_block"
     },
-    "minecraft:wet_sponge": {
-        output: "minecraft:sponge"
-    },
     // Integrated Storage
     "ae2be:certus_quartz_dust": {
         output: "ae2be:silicon"
     },
-    // Minecraft Vanilla
-    "minecraft:porkchop": {
-        output: "minecraft:cooked_porkchop"
-    },
-    "minecraft:beef": {
-        output: "minecraft:cooked_beef"
-    },
-    "minecraft:chicken": {
-        output: "minecraft:cooked_chicken"
-    },
-    "minecraft:cod": {
-        output: "minecraft:cooked_cod"
-    },
-    "minecraft:salmon": {
-        output: "minecraft:cooked_salmon"
-    },
-    "minecraft:potato": {
-        output: "minecraft:baked_potato"
-    },
-    "minecraft:mutton": {
-        output: "minecraft:cooked_mutton"
-    },
-    "minecraft:rabbit": {
-        output: "minecraft:cooked_rabbit"
-    },
-    "minecraft:kelp": {
-        output: "minecraft:dried_kelp"
-    },
-    "minecraft:rotten_flesh": {
-        output: "strat:coagulated_blood"
-    },
-    // Other Mods
-    "artifacts:everlasting_beef": {
-        output: "artifacts:eternal_steak"
-    },
-    "bg:draconium_dust": {
-        output: "bg:draconium_ingot"
-    },
-    "auxillium:amberine_ore": {
-        output: "auxillium:amberine"
-    },
-    "auxillium:nether_amberine_ore": {
-        output: "auxillium:amberine"
-    },
-    "auxillium:deepslate_amberine_ore": {
-        output: "auxillium:amberine"
-    },
-    "auxillium:aurorus_ore": {
-        output: "auxillium:aurorus"
-    },
-    "auxillium:deepslate_aurorus_ore": {
-        output: "auxillium:aurorus"
-    },
-    "auxillium:auxillium_ore": {
-        output: "auxillium:auxillium"
-    },
-    "auxillium:deepslate_auxillium_ore": {
-        output: "auxillium:aurxillium"
-    },
-    "auxillium:cosmium_ore": {
-        output: "auxillium:cosmium"
-    },
-    "auxillium:deepslate_cosmium_ore": {
-        output: "auxillium:cosmium"
-    },
-    "auxillium:necrite_ore": {
-        output: "auxillium:necrite"
-    },
-    "strat:raw_ardite": {
-        output: "strat:ardite_ingot"
-    },
-    "strat:raw_aluminium": {
-        output: "strat:aluminium_ingot"
-    },
-    "strat:aluminium_ore": {
-        output: "strat:aluminium_ingot"
-    },
-    "strat:raw_cobalt": {
-        output: "strat:cobalt_ingot"
-    },
-    "strat:cobalt_ore": {
-        output: "strat:cobalt_ingot"
-    },
-    "strat:grout": {
-        output: "strat:seared_brick"
-    },
-    "strat:nether_grout": {
-        output: "strat:seared_brick"
-    },
-    "minecraft:raw_iron": {
-        output: "minecraft:iron_ingot"
-    },
-    "minecraft:raw_gold": {
-        output: "minecraft:gold_ingot"
-    },
-    "minecraft:raw_copper": {
-        output: "minecraft:copper_ingot"
-    },
-    "minecraft:copper_ore": {
-        output: "minecraft:copper_ingot"
-    },
-    "minecraft:iron_ore": {
-        output: "minecraft:iron_ingot"
-    },
-    "minecraft:gold_ore": {
-        output: "minecraft:gold_ingot"
-    },
-    "minecraft:diamond_ore": {
-        output: "minecraft:diamond"
-    },
-    "minecraft:lapis_ore": {
-        output: "minecraft:lapis_lazuli"
-    },
-    "minecraft:redstone_ore": {
-        output: "minecraft:redstone"
-    },
-    "minecraft:coal_ore": {
-        output: "minecraft:coal"
-    },
-    "minecraft:emerald_ore": {
-        output: "minecraft:emerald"
-    },
-    "minecraft:deepslate_copper_ore": {
-        output: "minecraft:copper_ingot"
-    },
-    "minecraft:deepslate_iron_ore": {
-        output: "minecraft:iron_ingot"
-    },
-    "minecraft:deepslate_gold_ore": {
-        output: "minecraft:gold_ingot"
-    },
-    "minecraft:deepslate_diamond_ore": {
-        output: "minecraft:diamond"
-    },
-    "minecraft:deepslate_lapis_ore": {
-        output: "minecraft:lapis_lazuli"
-    },
-    "minecraft:deepslate_redstone_ore": {
-        output: "minecraft:redstone"
-    },
-    "minecraft:deepslate_coal_ore": {
-        output: "minecraft:coal"
-    },
-    "minecraft:deepslate_emerald_ore": {
-        output: "minecraft:emerald"
-    },
-    "minecraft:quartz_ore": {
-        output: "minecraft:quartz"
-    },
-    "minecraft:ancient_debris": {
-        output: "minecraft:netherite_scrap"
-    },
-    "minecraft:nether_gold_ore": {
-        output: "minecraft:gold_ingot"
-    },
-    "minecraft:sand": {
-        output: "minecraft:glass"
-    },
-    "minecraft:cobblestone": {
-        output: "minecraft:stone"
-    },
-    "minecraft:sandstone": {
-        output: "minecraft:smooth_sandstone"
-    },
-    "minecraft:red_sandstone": {
-        output: "minecraft:smooth_red_sandstone"
-    },
-    "minecraft:stone": {
-        output: "minecraft:smooth_stone"
-    },
-    "minecraft:quartz_block": {
-        output: "minecraft:smooth_quartz"
-    },
-    "minecraft:clay_ball": {
-        output: "minecraft:brick"
-    },
-    "minecraft:netherrack": {
-        output: "minecraft:netherbrick"
-    },
-    "minecraft:nether_brick": {
-        output: "minecraft:cracked_nether_bricks"
-    },
-    "minecraft:basalt": {
-        output: "minecraft:smooth_basalt"
-    },
-    "minecraft:clay": {
-        output: "minecraft:hardened_clay"
-    },
-    "minecraft:stonebrick": {
-        output: "minecraft:stonebrick"
-    },
-    "minecraft:polished_blackstone_bricks": {
-        output: "minecraft:cracked_polished_blackstone_bricks"
-    },
-    "minecraft:coobled_deepslate": {
-        output: "minecraft:deepslate"
-    },
-    "minecraft:deepslate_bricks": {
-        output: "minecraft:cracked_deepslate_bricks"
-    },
-    "minecraft:deepslate_tiles": {
-        output: "minecraft:cracked_deepslate_tiles"
-    },
-    "minecraft:cactus": {
-        output: "minecraft:green_dye"
-    },
-    "minecraft:oak_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:spruce_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:birch_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:jungle_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:acacia_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:dark_oak_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:cherry_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:mangrove_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:stripped_oak_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:stripped_spruce_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:stripped_birch_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:stripped_jungle_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:stripped_acacia_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:stripped_dark_oak_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:stripped_cherry_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:stripped_mangrove_log": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:wood": {
-        output: "minecraft:charcoal"
-    },
-    "minecraft:chorus_fruit": {
-        output: "minecraft:popped_chorus_fruit"
-    },
-    "minecraft:sea_pickle": {
-        output: "minecraft:lime_dye"
-    },
-}
 
-// Auto-map terracotta -> glazed terracotta for all colors
-// This avoids manually listing 16 entries and keeps the register compact.
-{
-    const COLORS = ['white','orange','magenta','light_blue','yellow','lime','pink','gray','cyan','purple','blue','brown','green','red','black'];
-    for (const col of COLORS) {
-        const input = `minecraft:${col}_terracotta`;
-        const output = `minecraft:${col}_glazed_terracotta`;
-        if (!furnaceRecipesRegister[input]) {
-            furnaceRecipesRegister[input] = { output };
-        }
-    }
+    // BEGIN vanilla furnace (Mojang bedrock-samples 1.26.70.3, npm run generate:furnace)
+    "minecraft:acacia_leaves": { output: "minecraft:leaf_litter" },
+    "minecraft:acacia_log": { output: "minecraft:charcoal" },
+    "minecraft:acacia_wood": { output: "minecraft:charcoal" },
+    "minecraft:ancient_debris": { output: "minecraft:netherite_scrap" },
+    "minecraft:azalea_leaves": { output: "minecraft:leaf_litter" },
+    "minecraft:azalea_leaves_flowered": { output: "minecraft:leaf_litter" },
+    "minecraft:basalt": { output: "minecraft:smooth_basalt" },
+    "minecraft:beef": { output: "minecraft:cooked_beef" },
+    "minecraft:birch_leaves": { output: "minecraft:leaf_litter" },
+    "minecraft:birch_log": { output: "minecraft:charcoal" },
+    "minecraft:birch_wood": { output: "minecraft:charcoal" },
+    "minecraft:black_terracotta": { output: "minecraft:black_glazed_terracotta" },
+    "minecraft:blue_terracotta": { output: "minecraft:blue_glazed_terracotta" },
+    "minecraft:brown_terracotta": { output: "minecraft:brown_glazed_terracotta" },
+    "minecraft:cactus": { output: "minecraft:green_dye" },
+    "minecraft:chainmail_boots": { output: "minecraft:iron_nugget" },
+    "minecraft:chainmail_chestplate": { output: "minecraft:iron_nugget" },
+    "minecraft:chainmail_helmet": { output: "minecraft:iron_nugget" },
+    "minecraft:chainmail_leggings": { output: "minecraft:iron_nugget" },
+    "minecraft:cherry_leaves": { output: "minecraft:leaf_litter" },
+    "minecraft:cherry_log": { output: "minecraft:charcoal" },
+    "minecraft:cherry_wood": { output: "minecraft:charcoal" },
+    "minecraft:chicken": { output: "minecraft:cooked_chicken" },
+    "minecraft:chorus_fruit": { output: "minecraft:popped_chorus_fruit" },
+    "minecraft:clay": { output: "minecraft:hardened_clay" },
+    "minecraft:clay_ball": { output: "minecraft:brick" },
+    "minecraft:coal_ore": { output: "minecraft:coal" },
+    "minecraft:cobbled_deepslate": { output: "minecraft:deepslate" },
+    "minecraft:cobblestone": { output: "minecraft:stone" },
+    "minecraft:cod": { output: "minecraft:cooked_cod" },
+    "minecraft:copper_axe": { output: "minecraft:copper_nugget" },
+    "minecraft:copper_boots": { output: "minecraft:copper_nugget" },
+    "minecraft:copper_chestplate": { output: "minecraft:copper_nugget" },
+    "minecraft:copper_helmet": { output: "minecraft:copper_nugget" },
+    "minecraft:copper_hoe": { output: "minecraft:copper_nugget" },
+    "minecraft:copper_horse_armor": { output: "minecraft:copper_nugget" },
+    "minecraft:copper_leggings": { output: "minecraft:copper_nugget" },
+    "minecraft:copper_nautilus_armor": { output: "minecraft:copper_nugget" },
+    "minecraft:copper_ore": { output: "minecraft:copper_ingot" },
+    "minecraft:copper_pickaxe": { output: "minecraft:copper_nugget" },
+    "minecraft:copper_shovel": { output: "minecraft:copper_nugget" },
+    "minecraft:copper_spear": { output: "minecraft:copper_nugget" },
+    "minecraft:copper_sword": { output: "minecraft:copper_nugget" },
+    "minecraft:cyan_terracotta": { output: "minecraft:cyan_glazed_terracotta" },
+    "minecraft:dark_oak_leaves": { output: "minecraft:leaf_litter" },
+    "minecraft:dark_oak_log": { output: "minecraft:charcoal" },
+    "minecraft:dark_oak_wood": { output: "minecraft:charcoal" },
+    "minecraft:deepslate_bricks": { output: "minecraft:cracked_deepslate_bricks" },
+    "minecraft:deepslate_coal_ore": { output: "minecraft:coal" },
+    "minecraft:deepslate_copper_ore": { output: "minecraft:copper_ingot" },
+    "minecraft:deepslate_diamond_ore": { output: "minecraft:diamond" },
+    "minecraft:deepslate_emerald_ore": { output: "minecraft:emerald" },
+    "minecraft:deepslate_gold_ore": { output: "minecraft:gold_ingot" },
+    "minecraft:deepslate_iron_ore": { output: "minecraft:iron_ingot" },
+    "minecraft:deepslate_lapis_ore": { output: "minecraft:lapis_lazuli" },
+    "minecraft:deepslate_redstone_ore": { output: "minecraft:redstone" },
+    "minecraft:deepslate_tiles": { output: "minecraft:cracked_deepslate_tiles" },
+    "minecraft:diamond_ore": { output: "minecraft:diamond" },
+    "minecraft:emerald_ore": { output: "minecraft:emerald" },
+    "minecraft:gold_ore": { output: "minecraft:gold_ingot" },
+    "minecraft:golden_axe": { output: "minecraft:gold_nugget" },
+    "minecraft:golden_boots": { output: "minecraft:gold_nugget" },
+    "minecraft:golden_chestplate": { output: "minecraft:gold_nugget" },
+    "minecraft:golden_helmet": { output: "minecraft:gold_nugget" },
+    "minecraft:golden_hoe": { output: "minecraft:gold_nugget" },
+    "minecraft:golden_horse_armor": { output: "minecraft:gold_nugget" },
+    "minecraft:golden_leggings": { output: "minecraft:gold_nugget" },
+    "minecraft:golden_nautilus_armor": { output: "minecraft:gold_nugget" },
+    "minecraft:golden_pickaxe": { output: "minecraft:gold_nugget" },
+    "minecraft:golden_shovel": { output: "minecraft:gold_nugget" },
+    "minecraft:golden_spear": { output: "minecraft:gold_nugget" },
+    "minecraft:golden_sword": { output: "minecraft:gold_nugget" },
+    "minecraft:gray_terracotta": { output: "minecraft:gray_glazed_terracotta" },
+    "minecraft:green_terracotta": { output: "minecraft:green_glazed_terracotta" },
+    "minecraft:iron_axe": { output: "minecraft:iron_nugget" },
+    "minecraft:iron_boots": { output: "minecraft:iron_nugget" },
+    "minecraft:iron_chestplate": { output: "minecraft:iron_nugget" },
+    "minecraft:iron_helmet": { output: "minecraft:iron_nugget" },
+    "minecraft:iron_hoe": { output: "minecraft:iron_nugget" },
+    "minecraft:iron_horse_armor": { output: "minecraft:iron_nugget" },
+    "minecraft:iron_leggings": { output: "minecraft:iron_nugget" },
+    "minecraft:iron_nautilus_armor": { output: "minecraft:iron_nugget" },
+    "minecraft:iron_ore": { output: "minecraft:iron_ingot" },
+    "minecraft:iron_pickaxe": { output: "minecraft:iron_nugget" },
+    "minecraft:iron_shovel": { output: "minecraft:iron_nugget" },
+    "minecraft:iron_spear": { output: "minecraft:iron_nugget" },
+    "minecraft:iron_sword": { output: "minecraft:iron_nugget" },
+    "minecraft:jungle_leaves": { output: "minecraft:leaf_litter" },
+    "minecraft:jungle_log": { output: "minecraft:charcoal" },
+    "minecraft:jungle_wood": { output: "minecraft:charcoal" },
+    "minecraft:kelp": { output: "minecraft:dried_kelp" },
+    "minecraft:lapis_ore": { output: "minecraft:lapis_lazuli" },
+    "minecraft:light_blue_terracotta": { output: "minecraft:light_blue_glazed_terracotta" },
+    "minecraft:light_gray_terracotta": { output: "minecraft:silver_glazed_terracotta" },
+    "minecraft:lime_terracotta": { output: "minecraft:lime_glazed_terracotta" },
+    "minecraft:magenta_terracotta": { output: "minecraft:magenta_glazed_terracotta" },
+    "minecraft:mangrove_leaves": { output: "minecraft:leaf_litter" },
+    "minecraft:mangrove_log": { output: "minecraft:charcoal" },
+    "minecraft:mangrove_wood": { output: "minecraft:charcoal" },
+    "minecraft:mutton": { output: "minecraft:cooked_mutton" },
+    "minecraft:nether_brick": { output: "minecraft:cracked_nether_bricks" },
+    "minecraft:nether_gold_ore": { output: "minecraft:gold_ingot" },
+    "minecraft:netherrack": { output: "minecraft:netherbrick" },
+    "minecraft:oak_leaves": { output: "minecraft:leaf_litter" },
+    "minecraft:oak_log": { output: "minecraft:charcoal" },
+    "minecraft:oak_wood": { output: "minecraft:charcoal" },
+    "minecraft:orange_poplar_leaves": { output: "minecraft:leaf_litter" },
+    "minecraft:orange_terracotta": { output: "minecraft:orange_glazed_terracotta" },
+    "minecraft:pale_oak_leaves": { output: "minecraft:leaf_litter" },
+    "minecraft:pale_oak_log": { output: "minecraft:charcoal" },
+    "minecraft:pale_oak_wood": { output: "minecraft:charcoal" },
+    "minecraft:pink_terracotta": { output: "minecraft:pink_glazed_terracotta" },
+    "minecraft:polished_blackstone_bricks": { output: "minecraft:cracked_polished_blackstone_bricks" },
+    "minecraft:poplar_log": { output: "minecraft:charcoal" },
+    "minecraft:poplar_wood": { output: "minecraft:charcoal" },
+    "minecraft:porkchop": { output: "minecraft:cooked_porkchop" },
+    "minecraft:potato": { output: "minecraft:baked_potato" },
+    "minecraft:purple_terracotta": { output: "minecraft:purple_glazed_terracotta" },
+    "minecraft:quartz_block": { output: "minecraft:smooth_quartz" },
+    "minecraft:quartz_ore": { output: "minecraft:quartz" },
+    "minecraft:rabbit": { output: "minecraft:cooked_rabbit" },
+    "minecraft:raw_copper": { output: "minecraft:copper_ingot" },
+    "minecraft:raw_gold": { output: "minecraft:gold_ingot" },
+    "minecraft:raw_iron": { output: "minecraft:iron_ingot" },
+    "minecraft:red_poplar_leaves": { output: "minecraft:leaf_litter" },
+    "minecraft:red_sand": { output: "minecraft:glass" },
+    "minecraft:red_sandstone": { output: "minecraft:smooth_red_sandstone" },
+    "minecraft:red_terracotta": { output: "minecraft:red_glazed_terracotta" },
+    "minecraft:redstone_ore": { output: "minecraft:redstone" },
+    "minecraft:resin_clump": { output: "minecraft:resin_brick" },
+    "minecraft:salmon": { output: "minecraft:cooked_salmon" },
+    "minecraft:sand": { output: "minecraft:glass" },
+    "minecraft:sandstone": { output: "minecraft:smooth_sandstone" },
+    "minecraft:sea_pickle": { output: "minecraft:lime_dye" },
+    "minecraft:spruce_leaves": { output: "minecraft:leaf_litter" },
+    "minecraft:spruce_log": { output: "minecraft:charcoal" },
+    "minecraft:spruce_wood": { output: "minecraft:charcoal" },
+    "minecraft:stone": { output: "minecraft:smooth_stone" },
+    "minecraft:stone_bricks": { output: "minecraft:cracked_stone_bricks" },
+    "minecraft:stripped_acacia_log": { output: "minecraft:charcoal" },
+    "minecraft:stripped_acacia_wood": { output: "minecraft:charcoal" },
+    "minecraft:stripped_birch_log": { output: "minecraft:charcoal" },
+    "minecraft:stripped_birch_wood": { output: "minecraft:charcoal" },
+    "minecraft:stripped_cherry_log": { output: "minecraft:charcoal" },
+    "minecraft:stripped_cherry_wood": { output: "minecraft:charcoal" },
+    "minecraft:stripped_dark_oak_log": { output: "minecraft:charcoal" },
+    "minecraft:stripped_dark_oak_wood": { output: "minecraft:charcoal" },
+    "minecraft:stripped_jungle_log": { output: "minecraft:charcoal" },
+    "minecraft:stripped_jungle_wood": { output: "minecraft:charcoal" },
+    "minecraft:stripped_mangrove_log": { output: "minecraft:charcoal" },
+    "minecraft:stripped_mangrove_wood": { output: "minecraft:charcoal" },
+    "minecraft:stripped_oak_log": { output: "minecraft:charcoal" },
+    "minecraft:stripped_oak_wood": { output: "minecraft:charcoal" },
+    "minecraft:stripped_pale_oak_log": { output: "minecraft:charcoal" },
+    "minecraft:stripped_pale_oak_wood": { output: "minecraft:charcoal" },
+    "minecraft:stripped_poplar_log": { output: "minecraft:charcoal" },
+    "minecraft:stripped_poplar_wood": { output: "minecraft:charcoal" },
+    "minecraft:stripped_spruce_log": { output: "minecraft:charcoal" },
+    "minecraft:stripped_spruce_wood": { output: "minecraft:charcoal" },
+    "minecraft:wet_sponge": { output: "minecraft:sponge" },
+    "minecraft:white_terracotta": { output: "minecraft:white_glazed_terracotta" },
+    "minecraft:yellow_poplar_leaves": { output: "minecraft:leaf_litter" },
+    "minecraft:yellow_terracotta": { output: "minecraft:yellow_glazed_terracotta" },
+    // END vanilla furnace
 };
-/**
- * Armor and Tool Smelting – Automatically smelts armor pieces and tools back into their ingot forms.
- * 
- * Ores:
- * - Iron, Gold, Copper (Vanilla)
- * - Aetherium, Titanium (UtilityCraft: Ascendant Technology) 
- */
-{
-    const ingots = ['iron', 'gold', 'copper', 'titanium', 'aetherium'];
-    const armor = ['helmet', 'chestplate', 'leggings', 'boots'];
-    const tools = ['sword', 'pickaxe', 'axe', 'shovel', 'hoe'];
-
-    for (const ingot of ingots) {
-        const isCustomMetal = ingot === 'titanium' || ingot === 'aetherium';
-        const namespace = isCustomMetal ? 'utilitycraft' : 'minecraft';
-        const outputMaterialId = isCustomMetal ? ingot : `${ingot}_ingot`;
-
-        for (const piece of armor) {
-            // Armor items use 'golden_' prefix while the ingot item is 'gold_ingot'
-            const armorPrefix = ingot === 'gold' ? 'golden' : ingot;
-            const input = `${namespace}:${armorPrefix}_${piece}`;
-            const output = `${namespace}:${outputMaterialId}`;
-
-            if (!furnaceRecipesRegister[input]) {
-                furnaceRecipesRegister[input] = { output };
-            }
-        }
-
-        for (const tool of tools) {
-            const toolPrefix = ingot === 'gold' ? 'golden' : ingot;
-            const input = `${namespace}:${toolPrefix}_${tool}`;
-            const output = `${namespace}:${outputMaterialId}`;
-
-            if (!furnaceRecipesRegister[input]) {
-                furnaceRecipesRegister[input] = { output };
-            }
-        }
-
-    }
-}
 
 DoriosLib.registry.registerFurnaceRecipe(furnaceRecipesRegister);
 
@@ -537,7 +395,7 @@ DoriosLib.registry.registerFurnaceRecipe(furnaceRecipesRegister);
  * {
  *   "minecraft:stone": { "output": "minecraft:smooth_stone" },
  *   "utilitycraft:iron_dust|minecraft:coal": { "output": "utilitycraft:raw_steel", "required": 1, "secondary_required": 1, "amount": 1 },
- *   "minecraft:rotten_flesh": { "output": "strat:coagulated_blood" }
+ *   "example:raw_metal": { "output": "example:metal_ingot" }
  * }
  * ```
  *
@@ -582,7 +440,7 @@ import * as DoriosLib from "DoriosLib/index.js";
 // Add or replace furnace recipes through DoriosLib's world-load queue.
 const newRecipes = {
     "minecraft:stone": { output: "minecraft:smooth_stone" },
-    "minecraft:rotten_flesh": { output: "strat:coagulated_blood" },
+    "example:raw_metal": { output: "example:metal_ingot" },
     // This one replaces an existing recipe
     "minecraft:cobblestone": { output: "minecraft:deepslate" }
 };

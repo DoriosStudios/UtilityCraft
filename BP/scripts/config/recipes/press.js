@@ -64,7 +64,7 @@ const pressRecipesRegister = {
   // Extra
   "minecraft:packed_ice": { output: "minecraft:blue_ice", required: 9 },
   "minecraft:ice": { output: "minecraft:packed_ice", required: 9 },
-  "minecraft:string": { output: "minecraft:wool", required: 4 },
+  "minecraft:string": { output: "minecraft:white_wool", required: 4 },
   "minecraft:nether_wart": { output: "minecraft:nether_wart_block", required: 4 },
   "minecraft:magma_cream": { output: "minecraft:magma", required: 4 },
   "minecraft:slime_ball": { output: "minecraft:slime", required: 9 },

@@ -9,8 +9,7 @@
 		],
 		"key": {
 			"B": {
-				"item": "skull",
-				"data": 1
+				"item": "minecraft:wither_skeleton_skull"
 			},
 			"D": {
 				"item": "utilitycraft:blue_soil"
@@ -33,8 +32,7 @@
 		},
 		"unlock": [
 			{
-				"item": "minecraft:skull",
-				"data": 1
+				"item": "minecraft:wither_skeleton_skull"
 			},
 			{
 				"item": "utilitycraft:blue_soil"

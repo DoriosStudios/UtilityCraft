@@ -98,9 +98,9 @@ const sieveRecipesRegister = {
     { item: "minecraft:cherry_sapling", amount: 1, chance: 0.1 },
   ],
   "minecraft:grass_block": [
-    { item: "minecraft:red_flower", amount: 1, chance: 0.2 },
-    { item: "minecraft:yellow_flower", amount: 1, chance: 0.2 },
-    { item: "minecraft:double_plant", amount: 1, chance: 0.2 },
+    { item: "minecraft:poppy", amount: 1, chance: 0.2 },
+    { item: "minecraft:dandelion", amount: 1, chance: 0.2 },
+    { item: "minecraft:sunflower", amount: 1, chance: 0.2 },
     { item: "minecraft:torchflower", amount: 1, chance: 0.2 },
     { item: "minecraft:pitcher_plant", amount: 1, chance: 0.2 },
     { item: "minecraft:pink_petals", amount: 1, chance: 0.2 },

@@ -184,8 +184,9 @@ const crusherRecipesRegister = {
     'minecraft:melon_block': { output: 'minecraft:melon_slice', amount: 9 },
     'minecraft:snow': { output: 'minecraft:snowball', amount: 4 },
     // Leaves
-    "minecraft:leaves": { output: "minecraft:string", amount: 2 },
-    "minecraft:leaves2": { output: "minecraft:string", amount: 2 },
+    "minecraft:orange_poplar_leaves": { output: "minecraft:string", amount: 2 },
+    "minecraft:red_poplar_leaves": { output: "minecraft:string", amount: 2 },
+    "minecraft:yellow_poplar_leaves": { output: "minecraft:string", amount: 2 },
     "minecraft:oak_leaves": { output: "minecraft:string", amount: 2 },
     "minecraft:spruce_leaves": { output: "minecraft:string", amount: 2 },
     "minecraft:birch_leaves": { output: "minecraft:string", amount: 2 },
