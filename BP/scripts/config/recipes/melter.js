@@ -28,7 +28,8 @@ const melterRecipesRegister = {
     "minecraft:netherrack": { liquid: "lava", amount: 1000 },
     "minecraft:magma": { liquid: "lava", amount: 1000 },
     "minecraft:magma_cream": { liquid: "lava", amount: 250 },
-    "utilitycraft:lava_ball": { liquid: "lava", amount: 1000, cost: 100 }
+    "utilitycraft:lava_ball": { liquid: "lava", amount: 1000, cost: 100 },
+    "utilitycraft:water_ball": { liquid: "water", amount: 1000, cost: 10 }
 };
 
 DoriosLib.registry.registerMelterRecipe(melterRecipesRegister);

@@ -45,6 +45,10 @@ Gas Generators produce more power, and each mB of Hydrogen now provides more ene
 
 - Removed 160 recipes that consumed dye without changing the item's color.
 
+### Magmatic Chamber
+
+- Added **Water Ball** to the recipe book. The Magmatic Chamber turns one Water Ball into 1,000 mB of water for 10 DE.
+
 ## UI/UX
 
 - **Chemical Converter** and **Electrolyzer**

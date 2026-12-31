@@ -101,6 +101,15 @@
         }
       },
       {
+        "water_ball_9_strip@uc.liquid_recipe_strip": {
+          "$input_item_texture": "textures/items/misc/waterball",
+          "$input_item_name": "Water Ball",
+          "$liquid_texture": "textures/static/images/water",
+          "$liquid_flipbook_uv": [0, 0],
+          "$liquid_amount_text": "1000 mB"
+        }
+      },
+      {
         "addon_recipe_rows": {
           "type": "stack_panel",
           "size": [
