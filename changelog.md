@@ -49,6 +49,10 @@ Gas Generators produce more power, and each mB of Hydrogen now provides more ene
 
 - Added **Water Ball** to the recipe book. The Magmatic Chamber turns one Water Ball into 1,000 mB of water for 10 DE.
 
+### Seed Synthesizer
+
+- Use **Chorus Flower** to grow Chorus Fruit. The machine and its recipe book now accept only the flower as the input for this recipe.
+
 ## UI/UX
 
 - **Chemical Converter** and **Electrolyzer**

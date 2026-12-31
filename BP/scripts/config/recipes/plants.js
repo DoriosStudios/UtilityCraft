@@ -183,13 +183,6 @@ export const plantsData = {
             { item: 'minecraft:cherry_sapling', amount: 1, chance: 0.05 }
         ]
     },
-    'minecraft:chorus_fruit': {
-        cost: 8000,
-        drops: [
-            { item: 'minecraft:chorus_fruit', amount: [1, 2], chance: 1 },
-            { item: 'minecraft:chorus_flower', amount: 1, chance: 0.05 }
-        ]
-    },
     'minecraft:chorus_flower': {
         bonsai: {
             entityTypeId: 'utilitycraft:chorus_fruit',

@@ -987,27 +987,11 @@
               }
             },
             {
-              "chorus_fruit_toggle@uc.seed_input_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_name": "seed_plants_inputs",
-                "$toggle_index": 4,
-                "$toggle_default_state": false,
-                "$toggle_hover_text": "Chorus Fruit",
-                "$toggle_control_name": "seed_chorus_fruit_recipe",
-                "$recipe_icon": "textures/items/chorus_fruit",
-                "offset": [
-                  72,
-                  0
-                ]
-              }
-            },
-            {
               "chorus_flower_toggle@uc.seed_input_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_name": "seed_plants_inputs",
-                "$toggle_index": 5,
+                "$toggle_index": 4,
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Chorus Flower",
                 "$toggle_control_name": "seed_chorus_flower_recipe",
@@ -1015,7 +999,7 @@
                 "$slot_native_item": "uc.recipe_vanilla_block_chorus_flower",
                 "$recipe_icon": "textures/blocks/chorus_flower",
                 "offset": [
-                  90,
+                  72,
                   0
                 ]
               }
@@ -1025,11 +1009,27 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_name": "seed_plants_inputs",
-                "$toggle_index": 6,
+                "$toggle_index": 5,
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Kelp",
                 "$toggle_control_name": "seed_kelp_recipe",
                 "$recipe_icon": "textures/items/kelp",
+                "offset": [
+                  90,
+                  0
+                ]
+              }
+            },
+            {
+              "melon_seeds_toggle@uc.seed_input_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_name": "seed_plants_inputs",
+                "$toggle_index": 6,
+                "$toggle_default_state": false,
+                "$toggle_hover_text": "Melon Seeds",
+                "$toggle_control_name": "seed_melon_seeds_recipe",
+                "$recipe_icon": "textures/items/seeds_melon",
                 "offset": [
                   108,
                   0
@@ -1048,27 +1048,11 @@
           ],
           "controls": [
             {
-              "melon_seeds_toggle@uc.seed_input_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_name": "seed_plants_inputs",
-                "$toggle_index": 7,
-                "$toggle_default_state": false,
-                "$toggle_hover_text": "Melon Seeds",
-                "$toggle_control_name": "seed_melon_seeds_recipe",
-                "$recipe_icon": "textures/items/seeds_melon",
-                "offset": [
-                  0,
-                  0
-                ]
-              }
-            },
-            {
               "red_mushroom_toggle@uc.seed_input_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_name": "seed_plants_inputs",
-                "$toggle_index": 8,
+                "$toggle_index": 7,
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Red Mushroom",
                 "$toggle_control_name": "seed_red_mushroom_recipe",
@@ -1076,7 +1060,7 @@
                 "$slot_native_item": "uc.recipe_vanilla_block_red_mushroom",
                 "$recipe_icon": "textures/blocks/mushroom_red",
                 "offset": [
-                  18,
+                  0,
                   0
                 ]
               }
@@ -1086,7 +1070,7 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_name": "seed_plants_inputs",
-                "$toggle_index": 9,
+                "$toggle_index": 8,
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Brown Mushroom",
                 "$toggle_control_name": "seed_brown_mushroom_recipe",
@@ -1094,7 +1078,7 @@
                 "$slot_native_item": "uc.recipe_vanilla_block_brown_mushroom",
                 "$recipe_icon": "textures/blocks/mushroom_brown",
                 "offset": [
-                  36,
+                  18,
                   0
                 ]
               }
@@ -1104,13 +1088,13 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_name": "seed_plants_inputs",
-                "$toggle_index": 10,
+                "$toggle_index": 9,
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Nether Wart",
                 "$toggle_control_name": "seed_nether_wart_recipe",
                 "$recipe_icon": "textures/items/nether_wart",
                 "offset": [
-                  54,
+                  36,
                   0
                 ]
               }
@@ -1120,13 +1104,13 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_name": "seed_plants_inputs",
-                "$toggle_index": 11,
+                "$toggle_index": 10,
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Potato",
                 "$toggle_control_name": "seed_potato_recipe",
                 "$recipe_icon": "textures/items/potato",
                 "offset": [
-                  72,
+                  54,
                   0
                 ]
               }
@@ -1136,13 +1120,13 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_name": "seed_plants_inputs",
-                "$toggle_index": 12,
+                "$toggle_index": 11,
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Pumpkin Seeds",
                 "$toggle_control_name": "seed_pumpkin_seeds_recipe",
                 "$recipe_icon": "textures/items/seeds_pumpkin",
                 "offset": [
-                  90,
+                  72,
                   0
                 ]
               }
@@ -1152,11 +1136,27 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_name": "seed_plants_inputs",
-                "$toggle_index": 13,
+                "$toggle_index": 12,
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Sugar Cane",
                 "$toggle_control_name": "seed_sugar_cane_recipe",
                 "$recipe_icon": "textures/items/reeds",
+                "offset": [
+                  90,
+                  0
+                ]
+              }
+            },
+            {
+              "sweet_berries_toggle@uc.seed_input_toggle": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "$toggle_name": "seed_plants_inputs",
+                "$toggle_index": 13,
+                "$toggle_default_state": false,
+                "$toggle_hover_text": "Sweet Berries",
+                "$toggle_control_name": "seed_sweet_berries_recipe",
+                "$recipe_icon": "textures/items/sweet_berries",
                 "offset": [
                   108,
                   0
@@ -1175,33 +1175,17 @@
           ],
           "controls": [
             {
-              "sweet_berries_toggle@uc.seed_input_toggle": {
+              "wheat_seeds_toggle@uc.seed_input_toggle": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_name": "seed_plants_inputs",
                 "$toggle_index": 14,
                 "$toggle_default_state": false,
-                "$toggle_hover_text": "Sweet Berries",
-                "$toggle_control_name": "seed_sweet_berries_recipe",
-                "$recipe_icon": "textures/items/sweet_berries",
-                "offset": [
-                  0,
-                  0
-                ]
-              }
-            },
-            {
-              "wheat_seeds_toggle@uc.seed_input_toggle": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "$toggle_name": "seed_plants_inputs",
-                "$toggle_index": 15,
-                "$toggle_default_state": false,
                 "$toggle_hover_text": "Wheat Seeds",
                 "$toggle_control_name": "seed_wheat_seeds_recipe",
                 "$recipe_icon": "textures/items/seeds_wheat",
                 "offset": [
-                  18,
+                  0,
                   0
                 ]
               }
@@ -1211,7 +1195,7 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_name": "seed_plants_inputs",
-                "$toggle_index": 16,
+                "$toggle_index": 15,
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Poppy",
                 "$toggle_control_name": "seed_poppy_recipe",
@@ -1219,7 +1203,7 @@
                 "$slot_native_item": "uc.recipe_vanilla_block_poppy",
                 "$recipe_icon": "textures/blocks/flower_rose",
                 "offset": [
-                  36,
+                  18,
                   0
                 ]
               }
@@ -1229,13 +1213,13 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_name": "seed_plants_inputs",
-                "$toggle_index": 17,
+                "$toggle_index": 16,
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Glow Berries",
                 "$toggle_control_name": "seed_glow_berries_recipe",
                 "$recipe_icon": "textures/items/glow_berries",
                 "offset": [
-                  54,
+                  36,
                   0
                 ]
               }
@@ -1245,12 +1229,15 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "$toggle_name": "seed_plants_inputs",
-                "$toggle_index": 18,
+                "$toggle_index": 17,
                 "$toggle_default_state": false,
                 "$toggle_hover_text": "Sea Pickle",
                 "$toggle_control_name": "seed_sea_pickle_recipe",
                 "$recipe_icon": "textures/items/sea_pickle",
-                "offset": [72, 0]
+                "offset": [
+                  54,
+                  0
+                ]
               }
             }
           ]
@@ -1303,9 +1290,6 @@
             },
             {
               "carrot_results@uc.seed_carrot_results": {}
-            },
-            {
-              "chorus_fruit_results@uc.seed_chorus_fruit_results": {}
             },
             {
               "chorus_flower_results@uc.seed_chorus_flower_results": {}
@@ -3361,54 +3345,6 @@
           "$result_item_texture": "textures/items/carrot_golden",
           "$result_item_name": "Golden Carrot",
           "$result_chance_text": "10%%",
-          "$result_amount_text": "x1"
-        }
-      },
-      {
-        "addon_recipe_rows": {
-          "type": "stack_panel",
-          "size": [
-            126,
-            "100%c"
-          ],
-          "orientation": "vertical",
-          "controls": []
-        }
-      }
-    ]
-  },
-  "seed_chorus_fruit_results": {
-    "type": "stack_panel",
-    "size": [
-      126,
-      "100%c"
-    ],
-    "orientation": "vertical",
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "seed_chorus_fruit_recipe",
-        "source_property_name": "#toggle_state",
-        "target_property_name": "#visible",
-        "resolve_sibling_scope": false
-      }
-    ],
-    "controls": [
-      {
-        "chorus_fruit_0_strip@uc.seed_drop_result_strip": {
-          "$result_item_texture": "textures/items/chorus_fruit",
-          "$result_item_name": "Chorus Fruit",
-          "$result_chance_text": "100%%",
-          "$result_amount_text": "x1-2"
-        }
-      },
-      {
-        "chorus_flower_1_strip@uc.seed_drop_result_strip": {
-          "$result_item_control": "uc.recipe_result_native_icon",
-          "$slot_native_item": "uc.recipe_vanilla_block_chorus_flower",
-          "$result_item_texture": "textures/blocks/chorus_flower",
-          "$result_item_name": "Chorus Flower",
-          "$result_chance_text": "5%%",
           "$result_amount_text": "x1"
         }
       },
