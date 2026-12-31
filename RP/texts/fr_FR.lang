@@ -326,16 +326,16 @@ tile.utilitycraft:ultimate_furnator.tooltip=§r §7 Débit : 4 kDE/t\n§o§9@Ut
 entity.utilitycraft:gas_generator.name=Générateur de gaz
 
 tile.utilitycraft:basic_gas_generator.name=Générateur de gaz de base
-tile.utilitycraft:basic_gas_generator.tooltip=§r §7 Taux : 50 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:basic_gas_generator.tooltip=§r §7 Méthane : 50 DE/t\n §7 Hydrogène : 25 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:advanced_gas_generator.name=Générateur de gaz avancé
-tile.utilitycraft:advanced_gas_generator.tooltip=§r §7 Taux : 200 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:advanced_gas_generator.tooltip=§r §7 Méthane : 200 DE/t\n §7 Hydrogène : 100 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:expert_gas_generator.name=Générateur de gaz expert
-tile.utilitycraft:expert_gas_generator.tooltip=§r §7 Taux : 800 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:expert_gas_generator.tooltip=§r §7 Méthane : 800 DE/t\n §7 Hydrogène : 400 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:ultimate_gas_generator.name=Générateur de gaz ultime
-tile.utilitycraft:ultimate_gas_generator.tooltip=§r §7 Taux : 5 kDE/t\n§o§9@UtilityCraft
+tile.utilitycraft:ultimate_gas_generator.tooltip=§r §7 Méthane : 5000 DE/t\n §7 Hydrogène : 2500 DE/t\n§o§9@UtilityCraft
 
 entity.utilitycraft:magmator.name=Magmateur
 
@@ -2697,7 +2697,7 @@ ui.utilitycraft:io.block_breaker.items=Modes d'E/S :\n§r- §8Par défaut\n§r-
 ui.utilitycraft:info.block_placer=Utilise §sDorios Energy§8 pour placer un bloc valide dans un espace vide juste devant. Chaque opération consomme un élément.\n\n§8Emplacements :\n- §9Bloc d'entrée§8: bloc à placer.\n\n§8Mises à niveau acceptées :\n§d §8(8), §d §8(8)
 ui.utilitycraft:io.block_placer.items=Modes d'E/S :\n§r- §8Par défaut\n§r- §9Bloc d'entrée\n§r- §eDésactivé
 
-ui.utilitycraft:info.chemical_converter=§8Combine les entrées d'articles, de liquides et de gaz en un gaz. Les entrées non utilisées par la recette doivent être vides. Une poussière de charbon de bois et de l'hydrogène 1,000 mB produisent du 1,000 mB méthane pour 256 kDE. Les modules complémentaires peuvent enregistrer des recettes supplémentaires. Prend en charge les mises à niveau de vitesse et d’énergie.
+ui.utilitycraft:info.chemical_converter=§8Combine objets, liquides et gaz pour produire un gaz. Laissez les entrées inutilisées vides. Les extensions peuvent ajouter des recettes. Accepte les améliorations de vitesse et d’énergie.\n\n§8Poussière de charbon de bois ×4 + 125 mB Hydrogène\n§8→ 125 mB Méthane\n§8Coût de base : 32 kDE
 ui.utilitycraft:io.chemical_converter.gases=Modes d'E/S gaz :\n§r- §8Par défaut\n§r- §1Entrée\n§r- §cSortie\n§r- §6Entrée de vidange\n§r- §eDésactivé
 ui.utilitycraft:io.chemical_converter.items=Modes d'E/S de l'élément :\n§r- §8Par défaut\n§r- §9Entrée\n§r- §eDésactivé
 ui.utilitycraft:io.chemical_converter.liquids=Modes d'E/S liquide :\n§r- §8Par défaut\n§r- §bEntrée\n§r- §cEntrée de vidange\n§r- §eDésactivé
@@ -2748,7 +2748,7 @@ ui.utilitycraft:info.battery=Stocke §sDorios Energy§8 reçu d'un réseau d'én
 ui.utilitycraft:info.furnator=Consomme du combustible solide enregistré pour générer §sDorios Energy§8. Un article est consommé lorsqu’un nouveau cycle du combustible démarre ; son énergie restante est préservée si le stockage est plein.\n\n§8Emplacements :\n- §vEntrée combustible§8: combustible solide.
 ui.utilitycraft:io.furnator.items=Modes d'E/S :\n§r- §8Par défaut\n§r- §vEntrée de carburant\n§r- §eDésactivé
 
-ui.utilitycraft:info.gas_generator=§8Consomme du gaz pour générer §sDorios Energy§8. La production s’arrête lorsque le stockage d’énergie est plein.\n\n§8Carburants :\n- §gHydrogène§8: 50% de la puissance maximale.\n- §gMéthane§8: 100% du débit maximum.\n\n§8Le taux indiqué sur le bloc utilise du méthane. Un seul type de gaz convient à la fois ; videz le réservoir avant de changer.\n\n§8Emplacements :\n- §vGaz Combustible§8: entrée gaz combustible.
+ui.utilitycraft:info.gas_generator=§8Produit de l’énergie §sDorios Energy§8 à partir d’un seul gaz à la fois. Videz le réservoir avant de changer de gaz. La production s’arrête quand le stockage d’énergie est plein.\n\n§gHydrogène§8 : 600 DE/mB (50%)\n§gMéthane§8 : 1536 DE/mB (100%)\n\n§vEntrée de gaz§8 : Hydrogène / Méthane
 ui.utilitycraft:io.gas_generator.gases=Modes d'E/S gaz :\n§r- §8Par défaut\n§r- §vGaz combustible\n§r- §eDésactivé
 
 ui.utilitycraft:info.magmator=Consomme de la lave §g§8 de son réservoir pour générer de l'énergie §sDorios§8. Chaque mB de lave fournit 100 DEet la génération s'arrête lorsque le stockage d'énergie est plein.\n\n§8Emplacements :\n- §vLave Combustible§8: entrée de carburant liquide.

@@ -34,7 +34,7 @@
 					"energy_cap": 80000,
 					"gas_cap": 32000,
 					"gas_types": 1,
-					"rate_speed_base": 32
+					"rate_speed_base": 50
 				}
 			},
 			"minecraft:geometry": "minecraft:geometry.full_block",

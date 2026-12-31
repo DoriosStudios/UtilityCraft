@@ -326,16 +326,16 @@ tile.utilitycraft:ultimate_furnator.tooltip=§r §7 Скорость: 4 kDE/t\n�
 entity.utilitycraft:gas_generator.name=Газовый генератор
 
 tile.utilitycraft:basic_gas_generator.name=Базовый газовый генератор
-tile.utilitycraft:basic_gas_generator.tooltip=§r §7 Скорость: 50 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:basic_gas_generator.tooltip=§r §7 Метан: 50 DE/t\n §7 Водород: 25 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:advanced_gas_generator.name=Усовершенствованный газовый генератор
-tile.utilitycraft:advanced_gas_generator.tooltip=§r §7 Скорость: 200 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:advanced_gas_generator.tooltip=§r §7 Метан: 200 DE/t\n §7 Водород: 100 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:expert_gas_generator.name=Генератор экспертного газа
-tile.utilitycraft:expert_gas_generator.tooltip=§r §7 Скорость: 800 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:expert_gas_generator.tooltip=§r §7 Метан: 800 DE/t\n §7 Водород: 400 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:ultimate_gas_generator.name=Генератор газа Предельный
-tile.utilitycraft:ultimate_gas_generator.tooltip=§r §7 Скорость: 5 kDE/t\n§o§9@UtilityCraft
+tile.utilitycraft:ultimate_gas_generator.tooltip=§r §7 Метан: 5000 DE/t\n §7 Водород: 2500 DE/t\n§o§9@UtilityCraft
 
 entity.utilitycraft:magmator.name=Магматор
 
@@ -2697,7 +2697,7 @@ ui.utilitycraft:io.block_breaker.items=Режимы ввода/вывода:\n§
 ui.utilitycraft:info.block_placer=Использует §sDorios Energy§8 для размещения одного допустимого блока в пустом месте прямо перед ним. Каждая операция потребляет один элемент.\n\n§8Слоты:\n- §9Блок ввода§8: блок для размещения.\n\n§8Принимаемые обновления:\n§d §8(8), §d §8(8)
 ui.utilitycraft:io.block_placer.items=Режимы ввода/вывода:\n§r- §8По умолчанию\n§r- §9Блоковый ввод\n§r- §eОтключено
 
-ui.utilitycraft:info.chemical_converter=§8Объединяет входные предметы, жидкость и газ в газ. Входные данные, не используемые рецептом, должны быть пустыми. Одна угольная пыль и 1,000 mB Водород производят 1,000 mB Метан для 256 kDE. Аддоны могут регистрировать дополнительные рецепты. Поддерживает обновления скорости и энергии.
+ui.utilitycraft:info.chemical_converter=§8Производит газ из предметов, жидкостей и газов. Оставьте неиспользуемые входы пустыми. Дополнения могут добавлять рецепты. Поддерживает улучшения скорости и энергоэффективности.\n\n§8Угольная пыль ×4 + 125 mB Водород\n§8→ 125 mB Метан\n§8Базовые затраты: 32 kDE
 ui.utilitycraft:io.chemical_converter.gases=Режимы газового ввода/вывода:\n§r- §8По умолчанию\n§r- §1Вход\n§r- §cВыход\n§r- §6Дренажный вход\n§r- §eОтключено
 ui.utilitycraft:io.chemical_converter.items=Режимы ввода-вывода элемента:\n§r- §8По умолчанию\n§r- §9Ввод\n§r- §eОтключено
 ui.utilitycraft:io.chemical_converter.liquids=Режимы жидкостного ввода-вывода:\n§r- §8По умолчанию\n§r- §bВход\n§r- §cСток Вход\n§r- §eОтключено
@@ -2748,7 +2748,7 @@ ui.utilitycraft:info.battery=Сохраняет §sDorios Energy§8, получ�
 ui.utilitycraft:info.furnator=Потребляет зарегистрированное твердое топливо для производства §sDorios Energy§8. Один предмет расходуется при запуске нового топливного цикла; оставшаяся энергия сохраняется, если хранилище заполняется.\n\n§8Слоты:\n- §vВход топлива§8: твердое топливо.
 ui.utilitycraft:io.furnator.items=Режимы ввода/вывода:\n§r- §8По умолчанию\n§r- §vВвод топлива\n§r- §eОтключено
 
-ui.utilitycraft:info.gas_generator=§8Потребляет газ для генерации §sDorios Energy§8. Генерация приостанавливается, когда хранилище энергии заполнено.\n\n§8Топливо:\n- §gВодород§8: 50 % от максимальной мощности.\n- §gМетан§8: 100 % от максимальной мощности.\n\n§8Скорость, указанная в блоке, использует метан. Одновременно подходит только один тип газа; перед переключением опорожните бак.\n\n§8Слоты:\n- §vГазовое топливо§8: ввод газового топлива.
+ui.utilitycraft:info.gas_generator=§8Вырабатывает §sDorios Energy§8 из одного вида газа. Перед сменой газа опустошите бак. Когда хранилище энергии заполнено, выработка останавливается.\n\n§gВодород§8: 600 DE/mB (50%)\n§gМетан§8: 1536 DE/mB (100%)\n\n§vВход газа§8: Водород / Метан
 ui.utilitycraft:io.gas_generator.gases=Режимы газового ввода/вывода:\n§r- §8По умолчанию\n§r- §vГазовое топливо\n§r- §eОтключено
 
 ui.utilitycraft:info.magmator=Потребляет §gлавы§8 из своего резервуара, чтобы произвести §sDorios Energy§8. Каждый mB лавы обеспечивает 100 DE, и генерация приостанавливается, когда хранилище энергии заполнено.\n\n§8Слоты:\n- §vЛавовое топливо§8: ввод жидкого топлива.

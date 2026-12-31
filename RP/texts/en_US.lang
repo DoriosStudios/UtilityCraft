@@ -326,16 +326,16 @@ tile.utilitycraft:ultimate_furnator.tooltip=§r §7 Rate: 4 kDE/t\n§o§9@Utilit
 entity.utilitycraft:gas_generator.name=Gas Generator
 
 tile.utilitycraft:basic_gas_generator.name=Basic Gas Generator
-tile.utilitycraft:basic_gas_generator.tooltip=§r §7 Rate: 50 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:basic_gas_generator.tooltip=§r §7 Methane: 50 DE/t\n §7 Hydrogen: 25 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:advanced_gas_generator.name=Advanced Gas Generator
-tile.utilitycraft:advanced_gas_generator.tooltip=§r §7 Rate: 200 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:advanced_gas_generator.tooltip=§r §7 Methane: 200 DE/t\n §7 Hydrogen: 100 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:expert_gas_generator.name=Expert Gas Generator
-tile.utilitycraft:expert_gas_generator.tooltip=§r §7 Rate: 800 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:expert_gas_generator.tooltip=§r §7 Methane: 800 DE/t\n §7 Hydrogen: 400 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:ultimate_gas_generator.name=Ultimate Gas Generator
-tile.utilitycraft:ultimate_gas_generator.tooltip=§r §7 Rate: 5 kDE/t\n§o§9@UtilityCraft
+tile.utilitycraft:ultimate_gas_generator.tooltip=§r §7 Methane: 5000 DE/t\n §7 Hydrogen: 2500 DE/t\n§o§9@UtilityCraft
 
 entity.utilitycraft:magmator.name=Magmator
 
@@ -2697,7 +2697,7 @@ ui.utilitycraft:io.block_breaker.items=I/O Modes:\n§r- §8Default\n§r- §bPick
 ui.utilitycraft:info.block_placer=Uses §sDorios Energy§8 to place one valid block into an empty space directly in front. Each operation consumes one item.\n\n§8Slots:\n- §9Block Input§8: block to place.\n\n§8Accepted Upgrades:\n§d §8(8), §d §8(8)
 ui.utilitycraft:io.block_placer.items=I/O Modes:\n§r- §8Default\n§r- §9Block Input\n§r- §eDisabled
 
-ui.utilitycraft:info.chemical_converter=§8Combines item, liquid and gas inputs into a gas. Inputs unused by the recipe must be empty. One Charcoal Dust and 1,000 mB Hydrogen produce 1,000 mB Methane for 256 kDE. Addons can register additional recipes. Supports Speed and Energy upgrades.
+ui.utilitycraft:info.chemical_converter=§8Combines item, liquid and gas inputs to produce gas. Leave unused inputs empty. Add-ons can supply more recipes. Supports Speed and Energy upgrades.\n\n§8Charcoal Dust ×4 + 125 mB Hydrogen\n§8→ 125 mB Methane\n§8Base cost: 32 kDE
 ui.utilitycraft:io.chemical_converter.gases=Gas I/O modes:\n§r- §8Default\n§r- §1Input\n§r- §cOutput\n§r- §6Drain Input\n§r- §eDisabled
 ui.utilitycraft:io.chemical_converter.items=Item I/O modes:\n§r- §8Default\n§r- §9Input\n§r- §eDisabled
 ui.utilitycraft:io.chemical_converter.liquids=Liquid I/O modes:\n§r- §8Default\n§r- §bInput\n§r- §cDrain Input\n§r- §eDisabled
@@ -2748,7 +2748,7 @@ ui.utilitycraft:info.battery=Stores §sDorios Energy§8 received from a connecte
 ui.utilitycraft:info.furnator=Consumes registered solid fuel to generate §sDorios Energy§8. One item is consumed when a new fuel cycle starts; its remaining energy is preserved if storage becomes full.\n\n§8Slots:\n- §vFuel Input§8: solid fuel.
 ui.utilitycraft:io.furnator.items=I/O Modes:\n§r- §8Default\n§r- §vFuel Input\n§r- §eDisabled
 
-ui.utilitycraft:info.gas_generator=§8Consumes gas to generate §sDorios Energy§8. Generation pauses when energy storage is full.\n\n§8Fuels:\n- §gHydrogen§8: 50% of maximum output.\n- §gMethane§8: 100% of maximum output.\n\n§8The rate shown on the block uses Methane. Only one gas type fits at a time; empty the tank before switching.\n\n§8Slots:\n- §vGas Fuel§8: gas fuel input.
+ui.utilitycraft:info.gas_generator=§8Generates §sDorios Energy§8 from one gas at a time. Empty the tank before switching gases. Generation pauses when the energy buffer is full.\n\n§gHydrogen§8: 600 DE/mB (50%)\n§gMethane§8: 1536 DE/mB (100%)\n\n§vGas input§8: Hydrogen / Methane
 ui.utilitycraft:io.gas_generator.gases=Gas I/O modes:\n§r- §8Default\n§r- §vGas Fuel\n§r- §eDisabled
 
 ui.utilitycraft:info.magmator=Consumes §glava§8 from its tank to generate §sDorios Energy§8. Each mB of lava provides 100 DE, and generation pauses when energy storage is full.\n\n§8Slots:\n- §vLava Fuel§8: liquid fuel input.

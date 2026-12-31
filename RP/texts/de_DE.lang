@@ -326,16 +326,16 @@ tile.utilitycraft:ultimate_furnator.tooltip=§r §7 Preis: 4 kDE/t\n§o§9@Utili
 entity.utilitycraft:gas_generator.name=Gasgenerator
 
 tile.utilitycraft:basic_gas_generator.name=Basis-Gasgenerator
-tile.utilitycraft:basic_gas_generator.tooltip=§r §7 Tarif: 50 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:basic_gas_generator.tooltip=§r §7 Methan: 50 DE/t\n §7 Wasserstoff: 25 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:advanced_gas_generator.name=Fortschrittlicher Gasgenerator
-tile.utilitycraft:advanced_gas_generator.tooltip=§r §7 Preis: 200 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:advanced_gas_generator.tooltip=§r §7 Methan: 200 DE/t\n §7 Wasserstoff: 100 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:expert_gas_generator.name=Experten Gasgenerator
-tile.utilitycraft:expert_gas_generator.tooltip=§r §7 Tarif: 800 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:expert_gas_generator.tooltip=§r §7 Methan: 800 DE/t\n §7 Wasserstoff: 400 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:ultimate_gas_generator.name=Ultimativer Gasgenerator
-tile.utilitycraft:ultimate_gas_generator.tooltip=§r §7 Rate: 5 kDE/t\n§o§9@UtilityCraft
+tile.utilitycraft:ultimate_gas_generator.tooltip=§r §7 Methan: 5000 DE/t\n §7 Wasserstoff: 2500 DE/t\n§o§9@UtilityCraft
 
 entity.utilitycraft:magmator.name=Magmator
 
@@ -2697,7 +2697,7 @@ ui.utilitycraft:io.block_breaker.items=E/A-Modi:\n§r- §8Standard\n§r- §bSpit
 ui.utilitycraft:info.block_placer=Verwendet §sDorios Energy§8, um einen gültigen Block in einem leeren Raum direkt davor zu platzieren. Jeder Vorgang verbraucht ein Element.\n\n§8Steckplätze:\n- §9Blockeingang§8: Block zum Platzieren.\n\n§8Akzeptierte Verbesserungen:\n§d §8(8), §d §8(8)
 ui.utilitycraft:io.block_placer.items=E/A-Modi:\n§r- §8Standard\n§r- §9Blockeingang\n§r- §eDeaktiviert
 
-ui.utilitycraft:info.chemical_converter=§8Kombiniert Artikel-, Flüssigkeits- und Gaseinträge zu einem Gas. Vom Rezept nicht verwendete Eingaben müssen leer sein. Ein Kohlestaub und 1,000 mB Wasserstoff produzieren 1,000 mB Methan für 256 kDE. Add-ons können zusätzliche Rezepte registrieren. Unterstützt Geschwindigkeits- und Energie-Verbesserungen.
+ui.utilitycraft:info.chemical_converter=§8Kombiniert Gegenstände, Flüssigkeiten und Gase, um Gas zu erzeugen. Unbenutzte Eingänge müssen leer bleiben. Add-ons können Rezepte hinzufügen. Unterstützt Geschwindigkeits- und Energieverbesserungen.\n\n§8Kohlestaub ×4 + 125 mB Wasserstoff\n§8→ 125 mB Methan\n§8Grundkosten: 32 kDE
 ui.utilitycraft:io.chemical_converter.gases=Gas-E/A-Modi:\n§r- §8Standard\n§r- §1Eingang\n§r- §cAusgang\n§r- §6Ablasseingang\n§r- §eDeaktiviert
 ui.utilitycraft:io.chemical_converter.items=Element-E/A-Modi:\n§r- §8Standard\n§r- §9Eingang\n§r- §eDeaktiviert
 ui.utilitycraft:io.chemical_converter.liquids=Flüssigkeits-E/A-Modi:\n§r- §8Standard\n§r- §bEingang\n§r- §cDrain-Eingang\n§r- §eDeaktiviert
@@ -2748,7 +2748,7 @@ ui.utilitycraft:info.battery=Speichert §sDorios Energy§8, das von einem angesc
 ui.utilitycraft:info.furnator=Verbraucht registrierten festen Brennstoff, um §sDorios Energy§8zu erzeugen. Ein Artikel wird verbraucht, wenn ein neuer Brennstoffkreislauf beginnt; Die verbleibende Energie bleibt erhalten, wenn der Speicher voll ist.\n\n§8Steckplätze:\n- §vBrennstoffzufuhr§8: Festbrennstoff.
 ui.utilitycraft:io.furnator.items=E/A-Modi:\n§r- §8Standard\n§r- §vKraftstoffeingang\n§r- §eDeaktiviert
 
-ui.utilitycraft:info.gas_generator=§8Verbraucht Gas zur Erzeugung von §sDorios Energy§8. Die Erzeugung pausiert, wenn der Energiespeicher voll ist.\n\n§8Kraftstoffe:\n- §gWasserstoff§8: 50 % der maximalen Leistung.\n- §gMethan§8: 100 % der maximalen Leistung.\n\n§8Der auf dem Block angegebene Leistung verwendet Methan. Es passt immer nur eine Gasart; Leeren Sie den Tank, bevor Sie wechseln.\n\n§8Steckplätze:\n- §vGasbrennstoff§8: Gasbrennstoffeingang.
+ui.utilitycraft:info.gas_generator=§8Erzeugt §sDorios Energy§8 aus einer Gasart. Leere den Tank vor dem Gaswechsel. Bei vollem Energiespeicher pausiert die Erzeugung.\n\n§gWasserstoff§8: 600 DE/mB (50%)\n§gMethan§8: 1536 DE/mB (100%)\n\n§vGaseingang§8: Wasserstoff / Methan
 ui.utilitycraft:io.gas_generator.gases=Gas-E/A-Modi:\n§r- §8Standard\n§r- §vGaskraftstoff\n§r- §eDeaktiviert
 
 ui.utilitycraft:info.magmator=Verbraucht §gLava§8 aus seinem Tank, um §sDorios-Energie§8zu erzeugen. Jedes mB Lava liefert 100 DEund die Erzeugung wird unterbrochen, wenn der Energiespeicher voll ist.\n\n§8Steckplätze:\n- §vLava Brennstoff§8: Flüssigbrennstoffeingang.

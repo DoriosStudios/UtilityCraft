@@ -326,16 +326,16 @@ tile.utilitycraft:ultimate_furnator.tooltip=§r §7 速率：4 kDE/t\n§o§9@Uti
 entity.utilitycraft:gas_generator.name=气体发生器
 
 tile.utilitycraft:basic_gas_generator.name=基本气体发生器
-tile.utilitycraft:basic_gas_generator.tooltip=§r §7 速率： 50 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:basic_gas_generator.tooltip=§r §7 甲烷：50 DE/t\n §7 氢气：25 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:advanced_gas_generator.name=高级气体发生器
-tile.utilitycraft:advanced_gas_generator.tooltip=§r §7 速率： 200 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:advanced_gas_generator.tooltip=§r §7 甲烷：200 DE/t\n §7 氢气：100 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:expert_gas_generator.name=专家气体发生器
-tile.utilitycraft:expert_gas_generator.tooltip=§r §7 速率： 800 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:expert_gas_generator.tooltip=§r §7 甲烷：800 DE/t\n §7 氢气：400 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:ultimate_gas_generator.name=终极气体发生器
-tile.utilitycraft:ultimate_gas_generator.tooltip=§r §7 速率： 5 kDE/t\n§o§9@UtilityCraft
+tile.utilitycraft:ultimate_gas_generator.tooltip=§r §7 甲烷：5000 DE/t\n §7 氢气：2500 DE/t\n§o§9@UtilityCraft
 
 entity.utilitycraft:magmator.name=岩浆发电机
 
@@ -2697,7 +2697,7 @@ ui.utilitycraft:io.block_breaker.items=I/O模式：\n§r- §8默认\n§r- §b镐
 ui.utilitycraft:info.block_placer=消耗§sDorios能源§8将一个有效方块放置到正前方的空位中。每次操作消耗一个物品。\n\n§8槽位：\n- §9方块输入§8：要放置的方块。\n\n§8可接受的升级：\n§d §8(8)、§d §8(8)
 ui.utilitycraft:io.block_placer.items=I/O模式：\n§r- §8默认\n§r- §9方块输入\n§r- §e禁用
 
-ui.utilitycraft:info.chemical_converter=§8将物品、液体和气体输入组合成气体。配方未使用的输入必须为空。一种木炭粉和 1,000 mB 氢气产生 1,000 mB 甲烷，用于 256 kDE。插件可以注册额外的配方。支持速度和能量升级。
+ui.utilitycraft:info.chemical_converter=§8将物品、液体和气体转化为气体。请将配方中未使用的输入槽留空。附加包可添加配方。支持速度和能量升级。\n\n§8木炭粉 ×4 + 125 mB 氢气\n§8→ 125 mB 甲烷\n§8基础能耗：32 kDE
 ui.utilitycraft:io.chemical_converter.gases=气体 I/O 模式：\n§r- §8默认\n§r- §1输入\n§r- §c输出\n§r- §6漏极输入\n§r- §e已禁用
 ui.utilitycraft:io.chemical_converter.items=项目 I/O 模式：\n§r- §8默认\n§r- §9输入\n§r- §e禁用
 ui.utilitycraft:io.chemical_converter.liquids=液体 I/O 模式：\n§r- §8默认\n§r- §b输入\n§r- §c漏极输入\n§r- §e禁用
@@ -2748,7 +2748,7 @@ ui.utilitycraft:info.battery=存储从连接的能源网络接收的§sDorios能
 ui.utilitycraft:info.furnator=消耗已注册的固体燃料来生成§sDorios能源§8。新的燃料循环开始时消耗一个物品；如果存储已满，剩余能量会被保留。\n\n§8槽位：\n- §v燃料输入§8：固体燃料。
 ui.utilitycraft:io.furnator.items=I/O模式：\n§r- §8默认\n§r- §v燃料输入\n§r- §e禁用
 
-ui.utilitycraft:info.gas_generator=§8消耗天然气来生成 §sDorios Energy§8。当能量存储已满时，发电会暂停。\n\n§8燃料：\n- §g氢气§8：最大输出的 50%。\n- §g甲烷§8：最大输出的 100%。\n\n§8块上显示的速率使用甲烷。一次仅适合一种气体类型；切换前清空水箱。\n\n§8插槽：\n- §v气体燃料§8：气体燃料输入。
+ui.utilitycraft:info.gas_generator=§8每次使用一种气体产生 §sDorios Energy§8。更换气体前请清空储罐。储能已满时暂停发电。\n\n§g氢气§8：600 DE/mB (50%)\n§g甲烷§8：1536 DE/mB (100%)\n\n§v气体输入§8：氢气 / 甲烷
 ui.utilitycraft:io.gas_generator.gases=气体 I/O 模式：\n§r- §8默认\n§r- §v气体燃料\n§r- §e禁用
 
 ui.utilitycraft:info.magmator=消耗储罐中的§g熔岩§8来生成§sDorios能源§8。每mB熔岩提供100DE，能量存储满时暂停发电。\n\n§8槽位：\n- §v熔岩燃料§8：液体燃料输入。

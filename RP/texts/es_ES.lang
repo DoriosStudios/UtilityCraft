@@ -326,16 +326,16 @@ tile.utilitycraft:ultimate_furnator.tooltip=§r §7 Velocidad: 4 kDE/t\n§o§9@U
 entity.utilitycraft:gas_generator.name=Generador de gas
 
 tile.utilitycraft:basic_gas_generator.name=Generador de Gas Básico
-tile.utilitycraft:basic_gas_generator.tooltip=§r §7 Tarifa: 50 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:basic_gas_generator.tooltip=§r §7 Metano: 50 DE/t\n §7 Hidrógeno: 25 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:advanced_gas_generator.name=Generador de gas avanzado
-tile.utilitycraft:advanced_gas_generator.tooltip=§r §7 Tasa: 200 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:advanced_gas_generator.tooltip=§r §7 Metano: 200 DE/t\n §7 Hidrógeno: 100 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:expert_gas_generator.name=Generador de gas experto
-tile.utilitycraft:expert_gas_generator.tooltip=§r §7 Tasa: 800 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:expert_gas_generator.tooltip=§r §7 Metano: 800 DE/t\n §7 Hidrógeno: 400 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:ultimate_gas_generator.name=Generador de gas definitivo
-tile.utilitycraft:ultimate_gas_generator.tooltip=§r §7 Tasa: 5 kDE/t\n§o§9@UtilityCraft
+tile.utilitycraft:ultimate_gas_generator.tooltip=§r §7 Metano: 5000 DE/t\n §7 Hidrógeno: 2500 DE/t\n§o§9@UtilityCraft
 
 entity.utilitycraft:magmator.name=Magmator
 
@@ -2697,7 +2697,7 @@ ui.utilitycraft:io.block_breaker.items=Modos de E/S:\n§r- §8Predeterminado\n§
 ui.utilitycraft:info.block_placer=Usa §sDorios Energy§8 para colocar un bloque válido en el espacio vacío justo delante. Cada operación consume un objeto.\n\n§8Ranuras:\n- §9Entrada de Bloques§8.\n\n§8Mejoras admitidas:\n§d §8(8), §d §8(8)
 ui.utilitycraft:io.block_placer.items=Modos de E/S:\n§r- §8Predeterminado\n§r- §9Entrada de Bloques\n§r- §eDeshabilitado
 
-ui.utilitycraft:info.chemical_converter=§8Combina las entradas de elementos, líquidos y gases en un gas. Las entradas no utilizadas por la receta deben estar vacías. Un polvo de carbón y 1,000 mB hidrógeno producen 1,000 mB metano para 256 kDE. Los complementos pueden registrar recetas adicionales. Admite mejoras de velocidad y energía.
+ui.utilitycraft:info.chemical_converter=§8Combina objetos, líquidos y gases para producir gas. Deja vacías las entradas que no use la receta. Los complementos pueden añadir recetas. Admite mejoras de velocidad y energía.\n\n§8Polvo de Carbón Vegetal ×4 + 125 mB Hidrógeno\n§8→ 125 mB Metano\n§8Coste base: 32 kDE
 ui.utilitycraft:io.chemical_converter.gases=Modos de E/S de gas:\n§r- §8Predeterminado\n§r- §1Entrada\n§r- §cSalida\n§r- §6Entrada de drenaje\n§r- §eDeshabilitado
 ui.utilitycraft:io.chemical_converter.items=Elemento Modos de E/S:\n§r- §8Predeterminado\n§r- §9Entrada\n§r- §eDeshabilitado
 ui.utilitycraft:io.chemical_converter.liquids=Modos de E/S de líquido:\n§r- §8Predeterminado\n§r- §bEntrada\n§r- §cEntrada de drenaje\n§r- §eDeshabilitado
@@ -2748,7 +2748,7 @@ ui.utilitycraft:info.battery=Almacena §sDorios Energy§8 de una red conectada y
 ui.utilitycraft:info.furnator=Consume combustible sólido registrado para generar §sDorios Energy§8. Consume un objeto al iniciar cada ciclo. La energía restante se conserva si el almacenamiento se llena.\n\n§8Ranuras:\n- §vEntrada de Combustible§8.
 ui.utilitycraft:io.furnator.items=Modos de E/S:\n§r- §8Predeterminado\n§r- §vEntrada de Combustible\n§r- §eDeshabilitado
 
-ui.utilitycraft:info.gas_generator=§8Consume gas para generar §sDorios Energía§8. La generación se detiene cuando el almacenamiento de energía está lleno.\n\n§8Combustibles:\n- §gHidrógeno§8: 50% de la potencia máxima.\n- §gMetano§8: 100% de la producción máxima.\n\n§8La tasa que se muestra en el bloque utiliza metano. Sólo cabe un tipo de gas a la vez; vacíe el tanque antes de cambiar.\n\n§8Ranuras:\n- §vGas Combustible§8: entrada de combustible gaseoso.
+ui.utilitycraft:info.gas_generator=§8Genera §sDorios Energy§8 con un solo gas a la vez. Vacía el depósito antes de cambiar de gas. La generación se detiene cuando se llena el almacén de energía.\n\n§gHidrógeno§8: 600 DE/mB (50%)\n§gMetano§8: 1536 DE/mB (100%)\n\n§vEntrada de gas§8: Hidrógeno / Metano
 ui.utilitycraft:io.gas_generator.gases=Modos de E/S de gas:\n§r- §8Predeterminado\n§r- §vGas combustible\n§r- §eDeshabilitado
 
 ui.utilitycraft:info.magmator=Consume §glava§8 de su tanque para generar §sDorios Energy§8. Cada mB proporciona 100 DE. La generación se detiene si el almacenamiento se llena.\n\n§8Ranuras:\n- §vCombustible de Lava§8.

@@ -16,12 +16,14 @@ Rates and processing costs below are base values, before upgrades. Output rates 
 
 | Tier | Hydrogen DE/t | Methane DE/t | Energy capacity DE | Gas capacity mB |
 |---|---:|---:|---:|---:|
-| Basic | 16 | 32 | 80,000 | 32,000 |
-| Advanced | 64 | 128 | 320,000 | 128,000 |
-| Expert | 256 | 512 | 1,280,000 | 512,000 |
-| Ultimate | 1,600 | 3,200 | 8,000,000 | 3,200,000 |
+| Basic | 25 | 50 | 80,000 | 32,000 |
+| Advanced | 100 | 200 | 320,000 | 128,000 |
+| Expert | 400 | 800 | 1,280,000 | 512,000 |
+| Ultimate | 2,500 | 5,000 | 8,000,000 | 3,200,000 |
 
-Hydrogen provides 560 DE/mB; Methane provides 1,536 DE/mB. A 1,000 mB Hydrogen batch yields 560,000 DE gross and 48,000 DE after the 512,000 DE electrolysis cost. Converting that batch to Methane requires eight converter operations, consuming 32 Charcoal Dust and another 256,000 DE. The resulting 1,000 mB Methane yields 1,536,000 DE gross and 768,000 DE after electrolysis and conversion. These net values exclude charcoal preparation, transport and other auxiliary costs. Total yield and the generation rate are separate: lower tiers take longer to burn a batch.
+Hydrogen provides 600 DE/mB and Methane provides 1,536 DE/mB. A 1,000 mB Hydrogen batch yields 600,000 DE gross and 88,000 DE after the 512,000 DE electrolysis cost.
+
+Converting that batch to Methane takes eight operations, 32 Charcoal Dust and another 256,000 DE. The resulting 1,000 mB of Methane yields 1,536,000 DE gross and 768,000 DE after electrolysis and conversion. Crushing 16 Charcoal into 32 Charcoal Dust costs another 12,800 DE, leaving 755,200 DE before transport. Lower tiers take longer to burn the same batch.
 
 Gas is stored in whole mB. The generator accumulates fractional burn progress, consumes whole mB and emits their full energy value in small pulses. This avoids losing fuel through rounding at low rates. Progress represents processing time only; there is no second tank or hidden fuel inventory. It stops when free energy capacity cannot hold a whole mB's yield. It uses the existing generator transfer behavior and transfers stored energy before processing fuel.
 

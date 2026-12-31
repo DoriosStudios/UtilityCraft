@@ -326,16 +326,16 @@ tile.utilitycraft:ultimate_furnator.tooltip=§r §7 速度: 4 kDE/t\n§o§9@Util
 entity.utilitycraft:gas_generator.name=ガス発生器
 
 tile.utilitycraft:basic_gas_generator.name=基本ガス発生器
-tile.utilitycraft:basic_gas_generator.tooltip=§r §7 レート: 50 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:basic_gas_generator.tooltip=§r §7 メタン：50 DE/t\n §7 水素：25 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:advanced_gas_generator.name=高度なガス発生器
-tile.utilitycraft:advanced_gas_generator.tooltip=§r §7 レート: 200 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:advanced_gas_generator.tooltip=§r §7 メタン：200 DE/t\n §7 水素：100 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:expert_gas_generator.name=エキスパート ガス ジェネレーター
-tile.utilitycraft:expert_gas_generator.tooltip=§r §7 レート: 800 DE/t\n§o§9@UtilityCraft
+tile.utilitycraft:expert_gas_generator.tooltip=§r §7 メタン：800 DE/t\n §7 水素：400 DE/t\n§o§9@UtilityCraft
 
 tile.utilitycraft:ultimate_gas_generator.name=究極のガス発生器
-tile.utilitycraft:ultimate_gas_generator.tooltip=§r §7 レート: 5 kDE/t\n§o§9@UtilityCraft
+tile.utilitycraft:ultimate_gas_generator.tooltip=§r §7 メタン：5000 DE/t\n §7 水素：2500 DE/t\n§o§9@UtilityCraft
 
 entity.utilitycraft:magmator.name=マグマメーター
 
@@ -2697,7 +2697,7 @@ ui.utilitycraft:io.block_breaker.items=I/O モード:\n§r- §8デフォルト\n
 ui.utilitycraft:info.block_placer= §sDorios Energy§8 を使用して、有効なブロックを 1 つ前にある空きスペースに配置します。各操作で 1 つのアイテムが消費されます。\n\n§8スロット:\n- §9ブロック入力§8: 配置するブロック。\n\n§8受け入れられたアップグレード:\n§d §8(8)、 §d §8(8)
 ui.utilitycraft:io.block_placer.items=I/O モード:\n§r- §8デフォルト\n§r- §9ブロック入力\n§r- §e無効
 
-ui.utilitycraft:info.chemical_converter=§8アイテム、液体、ガスの入力を組み合わせてガスを生成します。レシピで使用されない入力は空でなければなりません。 1 つの木炭粉塵と 1,000 mB 水素から 1,000 mB メタンが 256 kDEに生成されます。アドオンでは追加のレシピを登録できます。速度とエネルギーのアップグレードをサポートします。
+ui.utilitycraft:info.chemical_converter=§8アイテム、液体、気体を組み合わせて気体を生成します。レシピで使わない入力欄は空にしてください。アドオンでレシピを追加できます。速度とエネルギーのアップグレードに対応しています。\n\n§8炭粉 ×4 + 125 mB 水素\n§8→ 125 mB メタン\n§8基本消費量：32 kDE
 ui.utilitycraft:io.chemical_converter.gases=ガス I/O モード:\n§r- §8デフォルト\n§r- §1入力\n§r- §c出力\n§r- §6ドレイン入力\n§r- §e無効
 ui.utilitycraft:io.chemical_converter.items=項目 I/O モード:\n§r- §8デフォルト\n§r- §9入力\n§r- §e無効
 ui.utilitycraft:io.chemical_converter.liquids=リキッド I/O モード:\n§r- §8デフォルト\n§r- §b入力\n§r- §cドレイン入力\n§r- §e無効
@@ -2748,7 +2748,7 @@ ui.utilitycraft:info.battery=接続されたエネルギー ネットワーク�
 ui.utilitycraft:info.furnator=登録された固体燃料を消費して §sDorios Energy§8を生成します。新しい燃料サイクルが開始されると、1 つのアイテムが消費されます。ストレージがいっぱいになっても、残りのエネルギーは保存されます。\n\n§8スロット:\n- §v燃料入力§8: 固体燃料。
 ui.utilitycraft:io.furnator.items=I/O モード:\n§r- §8デフォルト\n§r- §v燃料入力\n§r- §e無効
 
-ui.utilitycraft:info.gas_generator=§8ガスを消費して §sDorios Energy§8を生成します。エネルギー貯蔵がいっぱいになると、生成は一時停止します。\n\n§8燃料:\n- §g水素§8: 最大出力の 50%。\n- §gメタン§8: 最大出力の 100%。\n\n§8ブロックに表示されているレートはメタンを使用しています。一度に適合するガスの種類は 1 つだけです。切り替える前にタンクを空にしてください。\n\n§8スロット:\n- §vガス燃料§8: ガス燃料入力。
+ui.utilitycraft:info.gas_generator=§81種類の気体から§sDorios Energy§8を生成します。気体を切り替える前にタンクを空にしてください。蓄電量が上限に達すると発電が止まります。\n\n§g水素§8：600 DE/mB (50%)\n§gメタン§8：1536 DE/mB (100%)\n\n§v気体の入力§8：水素 / メタン
 ui.utilitycraft:io.gas_generator.gases=ガス I/O モード:\n§r- §8デフォルト\n§r- §vガス燃料\n§r- §e無効
 
 ui.utilitycraft:info.magmator=タンクから §g溶岩§8 を消費して §sDorios Energy§8を生成します。溶岩の各 mB は 100 DEを提供し、エネルギー貯蔵がいっぱいになると生成は一時停止します。\n\n§8スロット:\n- §v溶岩燃料§8: 液体燃料の入力。
