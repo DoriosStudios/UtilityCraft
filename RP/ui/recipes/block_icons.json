@@ -468,6 +468,9 @@
   "recipe_vanilla_block_lily_of_the_valley@uc.recipe_slot_native_item": {
     "property_bag": { "#item_name": "minecraft:lily_of_the_valley", "#item_id_aux": 0 }
   },
+  "recipe_vanilla_block_magma@uc.recipe_slot_native_item": {
+    "property_bag": { "#item_name": "minecraft:magma", "#item_id_aux": 0 }
+  },
   "recipe_vanilla_block_mangrove_leaves@uc.recipe_slot_native_item": {
     "property_bag": { "#item_name": "minecraft:mangrove_leaves", "#item_id_aux": 0 }
   },

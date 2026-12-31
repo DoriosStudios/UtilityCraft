@@ -39,6 +39,8 @@
       },
       {
         "cobblestone_0_strip@uc.magmatic_recipe_strip": {
+          "$input_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_cobblestone",
           "$input_item_texture": "textures/blocks/cobblestone",
           "$input_item_name": "Cobblestone",
           "$liquid_amount_text": "250 mB"
@@ -46,6 +48,8 @@
       },
       {
         "stone_1_strip@uc.magmatic_recipe_strip": {
+          "$input_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_stone",
           "$input_item_texture": "textures/blocks/stone",
           "$input_item_name": "Stone",
           "$liquid_amount_text": "250 mB"
@@ -53,6 +57,8 @@
       },
       {
         "diorite_2_strip@uc.magmatic_recipe_strip": {
+          "$input_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_diorite",
           "$input_item_texture": "textures/blocks/stone_diorite",
           "$input_item_name": "Diorite",
           "$liquid_amount_text": "250 mB"
@@ -60,6 +66,8 @@
       },
       {
         "granite_3_strip@uc.magmatic_recipe_strip": {
+          "$input_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_granite",
           "$input_item_texture": "textures/blocks/stone_granite",
           "$input_item_name": "Granite",
           "$liquid_amount_text": "250 mB"
@@ -67,6 +75,8 @@
       },
       {
         "blackstone_4_strip@uc.magmatic_recipe_strip": {
+          "$input_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_blackstone",
           "$input_item_texture": "textures/blocks/blackstone",
           "$input_item_name": "Blackstone",
           "$liquid_amount_text": "250 mB"
@@ -74,6 +84,8 @@
       },
       {
         "netherrack_5_strip@uc.magmatic_recipe_strip": {
+          "$input_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_netherrack",
           "$input_item_texture": "textures/blocks/netherrack",
           "$input_item_name": "Netherrack",
           "$liquid_amount_text": "1000 mB"
@@ -81,6 +93,8 @@
       },
       {
         "magma_block_6_strip@uc.magmatic_recipe_strip": {
+          "$input_item_control": "uc.recipe_result_native_icon",
+          "$slot_native_item": "uc.recipe_vanilla_block_magma",
           "$input_item_texture": "textures/static/images/magma",
           "$input_item_name": "Magma Block",
           "$liquid_amount_text": "1000 mB"

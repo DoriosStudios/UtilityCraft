@@ -691,6 +691,7 @@
           ],
           "$liquid_texture|default": "",
           "$liquid_flipbook_uv|default": "",
+          "$input_item_control|default": "uc.recipe_result_item_texture",
           "$input_item_texture|default": "",
           "$input_item_name|default": "",
           "$liquid_amount_text|default": "0 mB",
@@ -750,9 +751,8 @@
                   }
               },
               {
-                  "input_item_icon": {
-                      "type": "image",
-                      "texture": "$input_item_texture",
+                  "input_item_icon@$input_item_control": {
+                      "$result_item_texture": "$input_item_texture",
                       "anchor_from": "top_left",
                       "anchor_to": "top_left",
                       "size": [
